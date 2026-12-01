@@ -1,0 +1,64 @@
+{
+  "split_method": "chronological temporal split",
+  "train_fraction": 0.8,
+  "exact_cutoff_timestamp": "2026-07-10T19:59:00Z",
+  "train_count": 8000,
+  "test_count": 2000,
+  "total_count": 10000,
+  "train_percentage": 80.0,
+  "test_percentage": 20.0,
+  "train_timestamp_range": [
+    "2024-12-02T11:59:00Z",
+    "2026-07-10T17:59:00Z"
+  ],
+  "test_timestamp_range": [
+    "2026-07-10T19:59:00Z",
+    "2026-12-01T22:59:00Z"
+  ],
+  "booking_id_overlap_count": 0,
+  "rows_lost": 0,
+  "training_users": 987,
+  "test_users": 799,
+  "cold_start_users_count": 6,
+  "cold_start_users": [
+    "U0135",
+    "U0633",
+    "U0698",
+    "U0911",
+    "U0928",
+    "U0961"
+  ],
+  "training_items": 195,
+  "test_items": 190,
+  "cold_start_items_count": 2,
+  "cold_start_items": [
+    "I0011",
+    "I0129"
+  ],
+  "rating_distribution": {
+    "1": {
+      "train": 43,
+      "test": 8
+    },
+    "2": {
+      "train": 232,
+      "test": 74
+    },
+    "3": {
+      "train": 1534,
+      "test": 336
+    },
+    "4": {
+      "train": 4096,
+      "test": 1045
+    },
+    "5": {
+      "train": 2095,
+      "test": 537
+    }
+  },
+  "required_columns_present": true,
+  "no_missing_required_values": true,
+  "sorted_ascending": true,
+  "random_shuffle_performed": false
+}

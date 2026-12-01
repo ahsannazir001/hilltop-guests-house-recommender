@@ -1,0 +1,201 @@
+item_id,item_name,item_category,base_price,quality_score,popularity_score,availability_status,requires_reservation
+I0001,Room Upgrade,Accommodation Upgrade,180.0,0.8089,0.0943,limited,True
+I0002,Lake View Room B,Accommodation Upgrade,120.0,0.8919,0.5744,available,True
+I0003,Garden Suite C,Accommodation Upgrade,260.0,0.8908,0.2093,available,True
+I0004,Presidential Suite D,Accommodation Upgrade,180.0,0.8027,0.6767,available,True
+I0005,Room Upgrade E,Accommodation Upgrade,80.0,0.98,0.7219,limited,True
+I0006,Lake View Room F,Accommodation Upgrade,80.0,0.98,0.3901,available,True
+I0007,Garden Suite G,Accommodation Upgrade,180.0,0.8484,0.3873,available,True
+I0008,Presidential Suite H,Accommodation Upgrade,80.0,0.98,0.1105,limited,True
+I0009,Room Upgrade I,Accommodation Upgrade,80.0,0.6922,0.0228,available,True
+I0010,Lake View Room J,Accommodation Upgrade,120.0,0.7954,0.0258,available,True
+I0011,Garden Suite K,Accommodation Upgrade,180.0,0.8734,0.0283,limited,True
+I0012,Presidential Suite L,Accommodation Upgrade,180.0,0.7995,0.5668,available,True
+I0013,Room Upgrade M,Accommodation Upgrade,120.0,0.5861,0.0992,limited,True
+I0014,Lake View Room N,Accommodation Upgrade,80.0,0.795,0.7203,limited,True
+I0015,Garden Suite O,Accommodation Upgrade,180.0,0.6567,0.1059,available,True
+I0016,Chef's Table,Dining,63.64,0.6844,0.2498,available,False
+I0017,Breakfast Package B,Dining,12.31,0.8081,0.035,limited,False
+I0018,Dinner Buffet C,Dining,78.5,0.6298,0.0864,available,False
+I0019,Afternoon Tea D,Dining,98.6,0.7366,0.0955,available,False
+I0020,Chef's Table E,Dining,92.83,0.6582,0.2078,available,True
+I0021,Breakfast Package F,Dining,45.64,0.5488,0.2715,available,True
+I0022,Dinner Buffet G,Dining,29.55,0.9368,0.5882,available,True
+I0023,Afternoon Tea H,Dining,122.81,0.7539,0.2245,limited,False
+I0024,Chef's Table I,Dining,84.79,0.7691,0.0597,available,False
+I0025,Breakfast Package J,Dining,49.81,0.8162,0.0778,available,False
+I0026,Dinner Buffet K,Dining,92.59,0.8511,0.3689,available,True
+I0027,Afternoon Tea L,Dining,118.97,0.6943,0.3603,available,False
+I0028,Chef's Table M,Dining,34.52,0.757,0.4198,available,False
+I0029,Breakfast Package N,Dining,103.85,0.8274,0.413,available,False
+I0030,Dinner Buffet O,Dining,63.23,0.7187,0.1687,available,False
+I0031,Minibar Refresh,Room Service,61.38,0.6489,0.2641,available,True
+I0032,Breakfast Tray B,Room Service,59.46,0.6766,0.1163,available,False
+I0033,In-Room Dining C,Room Service,37.89,0.7403,0.0768,available,False
+I0034,Late-Night Snack D,Room Service,103.98,0.7305,0.3448,available,False
+I0035,Minibar Refresh E,Room Service,14.84,0.7347,0.3022,available,True
+I0036,Breakfast Tray F,Room Service,42.66,0.7529,0.284,available,True
+I0037,In-Room Dining G,Room Service,93.69,0.7167,0.2056,available,False
+I0038,Late-Night Snack H,Room Service,31.11,0.8025,0.5741,limited,False
+I0039,Minibar Refresh I,Room Service,90.13,0.8371,0.0951,available,True
+I0040,Breakfast Tray J,Room Service,85.71,0.7276,0.3842,available,False
+I0041,In-Room Dining K,Room Service,127.1,0.5774,0.01,available,True
+I0042,Late-Night Snack L,Room Service,34.77,0.8054,0.5217,available,False
+I0043,Minibar Refresh M,Room Service,36.2,0.7451,0.479,available,False
+I0044,Breakfast Tray N,Room Service,43.57,0.8255,0.4151,limited,True
+I0045,In-Room Dining O,Room Service,32.3,0.8077,0.0808,limited,False
+I0046,Facial Treatment,Spa & Wellness,89.59,0.7287,0.0663,limited,True
+I0047,Sauna Session B,Spa & Wellness,62.79,0.8663,0.6492,limited,True
+I0048,Couples Spa C,Spa & Wellness,147.13,0.8996,0.01,available,True
+I0049,Swedish Massage D,Spa & Wellness,170.32,0.7501,0.2545,limited,True
+I0050,Facial Treatment E,Spa & Wellness,64.74,0.7351,0.4581,available,True
+I0051,Sauna Session F,Spa & Wellness,205.12,0.667,0.3148,available,True
+I0052,Couples Spa G,Spa & Wellness,148.46,0.535,0.1126,available,True
+I0053,Swedish Massage H,Spa & Wellness,131.45,0.6596,0.6374,seasonal,True
+I0054,Facial Treatment I,Spa & Wellness,230.85,0.9045,0.3331,available,True
+I0055,Sauna Session J,Spa & Wellness,103.89,0.7264,0.3527,available,True
+I0056,Couples Spa K,Spa & Wellness,178.37,0.8621,0.2231,limited,True
+I0057,Swedish Massage L,Spa & Wellness,87.57,0.8212,0.1092,limited,True
+I0058,Facial Treatment M,Spa & Wellness,147.12,0.8404,0.5049,limited,True
+I0059,Sauna Session N,Spa & Wellness,174.95,0.7853,0.476,available,True
+I0060,Couples Spa O,Spa & Wellness,234.42,0.6975,0.2856,limited,True
+I0061,Local Coffee Selection,Beverage,82.38,0.9596,0.0787,available,True
+I0062,Mocktail Package B,Beverage,60.33,0.7938,0.0361,available,True
+I0063,Wine Tasting C,Beverage,38.92,0.7519,0.0811,limited,True
+I0064,Cocktail Experience D,Beverage,115.12,0.8174,0.1341,limited,False
+I0065,Local Coffee Selection E,Beverage,99.61,0.98,0.3344,limited,True
+I0066,Mocktail Package F,Beverage,34.79,0.8809,0.6702,available,False
+I0067,Wine Tasting G,Beverage,21.55,0.9389,0.1833,available,True
+I0068,Cocktail Experience H,Beverage,126.88,0.9483,0.6785,limited,False
+I0069,Local Coffee Selection I,Beverage,39.65,0.6959,0.621,limited,False
+I0070,Mocktail Package J,Beverage,46.22,0.6248,0.2633,available,True
+I0071,Wine Tasting K,Beverage,55.56,0.8169,0.5906,available,False
+I0072,Cocktail Experience L,Beverage,16.46,0.8597,0.0538,available,False
+I0073,Local Coffee Selection M,Beverage,16.27,0.7981,0.1172,limited,True
+I0074,Mocktail Package N,Beverage,92.43,0.7801,0.3833,available,False
+I0075,Private Chauffeur,Transportation,117.84,0.7543,0.1431,limited,False
+I0076,Station Transfer B,Transportation,119.81,0.922,0.0937,available,True
+I0077,Airport Transfer C,Transportation,27.95,0.8391,0.1271,limited,False
+I0078,Local Shuttle D,Transportation,27.23,0.8003,0.459,available,True
+I0079,Private Chauffeur E,Transportation,21.9,0.8308,0.1718,available,True
+I0080,Station Transfer F,Transportation,8.12,0.7421,0.1637,available,False
+I0081,Airport Transfer G,Transportation,13.68,0.7725,0.1843,available,False
+I0082,Local Shuttle H,Transportation,63.38,0.8934,0.1539,available,False
+I0083,Private Chauffeur I,Transportation,82.71,0.7367,0.2482,available,False
+I0084,Station Transfer J,Transportation,37.87,0.8682,0.101,limited,True
+I0085,Airport Transfer K,Transportation,118.48,0.98,0.2096,available,True
+I0086,Local Shuttle L,Transportation,67.13,0.7742,0.4098,available,True
+I0087,Private Chauffeur M,Transportation,55.97,0.6768,0.0682,available,False
+I0088,Station Transfer N,Transportation,76.87,0.9253,0.4668,available,False
+I0089,Nature Walk,Guided Tours,186.74,0.7838,0.1647,limited,True
+I0090,City Heritage Tour B,Guided Tours,136.12,0.7103,0.0836,limited,True
+I0091,Village Experience C,Guided Tours,45.42,0.8769,0.4888,available,True
+I0092,Sunset Tour D,Guided Tours,163.89,0.6617,0.366,seasonal,True
+I0093,Nature Walk E,Guided Tours,107.88,0.9284,0.0923,seasonal,True
+I0094,City Heritage Tour F,Guided Tours,93.42,0.9161,0.5388,available,True
+I0095,Village Experience G,Guided Tours,64.75,0.8123,0.2619,available,True
+I0096,Sunset Tour H,Guided Tours,184.05,0.8082,0.2723,available,True
+I0097,Nature Walk I,Guided Tours,233.67,0.7902,0.2435,limited,True
+I0098,City Heritage Tour J,Guided Tours,182.39,0.9087,0.6235,limited,True
+I0099,Village Experience K,Guided Tours,183.85,0.7243,0.5769,limited,True
+I0100,Sunset Tour L,Guided Tours,122.83,0.6011,0.1362,available,True
+I0101,Nature Walk M,Guided Tours,55.15,0.7241,0.1688,available,True
+I0102,City Heritage Tour N,Guided Tours,180.82,0.7586,0.057,available,True
+I0103,Hiking Equipment,Recreation,58.18,0.6459,0.0182,limited,False
+I0104,Picnic Package B,Recreation,107.93,0.7308,0.3527,available,False
+I0105,Cycling Rental C,Recreation,125.54,0.6168,0.2414,limited,False
+I0106,Paddle Boat D,Recreation,103.06,0.755,0.1099,limited,False
+I0107,Hiking Equipment E,Recreation,10.45,0.9104,0.0459,available,False
+I0108,Picnic Package F,Recreation,43.09,0.7679,0.1493,available,False
+I0109,Cycling Rental G,Recreation,45.77,0.8182,0.7537,limited,False
+I0110,Paddle Boat H,Recreation,85.43,0.7685,0.1043,limited,False
+I0111,Hiking Equipment I,Recreation,57.23,0.7183,0.417,available,False
+I0112,Picnic Package J,Recreation,24.95,0.7436,0.0517,available,True
+I0113,Cycling Rental K,Recreation,76.35,0.888,0.5428,available,False
+I0114,Paddle Boat L,Recreation,124.22,0.8562,0.414,limited,True
+I0115,Hiking Equipment M,Recreation,42.79,0.8683,0.1059,available,True
+I0116,Picnic Package N,Recreation,96.68,0.7008,0.4057,limited,True
+I0117,Laundry Service,Laundry & Cleaning,29.05,0.7482,0.2956,available,False
+I0118,Express Ironing B,Laundry & Cleaning,125.64,0.8053,0.43,available,False
+I0119,Dry Cleaning C,Laundry & Cleaning,103.3,0.805,0.2836,available,True
+I0120,Shoeshine Service D,Laundry & Cleaning,53.49,0.6686,0.5075,available,False
+I0121,Laundry Service E,Laundry & Cleaning,45.8,0.9083,0.176,available,False
+I0122,Express Ironing F,Laundry & Cleaning,26.55,0.8584,0.3214,available,True
+I0123,Dry Cleaning G,Laundry & Cleaning,43.37,0.7128,0.1684,available,False
+I0124,Shoeshine Service H,Laundry & Cleaning,45.69,0.6759,0.0626,available,False
+I0125,Laundry Service I,Laundry & Cleaning,100.04,0.7279,0.3606,limited,True
+I0126,Express Ironing J,Laundry & Cleaning,94.69,0.6078,0.4315,available,True
+I0127,Dry Cleaning K,Laundry & Cleaning,90.99,0.7462,0.0734,available,False
+I0128,Shoeshine Service L,Laundry & Cleaning,29.72,0.8443,0.062,available,False
+I0129,Laundry Service M,Laundry & Cleaning,17.95,0.7377,0.0177,available,False
+I0130,Express Ironing N,Laundry & Cleaning,106.27,0.7424,0.2345,available,False
+I0131,Luggage Assistance,Concierge Services,105.77,0.618,0.0524,limited,True
+I0132,Special Request B,Concierge Services,101.84,0.9237,0.2823,available,False
+I0133,Itinerary Planning C,Concierge Services,8.26,0.6317,0.3443,available,True
+I0134,Ticket Assistance D,Concierge Services,31.65,0.8106,0.6332,available,True
+I0135,Luggage Assistance E,Concierge Services,80.01,0.7372,0.2596,limited,False
+I0136,Special Request F,Concierge Services,118.89,0.7064,0.1881,available,True
+I0137,Itinerary Planning G,Concierge Services,62.27,0.7474,0.2123,available,False
+I0138,Ticket Assistance H,Concierge Services,124.39,0.8099,0.6568,limited,False
+I0139,Luggage Assistance I,Concierge Services,18.61,0.7301,0.2253,available,False
+I0140,Special Request J,Concierge Services,44.3,0.7981,0.1516,available,False
+I0141,Itinerary Planning K,Concierge Services,76.72,0.7614,0.0761,available,False
+I0142,Ticket Assistance L,Concierge Services,112.07,0.755,0.1173,limited,False
+I0143,Luggage Assistance M,Concierge Services,64.55,0.9109,0.55,available,False
+I0144,Special Request N,Concierge Services,23.15,0.6537,0.1729,available,False
+I0145,Meeting Room,Meeting & Events,216.64,0.7465,0.7637,limited,True
+I0146,Conference Package B,Meeting & Events,159.53,0.98,0.5116,limited,True
+I0147,Banquet Package C,Meeting & Events,190.13,0.8844,0.4546,available,True
+I0148,Team Workshop D,Meeting & Events,199.08,0.7266,0.5525,available,True
+I0149,Meeting Room E,Meeting & Events,214.11,0.5321,0.3033,available,True
+I0150,Conference Package F,Meeting & Events,225.33,0.7618,0.3704,seasonal,True
+I0151,Banquet Package G,Meeting & Events,50.09,0.7183,0.3603,available,True
+I0152,Team Workshop H,Meeting & Events,143.88,0.8343,0.3607,limited,True
+I0153,Meeting Room I,Meeting & Events,52.8,0.723,0.2332,limited,True
+I0154,Conference Package J,Meeting & Events,95.77,0.8914,0.0952,available,True
+I0155,Banquet Package K,Meeting & Events,125.01,0.8799,0.1635,available,True
+I0156,Team Workshop L,Meeting & Events,123.7,0.7083,0.2493,available,True
+I0157,Meeting Room M,Meeting & Events,112.07,0.5063,0.3229,available,True
+I0158,Conference Package N,Meeting & Events,68.6,0.704,0.5018,available,True
+I0159,Yoga Class,Fitness,42.31,0.8376,0.1964,available,True
+I0160,Swimming Session B,Fitness,21.69,0.659,0.3422,available,False
+I0161,Gym Session C,Fitness,17.66,0.7957,0.0311,available,False
+I0162,Personal Training D,Fitness,39.92,0.7571,0.0136,available,False
+I0163,Yoga Class E,Fitness,88.26,0.727,0.3183,available,False
+I0164,Swimming Session F,Fitness,26.62,0.817,0.257,available,False
+I0165,Gym Session G,Fitness,121.49,0.6395,0.1054,available,False
+I0166,Personal Training H,Fitness,23.42,0.7933,0.387,available,True
+I0167,Yoga Class I,Fitness,8.7,0.6761,0.4184,available,False
+I0168,Swimming Session J,Fitness,10.56,0.7517,0.3303,available,False
+I0169,Gym Session K,Fitness,49.43,0.5935,0.2072,available,False
+I0170,Personal Training L,Fitness,98.6,0.6372,0.7511,available,True
+I0171,Yoga Class M,Fitness,96.33,0.8196,0.1694,available,True
+I0172,Swimming Session N,Fitness,33.81,0.7743,0.0703,limited,False
+I0173,Local Craft,Retail & Souvenirs,127.11,0.7016,0.3125,limited,False
+I0174,Gift Basket B,Retail & Souvenirs,73.56,0.9595,0.1852,available,False
+I0175,Hotel Merchandise C,Retail & Souvenirs,86.55,0.857,0.4737,available,True
+I0176,Souvenir Package D,Retail & Souvenirs,97.51,0.7247,0.2589,limited,False
+I0177,Local Craft E,Retail & Souvenirs,36.75,0.9201,0.2621,available,False
+I0178,Gift Basket F,Retail & Souvenirs,29.82,0.9522,0.08,available,False
+I0179,Hotel Merchandise G,Retail & Souvenirs,28.41,0.8547,0.2636,available,False
+I0180,Souvenir Package H,Retail & Souvenirs,32.05,0.6763,0.106,available,False
+I0181,Local Craft I,Retail & Souvenirs,113.09,0.738,0.3936,available,False
+I0182,Gift Basket J,Retail & Souvenirs,63.43,0.7885,0.41,limited,False
+I0183,Hotel Merchandise K,Retail & Souvenirs,85.6,0.7606,0.3497,available,True
+I0184,Souvenir Package L,Retail & Souvenirs,32.68,0.7393,0.3453,limited,False
+I0185,Local Craft M,Retail & Souvenirs,115.64,0.6593,0.479,limited,True
+I0186,Gift Basket N,Retail & Souvenirs,30.09,0.7138,0.6736,available,True
+I0187,Board Game Package,Entertainment,21.15,0.7022,0.1678,available,True
+I0188,Cultural Show B,Entertainment,81.82,0.8432,0.7278,available,False
+I0189,Live Music Night C,Entertainment,103.76,0.816,0.1263,available,True
+I0190,Movie Night D,Entertainment,81.56,0.8384,0.1503,available,False
+I0191,Board Game Package E,Entertainment,96.5,0.7037,0.1674,available,False
+I0192,Cultural Show F,Entertainment,65.23,0.8585,0.1591,available,False
+I0193,Live Music Night G,Entertainment,104.24,0.8013,0.583,available,True
+I0194,Movie Night H,Entertainment,63.43,0.9106,0.2309,limited,True
+I0195,Board Game Package I,Entertainment,42.19,0.7728,0.5969,available,True
+I0196,Cultural Show J,Entertainment,24.05,0.8472,0.3802,available,True
+I0197,Live Music Night K,Entertainment,47.25,0.7223,0.7135,available,True
+I0198,Movie Night L,Entertainment,59.13,0.6708,0.1884,limited,True
+I0199,Board Game Package M,Entertainment,119.14,0.6428,0.4575,available,True
+I0200,Cultural Show N,Entertainment,12.43,0.8196,0.0704,available,False

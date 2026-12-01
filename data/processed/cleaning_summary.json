@@ -1,0 +1,154 @@
+{
+  "raw_shapes": {
+    "users": [
+      1000,
+      7
+    ],
+    "items": [
+      200,
+      8
+    ],
+    "bookings": [
+      10000,
+      8
+    ]
+  },
+  "raw_dtypes": {
+    "users": {
+      "user_id": "object",
+      "age": "int64",
+      "region": "object",
+      "guest_type": "object",
+      "loyalty_tier": "object",
+      "typical_party_size": "int64",
+      "profile_reference": "object"
+    },
+    "items": {
+      "item_id": "object",
+      "item_name": "object",
+      "item_category": "object",
+      "base_price": "float64",
+      "quality_score": "float64",
+      "popularity_score": "float64",
+      "availability_status": "object",
+      "requires_reservation": "bool"
+    },
+    "bookings": {
+      "booking_id": "object",
+      "user_id": "object",
+      "item_id": "object",
+      "timestamp": "object",
+      "rating": "int64",
+      "quantity": "int64",
+      "total_amount": "float64",
+      "booking_status": "object"
+    }
+  },
+  "missing_values_before": {
+    "users": {
+      "user_id": 0,
+      "age": 0,
+      "region": 0,
+      "guest_type": 0,
+      "loyalty_tier": 0,
+      "typical_party_size": 0,
+      "profile_reference": 0
+    },
+    "items": {
+      "item_id": 0,
+      "item_name": 0,
+      "item_category": 0,
+      "base_price": 0,
+      "quality_score": 0,
+      "popularity_score": 0,
+      "availability_status": 0,
+      "requires_reservation": 0
+    },
+    "bookings": {
+      "booking_id": 0,
+      "user_id": 0,
+      "item_id": 0,
+      "timestamp": 0,
+      "rating": 0,
+      "quantity": 0,
+      "total_amount": 0,
+      "booking_status": 0
+    }
+  },
+  "exact_duplicate_rows_removed": {
+    "users": 0,
+    "items": 0,
+    "bookings": 0
+  },
+  "duplicate_primary_keys": {
+    "users": 0,
+    "items": 0,
+    "bookings": 0
+  },
+  "foreign_key_violations": {
+    "unknown_user_id": 0,
+    "unknown_item_id": 0
+  },
+  "invalid_ratings": 0,
+  "invalid_timestamps": 0,
+  "missing_value_actions": [],
+  "legitimate_repeat_rows_preserved": 4164,
+  "timezone": "UTC",
+  "age_group_mapping": {
+    "Young Adult": "18-24",
+    "Adult": "25-34",
+    "Established Adult": "35-44",
+    "Middle-aged": "45-54",
+    "Mature": "55-64",
+    "Senior": "65-85"
+  },
+  "processed_shapes": {
+    "users": [
+      1000,
+      8
+    ],
+    "items": [
+      200,
+      8
+    ],
+    "bookings": [
+      10000,
+      11
+    ]
+  },
+  "missing_values_after": {
+    "users": {
+      "user_id": 0,
+      "age": 0,
+      "region": 0,
+      "guest_type": 0,
+      "loyalty_tier": 0,
+      "typical_party_size": 0,
+      "profile_reference": 0,
+      "user_age_group": 0
+    },
+    "items": {
+      "item_id": 0,
+      "item_name": 0,
+      "item_category": 0,
+      "base_price": 0,
+      "quality_score": 0,
+      "popularity_score": 0,
+      "availability_status": 0,
+      "requires_reservation": 0
+    },
+    "bookings": {
+      "booking_id": 0,
+      "user_id": 0,
+      "item_id": 0,
+      "timestamp": 0,
+      "rating": 0,
+      "quantity": 0,
+      "total_amount": 0,
+      "booking_status": 0,
+      "time_of_day": 0,
+      "user_age_group": 0,
+      "item_category": 0
+    }
+  }
+}

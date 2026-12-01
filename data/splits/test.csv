@@ -1,0 +1,2001 @@
+booking_id,user_id,item_id,timestamp,rating,quantity,total_amount,booking_status,time_of_day,user_age_group,item_category
+B08001,U0485,I0195,2026-07-10T19:59:00Z,4,1,40.92,completed,Evening,Mature,Entertainment
+B08002,U0494,I0122,2026-07-10T21:59:00Z,5,2,53.1,completed,Night,Young Adult,Laundry & Cleaning
+B08003,U0678,I0136,2026-07-10T21:59:00Z,2,1,110.57,completed,Night,Adult,Concierge Services
+B08004,U0711,I0031,2026-07-10T23:59:00Z,3,1,59.54,completed,Night,Adult,Room Service
+B08005,U0920,I0050,2026-07-10T23:59:00Z,5,1,56.97,completed,Night,Senior,Spa & Wellness
+B08006,U0376,I0110,2026-07-11T00:59:00Z,5,2,170.86,completed,Night,Established Adult,Recreation
+B08007,U0612,I0046,2026-07-11T00:59:00Z,5,1,86.9,completed,Night,Middle-aged,Spa & Wellness
+B08008,U0134,I0194,2026-07-11T01:59:00Z,4,1,63.43,completed,Night,Middle-aged,Entertainment
+B08009,U0704,I0099,2026-07-11T02:59:00Z,5,1,183.85,completed,Night,Senior,Guided Tours
+B08010,U0076,I0031,2026-07-11T07:59:00Z,4,1,61.38,completed,Morning,Mature,Room Service
+B08011,U0363,I0086,2026-07-11T07:59:00Z,3,2,134.26,completed,Morning,Middle-aged,Transportation
+B08012,U0380,I0186,2026-07-11T07:59:00Z,4,1,30.09,completed,Morning,Adult,Retail & Souvenirs
+B08013,U0725,I0145,2026-07-11T07:59:00Z,4,3,604.43,completed,Morning,Established Adult,Meeting & Events
+B08014,U0250,I0133,2026-07-11T09:59:00Z,4,1,7.68,completed,Morning,Young Adult,Concierge Services
+B08015,U0451,I0022,2026-07-11T09:59:00Z,5,1,26.0,completed,Morning,Established Adult,Dining
+B08016,U0493,I0196,2026-07-11T13:59:00Z,5,1,23.33,completed,Afternoon,Mature,Entertainment
+B08017,U0518,I0042,2026-07-11T21:59:00Z,4,1,30.6,completed,Night,Senior,Room Service
+B08018,U0826,I0042,2026-07-11T23:59:00Z,4,2,69.54,completed,Night,Adult,Room Service
+B08019,U0181,I0040,2026-07-12T01:59:00Z,5,1,83.14,completed,Night,Established Adult,Room Service
+B08020,U0198,I0189,2026-07-12T01:59:00Z,4,1,91.31,completed,Night,Middle-aged,Entertainment
+B08021,U0909,I0051,2026-07-12T03:59:00Z,4,2,410.24,completed,Night,Senior,Spa & Wellness
+B08022,U0111,I0156,2026-07-12T04:59:00Z,4,2,239.98,completed,Night,Adult,Meeting & Events
+B08023,U0715,I0112,2026-07-12T04:59:00Z,5,1,24.95,completed,Night,Adult,Recreation
+B08024,U0871,I0086,2026-07-12T05:59:00Z,4,1,67.13,completed,Morning,Middle-aged,Transportation
+B08025,U0171,I0180,2026-07-12T08:59:00Z,2,1,31.09,completed,Morning,Established Adult,Retail & Souvenirs
+B08026,U0070,I0013,2026-07-12T10:59:00Z,3,1,116.4,completed,Morning,Established Adult,Accommodation Upgrade
+B08027,U0526,I0134,2026-07-12T12:59:00Z,4,2,63.3,completed,Afternoon,Middle-aged,Concierge Services
+B08028,U0760,I0120,2026-07-12T12:59:00Z,4,2,94.14,completed,Afternoon,Middle-aged,Laundry & Cleaning
+B08029,U0728,I0149,2026-07-12T14:59:00Z,4,1,214.11,completed,Afternoon,Young Adult,Meeting & Events
+B08030,U0636,I0143,2026-07-12T15:59:00Z,4,1,60.03,completed,Afternoon,Established Adult,Concierge Services
+B08031,U0007,I0035,2026-07-12T16:59:00Z,4,1,14.84,completed,Afternoon,Established Adult,Room Service
+B08032,U0189,I0077,2026-07-12T16:59:00Z,4,1,24.6,completed,Afternoon,Mature,Transportation
+B08033,U0364,I0037,2026-07-12T17:59:00Z,5,1,87.13,completed,Evening,Adult,Room Service
+B08034,U0914,I0189,2026-07-12T17:59:00Z,5,2,207.52,completed,Evening,Adult,Entertainment
+B08035,U0564,I0022,2026-07-12T19:59:00Z,4,1,29.55,completed,Evening,Middle-aged,Dining
+B08036,U0753,I0154,2026-07-12T19:59:00Z,4,1,92.9,completed,Evening,Young Adult,Meeting & Events
+B08037,U0831,I0119,2026-07-12T19:59:00Z,5,3,300.6,completed,Evening,Young Adult,Laundry & Cleaning
+B08038,U0175,I0175,2026-07-12T22:59:00Z,4,1,83.95,completed,Night,Adult,Retail & Souvenirs
+B08039,U0667,I0164,2026-07-12T22:59:00Z,4,1,26.62,completed,Night,Senior,Fitness
+B08040,U0301,I0158,2026-07-12T23:59:00Z,1,1,68.6,completed,Night,Mature,Meeting & Events
+B08041,U0538,I0061,2026-07-13T01:59:00Z,4,2,159.82,completed,Night,Middle-aged,Beverage
+B08042,U0056,I0151,2026-07-13T02:59:00Z,4,1,50.09,completed,Night,Senior,Meeting & Events
+B08043,U0002,I0005,2026-07-13T05:59:00Z,5,1,80.0,completed,Morning,Middle-aged,Accommodation Upgrade
+B08044,U0069,I0181,2026-07-13T05:59:00Z,5,1,109.7,completed,Morning,Established Adult,Retail & Souvenirs
+B08045,U0794,I0156,2026-07-13T07:59:00Z,4,1,123.7,completed,Morning,Adult,Meeting & Events
+B08046,U0648,I0042,2026-07-13T08:59:00Z,5,1,34.77,completed,Morning,Established Adult,Room Service
+B08047,U0399,I0039,2026-07-13T14:59:00Z,4,2,174.85,completed,Afternoon,Senior,Room Service
+B08048,U0385,I0118,2026-07-13T15:59:00Z,5,2,251.28,completed,Afternoon,Young Adult,Laundry & Cleaning
+B08049,U0849,I0064,2026-07-13T18:59:00Z,5,1,115.12,completed,Evening,Young Adult,Beverage
+B08050,U0306,I0105,2026-07-13T19:59:00Z,4,4,487.1,completed,Evening,Young Adult,Recreation
+B08051,U0389,I0070,2026-07-13T20:59:00Z,3,1,44.83,completed,Evening,Middle-aged,Beverage
+B08052,U0155,I0059,2026-07-13T22:59:00Z,5,3,524.85,completed,Night,Mature,Spa & Wellness
+B08053,U0379,I0086,2026-07-13T23:59:00Z,4,1,62.43,completed,Night,Middle-aged,Transportation
+B08054,U0565,I0091,2026-07-13T23:59:00Z,5,2,84.48,completed,Night,Adult,Guided Tours
+B08055,U0948,I0002,2026-07-14T03:59:00Z,4,2,223.2,completed,Night,Established Adult,Accommodation Upgrade
+B08056,U0696,I0138,2026-07-14T06:59:00Z,4,1,124.39,completed,Morning,Established Adult,Concierge Services
+B08057,U0399,I0014,2026-07-14T10:59:00Z,5,1,77.6,completed,Morning,Senior,Accommodation Upgrade
+B08058,U0809,I0008,2026-07-14T14:59:00Z,4,1,80.0,completed,Afternoon,Middle-aged,Accommodation Upgrade
+B08059,U0796,I0005,2026-07-14T16:59:00Z,5,1,80.0,completed,Afternoon,Established Adult,Accommodation Upgrade
+B08060,U0248,I0105,2026-07-14T17:59:00Z,4,1,125.54,completed,Evening,Established Adult,Recreation
+B08061,U0347,I0098,2026-07-14T17:59:00Z,4,2,339.25,completed,Evening,Senior,Guided Tours
+B08062,U0003,I0079,2026-07-14T18:59:00Z,3,1,21.9,completed,Evening,Adult,Transportation
+B08063,U0027,I0079,2026-07-14T20:59:00Z,4,1,21.24,completed,Evening,Mature,Transportation
+B08064,U0593,I0083,2026-07-14T20:59:00Z,5,2,165.42,completed,Evening,Established Adult,Transportation
+B08065,U0938,I0122,2026-07-14T20:59:00Z,3,2,53.1,completed,Evening,Middle-aged,Laundry & Cleaning
+B08066,U0222,I0151,2026-07-14T22:59:00Z,4,1,44.08,completed,Night,Adult,Meeting & Events
+B08067,U0632,I0029,2026-07-14T23:59:00Z,4,1,91.39,completed,Night,Senior,Dining
+B08068,U0029,I0100,2026-07-15T01:59:00Z,3,3,368.49,completed,Night,Middle-aged,Guided Tours
+B08069,U0864,I0196,2026-07-15T01:59:00Z,4,1,23.33,completed,Night,Mature,Entertainment
+B08070,U0954,I0082,2026-07-15T01:59:00Z,4,2,122.96,completed,Night,Young Adult,Transportation
+B08071,U0701,I0054,2026-07-15T02:59:00Z,3,1,223.92,completed,Night,Mature,Spa & Wellness
+B08072,U0451,I0157,2026-07-15T04:59:00Z,3,2,197.24,completed,Night,Established Adult,Meeting & Events
+B08073,U0023,I0167,2026-07-15T05:59:00Z,5,4,32.36,completed,Morning,Established Adult,Fitness
+B08074,U0329,I0128,2026-07-15T05:59:00Z,4,1,29.72,completed,Morning,Middle-aged,Laundry & Cleaning
+B08075,U0737,I0186,2026-07-15T06:59:00Z,4,1,30.09,completed,Morning,Young Adult,Retail & Souvenirs
+B08076,U0605,I0023,2026-07-15T07:59:00Z,5,1,122.81,completed,Morning,Mature,Dining
+B08077,U0677,I0088,2026-07-15T08:59:00Z,4,1,71.49,completed,Morning,Middle-aged,Transportation
+B08078,U0047,I0018,2026-07-15T10:59:00Z,4,2,146.01,completed,Morning,Senior,Dining
+B08079,U0897,I0078,2026-07-15T10:59:00Z,3,1,26.41,completed,Morning,Established Adult,Transportation
+B08080,U0201,I0059,2026-07-15T12:59:00Z,4,2,349.9,completed,Afternoon,Mature,Spa & Wellness
+B08081,U0241,I0014,2026-07-15T19:59:00Z,4,4,310.4,completed,Evening,Senior,Accommodation Upgrade
+B08082,U0316,I0104,2026-07-15T19:59:00Z,5,1,94.98,completed,Evening,Adult,Recreation
+B08083,U0731,I0027,2026-07-15T21:59:00Z,4,1,118.97,completed,Night,Middle-aged,Dining
+B08084,U0163,I0196,2026-07-15T22:59:00Z,4,1,24.05,completed,Night,Senior,Entertainment
+B08085,U0310,I0118,2026-07-15T22:59:00Z,4,2,243.74,completed,Night,Young Adult,Laundry & Cleaning
+B08086,U0646,I0182,2026-07-16T00:59:00Z,2,2,111.64,completed,Night,Established Adult,Retail & Souvenirs
+B08087,U0804,I0126,2026-07-16T00:59:00Z,4,1,94.69,completed,Night,Established Adult,Laundry & Cleaning
+B08088,U0769,I0188,2026-07-16T09:59:00Z,3,2,158.73,completed,Morning,Middle-aged,Entertainment
+B08089,U0511,I0042,2026-07-16T12:59:00Z,4,1,34.77,completed,Afternoon,Mature,Room Service
+B08090,U0606,I0076,2026-07-16T12:59:00Z,4,4,464.86,completed,Afternoon,Established Adult,Transportation
+B08091,U0814,I0159,2026-07-16T13:59:00Z,4,4,164.16,completed,Afternoon,Adult,Fitness
+B08092,U0058,I0090,2026-07-16T15:59:00Z,4,1,119.79,completed,Afternoon,Mature,Guided Tours
+B08093,U0033,I0066,2026-07-16T16:59:00Z,3,1,30.62,completed,Afternoon,Established Adult,Beverage
+B08094,U0193,I0133,2026-07-16T16:59:00Z,4,1,7.27,completed,Afternoon,Senior,Concierge Services
+B08095,U0250,I0155,2026-07-16T16:59:00Z,5,1,116.26,completed,Afternoon,Young Adult,Meeting & Events
+B08096,U0773,I0068,2026-07-16T18:59:00Z,5,1,126.88,completed,Evening,Established Adult,Beverage
+B08097,U0013,I0155,2026-07-16T19:59:00Z,4,1,125.01,completed,Evening,Senior,Meeting & Events
+B08098,U0393,I0054,2026-07-16T23:59:00Z,4,1,214.69,completed,Night,Established Adult,Spa & Wellness
+B08099,U0006,I0192,2026-07-17T01:59:00Z,4,1,65.23,completed,Night,Adult,Entertainment
+B08100,U0123,I0125,2026-07-17T03:59:00Z,2,1,97.04,completed,Night,Senior,Laundry & Cleaning
+B08101,U0256,I0055,2026-07-17T05:59:00Z,4,1,103.89,completed,Morning,Adult,Spa & Wellness
+B08102,U0518,I0127,2026-07-17T06:59:00Z,5,2,160.14,completed,Morning,Senior,Laundry & Cleaning
+B08103,U0187,I0044,2026-07-17T08:59:00Z,5,1,43.57,completed,Morning,Established Adult,Room Service
+B08104,U0031,I0091,2026-07-17T09:59:00Z,4,1,42.24,completed,Morning,Mature,Guided Tours
+B08105,U0769,I0088,2026-07-17T15:59:00Z,4,2,149.13,completed,Afternoon,Middle-aged,Transportation
+B08106,U0155,I0030,2026-07-17T20:59:00Z,3,4,252.92,completed,Evening,Mature,Dining
+B08107,U0829,I0196,2026-07-17T20:59:00Z,4,3,72.15,completed,Evening,Mature,Entertainment
+B08108,U0303,I0151,2026-07-17T22:59:00Z,3,2,100.18,completed,Night,Middle-aged,Meeting & Events
+B08109,U0987,I0150,2026-07-18T01:59:00Z,2,2,450.66,completed,Night,Middle-aged,Meeting & Events
+B08110,U0406,I0029,2026-07-18T02:59:00Z,3,1,103.85,completed,Night,Senior,Dining
+B08111,U0428,I0177,2026-07-18T03:59:00Z,3,2,73.5,completed,Night,Established Adult,Retail & Souvenirs
+B08112,U0930,I0037,2026-07-18T06:59:00Z,5,1,87.13,completed,Morning,Senior,Room Service
+B08113,U0735,I0050,2026-07-18T08:59:00Z,4,3,180.62,completed,Morning,Middle-aged,Spa & Wellness
+B08114,U0329,I0021,2026-07-18T10:59:00Z,4,3,136.92,completed,Morning,Middle-aged,Dining
+B08115,U0723,I0058,2026-07-18T10:59:00Z,3,1,147.12,completed,Morning,Adult,Spa & Wellness
+B08116,U0268,I0082,2026-07-18T12:59:00Z,5,1,63.38,completed,Afternoon,Adult,Transportation
+B08117,U0985,I0169,2026-07-18T12:59:00Z,3,2,98.86,completed,Afternoon,Adult,Fitness
+B08118,U0061,I0080,2026-07-18T17:59:00Z,3,3,24.36,completed,Evening,Middle-aged,Transportation
+B08119,U0836,I0070,2026-07-18T18:59:00Z,4,1,46.22,completed,Evening,Middle-aged,Beverage
+B08120,U0998,I0101,2026-07-18T21:59:00Z,2,2,110.3,completed,Night,Mature,Guided Tours
+B08121,U0500,I0031,2026-07-18T22:59:00Z,3,1,61.38,completed,Night,Established Adult,Room Service
+B08122,U0789,I0082,2026-07-18T22:59:00Z,5,3,176.83,completed,Night,Mature,Transportation
+B08123,U0091,I0040,2026-07-18T23:59:00Z,4,2,159.42,completed,Night,Mature,Room Service
+B08124,U0360,I0114,2026-07-19T00:59:00Z,4,1,120.49,completed,Night,Young Adult,Recreation
+B08125,U0865,I0188,2026-07-19T00:59:00Z,4,1,79.37,completed,Night,Established Adult,Entertainment
+B08126,U0009,I0173,2026-07-19T01:59:00Z,4,1,118.21,completed,Night,Established Adult,Retail & Souvenirs
+B08127,U0919,I0021,2026-07-19T01:59:00Z,3,1,44.27,completed,Night,Established Adult,Dining
+B08128,U0089,I0111,2026-07-19T02:59:00Z,4,1,53.22,completed,Night,Established Adult,Recreation
+B08129,U0260,I0047,2026-07-19T02:59:00Z,5,1,58.39,completed,Night,Middle-aged,Spa & Wellness
+B08130,U0581,I0142,2026-07-19T02:59:00Z,4,1,104.23,completed,Night,Middle-aged,Concierge Services
+B08131,U0747,I0076,2026-07-19T06:59:00Z,3,1,111.42,completed,Morning,Young Adult,Transportation
+B08132,U0946,I0085,2026-07-19T06:59:00Z,4,2,236.96,completed,Morning,Middle-aged,Transportation
+B08133,U0196,I0038,2026-07-19T08:59:00Z,5,1,30.18,completed,Morning,Adult,Room Service
+B08134,U0926,I0042,2026-07-19T08:59:00Z,4,1,34.77,completed,Morning,Adult,Room Service
+B08135,U0454,I0085,2026-07-19T09:59:00Z,4,1,114.93,completed,Morning,Mature,Transportation
+B08136,U0444,I0038,2026-07-19T15:59:00Z,4,1,28.93,completed,Afternoon,Mature,Room Service
+B08137,U0346,I0132,2026-07-19T16:59:00Z,4,1,98.78,completed,Afternoon,Mature,Concierge Services
+B08138,U0114,I0047,2026-07-19T18:59:00Z,5,1,62.79,completed,Evening,Middle-aged,Spa & Wellness
+B08139,U0509,I0147,2026-07-19T19:59:00Z,2,1,184.43,completed,Evening,Mature,Meeting & Events
+B08140,U0708,I0037,2026-07-19T19:59:00Z,3,2,174.26,completed,Evening,Middle-aged,Room Service
+B08141,U0038,I0094,2026-07-20T02:59:00Z,3,1,86.88,completed,Night,Adult,Guided Tours
+B08142,U0560,I0016,2026-07-20T04:59:00Z,4,1,63.64,completed,Night,Middle-aged,Dining
+B08143,U0860,I0188,2026-07-20T04:59:00Z,4,1,81.82,completed,Night,Middle-aged,Entertainment
+B08144,U0538,I0061,2026-07-20T08:59:00Z,4,4,319.63,completed,Morning,Middle-aged,Beverage
+B08145,U0928,I0004,2026-07-20T09:59:00Z,4,1,174.6,completed,Morning,Established Adult,Accommodation Upgrade
+B08146,U0706,I0038,2026-07-20T12:59:00Z,3,2,62.22,completed,Afternoon,Adult,Room Service
+B08147,U0509,I0098,2026-07-20T13:59:00Z,5,1,176.92,completed,Afternoon,Mature,Guided Tours
+B08148,U0638,I0099,2026-07-20T14:59:00Z,4,4,683.92,completed,Afternoon,Middle-aged,Guided Tours
+B08149,U0882,I0026,2026-07-20T15:59:00Z,5,1,89.81,completed,Afternoon,Adult,Dining
+B08150,U0344,I0069,2026-07-20T17:59:00Z,4,2,76.92,completed,Evening,Middle-aged,Beverage
+B08151,U0619,I0199,2026-07-20T19:59:00Z,4,1,115.57,completed,Evening,Mature,Entertainment
+B08152,U0720,I0176,2026-07-20T19:59:00Z,5,1,94.58,completed,Evening,Established Adult,Retail & Souvenirs
+B08153,U0568,I0120,2026-07-20T21:59:00Z,2,1,51.89,completed,Night,Mature,Laundry & Cleaning
+B08154,U0517,I0083,2026-07-21T00:59:00Z,5,1,72.78,completed,Night,Mature,Transportation
+B08155,U0509,I0147,2026-07-21T04:59:00Z,4,2,368.85,completed,Night,Mature,Meeting & Events
+B08156,U0657,I0086,2026-07-21T05:59:00Z,2,1,65.12,completed,Morning,Mature,Transportation
+B08157,U0061,I0163,2026-07-21T09:59:00Z,3,2,176.52,completed,Morning,Middle-aged,Fitness
+B08158,U0364,I0031,2026-07-21T11:59:00Z,3,1,57.08,completed,Morning,Adult,Room Service
+B08159,U0489,I0035,2026-07-21T12:59:00Z,3,1,13.06,completed,Afternoon,Established Adult,Room Service
+B08160,U0749,I0199,2026-07-21T15:59:00Z,4,1,119.14,completed,Afternoon,Established Adult,Entertainment
+B08161,U0707,I0066,2026-07-21T16:59:00Z,3,2,69.58,completed,Afternoon,Middle-aged,Beverage
+B08162,U0836,I0151,2026-07-21T18:59:00Z,4,1,50.09,completed,Evening,Middle-aged,Meeting & Events
+B08163,U0712,I0109,2026-07-22T03:59:00Z,5,1,45.77,completed,Night,Established Adult,Recreation
+B08164,U0080,I0060,2026-07-22T05:59:00Z,4,1,227.39,completed,Morning,Middle-aged,Spa & Wellness
+B08165,U0109,I0069,2026-07-22T05:59:00Z,4,3,110.62,completed,Morning,Adult,Beverage
+B08166,U0882,I0148,2026-07-22T05:59:00Z,4,2,386.22,completed,Morning,Adult,Meeting & Events
+B08167,U0291,I0058,2026-07-22T06:59:00Z,3,1,129.47,completed,Morning,Young Adult,Spa & Wellness
+B08168,U0109,I0145,2026-07-22T07:59:00Z,4,1,201.48,completed,Morning,Adult,Meeting & Events
+B08169,U0899,I0198,2026-07-22T07:59:00Z,4,3,177.39,completed,Morning,Middle-aged,Entertainment
+B08170,U0277,I0138,2026-07-22T09:59:00Z,4,1,124.39,completed,Morning,Established Adult,Concierge Services
+B08171,U0062,I0088,2026-07-22T10:59:00Z,5,1,71.49,completed,Morning,Mature,Transportation
+B08172,U0426,I0077,2026-07-22T10:59:00Z,5,1,27.95,completed,Morning,Middle-aged,Transportation
+B08173,U0925,I0193,2026-07-22T11:59:00Z,4,1,104.24,completed,Morning,Middle-aged,Entertainment
+B08174,U0878,I0199,2026-07-22T12:59:00Z,4,3,357.42,completed,Afternoon,Adult,Entertainment
+B08175,U0763,I0113,2026-07-22T13:59:00Z,5,1,71.01,completed,Afternoon,Mature,Recreation
+B08176,U0901,I0043,2026-07-22T14:59:00Z,3,4,127.42,completed,Afternoon,Established Adult,Room Service
+B08177,U0528,I0066,2026-07-22T15:59:00Z,4,1,34.79,completed,Afternoon,Adult,Beverage
+B08178,U0371,I0199,2026-07-22T16:59:00Z,2,2,231.13,completed,Afternoon,Mature,Entertainment
+B08179,U0549,I0059,2026-07-22T16:59:00Z,5,1,162.7,completed,Afternoon,Middle-aged,Spa & Wellness
+B08180,U0507,I0042,2026-07-22T18:59:00Z,5,1,34.77,completed,Evening,Mature,Room Service
+B08181,U0862,I0197,2026-07-22T18:59:00Z,4,3,131.83,completed,Evening,Established Adult,Entertainment
+B08182,U0419,I0080,2026-07-22T19:59:00Z,4,1,7.55,completed,Evening,Senior,Transportation
+B08183,U0800,I0143,2026-07-22T19:59:00Z,5,1,64.55,completed,Evening,Established Adult,Concierge Services
+B08184,U0106,I0167,2026-07-22T20:59:00Z,2,1,8.7,completed,Evening,Established Adult,Fitness
+B08185,U0729,I0122,2026-07-22T21:59:00Z,4,1,26.55,completed,Night,Middle-aged,Laundry & Cleaning
+B08186,U0888,I0021,2026-07-22T21:59:00Z,4,1,45.64,completed,Night,Adult,Dining
+B08187,U0142,I0053,2026-07-22T22:59:00Z,4,1,127.51,completed,Night,Established Adult,Spa & Wellness
+B08188,U0087,I0169,2026-07-23T01:59:00Z,4,1,47.95,completed,Night,Middle-aged,Fitness
+B08189,U0815,I0188,2026-07-23T01:59:00Z,4,1,81.82,completed,Night,Established Adult,Entertainment
+B08190,U0752,I0169,2026-07-23T03:59:00Z,4,2,91.94,completed,Night,Mature,Fitness
+B08191,U0614,I0002,2026-07-23T04:59:00Z,5,1,120.0,completed,Night,Adult,Accommodation Upgrade
+B08192,U0836,I0068,2026-07-23T04:59:00Z,5,1,126.88,completed,Night,Middle-aged,Beverage
+B08193,U0611,I0078,2026-07-23T07:59:00Z,4,3,75.97,completed,Morning,Middle-aged,Transportation
+B08194,U0243,I0022,2026-07-23T09:59:00Z,5,1,29.55,completed,Morning,Middle-aged,Dining
+B08195,U0106,I0188,2026-07-23T10:59:00Z,3,3,245.46,completed,Morning,Established Adult,Entertainment
+B08196,U0532,I0170,2026-07-23T10:59:00Z,4,1,95.64,completed,Morning,Adult,Fitness
+B08197,U0605,I0007,2026-07-23T14:59:00Z,5,3,540.0,completed,Afternoon,Mature,Accommodation Upgrade
+B08198,U0399,I0026,2026-07-23T15:59:00Z,4,1,89.81,completed,Afternoon,Senior,Dining
+B08199,U0781,I0126,2026-07-23T16:59:00Z,4,1,94.69,completed,Afternoon,Middle-aged,Laundry & Cleaning
+B08200,U0003,I0109,2026-07-23T19:59:00Z,5,1,45.77,completed,Evening,Adult,Recreation
+B08201,U0646,I0050,2026-07-23T19:59:00Z,5,1,56.97,completed,Evening,Established Adult,Spa & Wellness
+B08202,U0504,I0198,2026-07-23T21:59:00Z,5,1,54.99,completed,Night,Middle-aged,Entertainment
+B08203,U0547,I0116,2026-07-24T00:59:00Z,3,3,290.04,completed,Night,Adult,Recreation
+B08204,U0587,I0120,2026-07-24T01:59:00Z,2,1,53.49,completed,Night,Middle-aged,Laundry & Cleaning
+B08205,U0396,I0120,2026-07-24T02:59:00Z,4,1,53.49,completed,Night,Established Adult,Laundry & Cleaning
+B08206,U0964,I0183,2026-07-24T02:59:00Z,4,4,342.4,completed,Night,Established Adult,Retail & Souvenirs
+B08207,U0041,I0096,2026-07-24T04:59:00Z,4,3,535.59,completed,Night,Middle-aged,Guided Tours
+B08208,U0230,I0029,2026-07-24T04:59:00Z,3,1,103.85,completed,Night,Adult,Dining
+B08209,U0916,I0022,2026-07-24T06:59:00Z,5,3,82.44,completed,Morning,Mature,Dining
+B08210,U0428,I0021,2026-07-24T07:59:00Z,3,3,136.92,completed,Morning,Established Adult,Dining
+B08211,U0178,I0175,2026-07-24T08:59:00Z,4,1,80.49,completed,Morning,Young Adult,Retail & Souvenirs
+B08212,U0274,I0134,2026-07-24T08:59:00Z,4,1,31.65,completed,Morning,Adult,Concierge Services
+B08213,U0244,I0059,2026-07-24T10:59:00Z,4,1,162.7,completed,Morning,Middle-aged,Spa & Wellness
+B08214,U0372,I0137,2026-07-24T10:59:00Z,4,1,62.27,completed,Morning,Mature,Concierge Services
+B08215,U0908,I0098,2026-07-24T11:59:00Z,4,2,364.78,completed,Morning,Middle-aged,Guided Tours
+B08216,U0324,I0044,2026-07-24T13:59:00Z,5,1,43.57,completed,Afternoon,Mature,Room Service
+B08217,U0762,I0055,2026-07-24T15:59:00Z,4,3,274.27,completed,Afternoon,Middle-aged,Spa & Wellness
+B08218,U0143,I0157,2026-07-24T17:59:00Z,4,1,104.23,completed,Evening,Mature,Meeting & Events
+B08219,U0925,I0071,2026-07-24T17:59:00Z,4,2,111.12,completed,Evening,Middle-aged,Beverage
+B08220,U0462,I0134,2026-07-24T20:59:00Z,5,1,30.7,completed,Evening,Middle-aged,Concierge Services
+B08221,U0643,I0097,2026-07-24T20:59:00Z,5,1,217.31,completed,Evening,Middle-aged,Guided Tours
+B08222,U0981,I0115,2026-07-24T21:59:00Z,5,1,37.66,completed,Night,Mature,Recreation
+B08223,U0983,I0016,2026-07-24T21:59:00Z,4,1,61.73,completed,Night,Middle-aged,Dining
+B08224,U0039,I0098,2026-07-24T23:59:00Z,5,1,169.62,completed,Night,Established Adult,Guided Tours
+B08225,U0371,I0199,2026-07-25T02:59:00Z,2,1,115.57,completed,Night,Mature,Entertainment
+B08226,U0379,I0133,2026-07-25T02:59:00Z,3,1,7.68,completed,Night,Middle-aged,Concierge Services
+B08227,U0875,I0193,2026-07-25T04:59:00Z,4,1,101.11,completed,Night,Middle-aged,Entertainment
+B08228,U0232,I0012,2026-07-25T05:59:00Z,3,1,180.0,completed,Morning,Adult,Accommodation Upgrade
+B08229,U0265,I0029,2026-07-25T08:59:00Z,4,2,201.47,completed,Morning,Middle-aged,Dining
+B08230,U0467,I0167,2026-07-25T08:59:00Z,4,4,34.8,completed,Morning,Middle-aged,Fitness
+B08231,U0600,I0007,2026-07-25T09:59:00Z,5,4,720.0,completed,Morning,Middle-aged,Accommodation Upgrade
+B08232,U0093,I0099,2026-07-25T15:59:00Z,4,1,178.33,completed,Afternoon,Young Adult,Guided Tours
+B08233,U0343,I0018,2026-07-25T18:59:00Z,4,1,78.5,completed,Evening,Mature,Dining
+B08234,U0427,I0188,2026-07-25T19:59:00Z,4,2,163.64,completed,Evening,Middle-aged,Entertainment
+B08235,U0066,I0070,2026-07-25T20:59:00Z,4,4,171.94,completed,Evening,Established Adult,Beverage
+B08236,U0423,I0043,2026-07-25T21:59:00Z,3,3,101.0,completed,Night,Middle-aged,Room Service
+B08237,U0365,I0144,2026-07-25T23:59:00Z,4,2,46.3,completed,Night,Middle-aged,Concierge Services
+B08238,U0563,I0148,2026-07-25T23:59:00Z,3,3,597.24,completed,Night,Adult,Meeting & Events
+B08239,U0582,I0181,2026-07-26T01:59:00Z,3,2,226.18,completed,Night,Mature,Retail & Souvenirs
+B08240,U0390,I0137,2026-07-26T02:59:00Z,4,1,62.27,completed,Night,Established Adult,Concierge Services
+B08241,U0753,I0154,2026-07-26T02:59:00Z,5,2,185.79,completed,Night,Young Adult,Meeting & Events
+B08242,U0802,I0021,2026-07-26T04:59:00Z,3,1,45.64,completed,Night,Established Adult,Dining
+B08243,U0021,I0163,2026-07-26T05:59:00Z,4,1,82.08,completed,Morning,Adult,Fitness
+B08244,U0451,I0152,2026-07-26T05:59:00Z,3,1,126.61,completed,Morning,Established Adult,Meeting & Events
+B08245,U0665,I0012,2026-07-26T06:59:00Z,3,2,360.0,completed,Morning,Middle-aged,Accommodation Upgrade
+B08246,U0424,I0125,2026-07-26T07:59:00Z,5,1,93.04,completed,Morning,Middle-aged,Laundry & Cleaning
+B08247,U1000,I0060,2026-07-26T10:59:00Z,3,1,206.29,completed,Morning,Young Adult,Spa & Wellness
+B08248,U0920,I0020,2026-07-26T13:59:00Z,5,1,81.69,completed,Afternoon,Senior,Dining
+B08249,U0629,I0163,2026-07-26T14:59:00Z,4,1,85.61,completed,Afternoon,Young Adult,Fitness
+B08250,U0980,I0109,2026-07-26T14:59:00Z,3,2,80.56,completed,Afternoon,Established Adult,Recreation
+B08251,U0453,I0125,2026-07-26T15:59:00Z,3,3,300.12,completed,Afternoon,Middle-aged,Laundry & Cleaning
+B08252,U0667,I0109,2026-07-26T20:59:00Z,4,1,45.77,completed,Evening,Senior,Recreation
+B08253,U0157,I0123,2026-07-26T21:59:00Z,4,3,121.0,completed,Night,Middle-aged,Laundry & Cleaning
+B08254,U0072,I0059,2026-07-26T22:59:00Z,4,4,615.82,completed,Night,Established Adult,Spa & Wellness
+B08255,U0388,I0088,2026-07-26T22:59:00Z,4,1,76.87,completed,Night,Established Adult,Transportation
+B08256,U0020,I0118,2026-07-27T02:59:00Z,4,2,243.74,completed,Night,Established Adult,Laundry & Cleaning
+B08257,U0856,I0175,2026-07-27T02:59:00Z,4,1,83.95,completed,Night,Senior,Retail & Souvenirs
+B08258,U0121,I0057,2026-07-27T05:59:00Z,4,1,87.57,completed,Morning,Middle-aged,Spa & Wellness
+B08259,U0582,I0075,2026-07-27T05:59:00Z,4,1,117.84,completed,Morning,Mature,Transportation
+B08260,U0022,I0091,2026-07-27T09:59:00Z,4,1,44.06,completed,Morning,Adult,Guided Tours
+B08261,U0603,I0095,2026-07-27T10:59:00Z,3,2,120.43,completed,Morning,Adult,Guided Tours
+B08262,U0930,I0132,2026-07-27T13:59:00Z,4,1,94.71,completed,Afternoon,Senior,Concierge Services
+B08263,U0233,I0040,2026-07-27T14:59:00Z,4,1,85.71,completed,Afternoon,Established Adult,Room Service
+B08264,U0365,I0147,2026-07-27T14:59:00Z,3,1,190.13,completed,Afternoon,Middle-aged,Meeting & Events
+B08265,U0533,I0034,2026-07-27T15:59:00Z,5,3,311.94,completed,Afternoon,Young Adult,Room Service
+B08266,U0263,I0176,2026-07-27T17:59:00Z,5,1,94.58,completed,Evening,Established Adult,Retail & Souvenirs
+B08267,U0930,I0106,2026-07-27T17:59:00Z,5,3,287.54,completed,Evening,Senior,Recreation
+B08268,U0301,I0014,2026-07-27T19:59:00Z,5,2,160.0,completed,Evening,Mature,Accommodation Upgrade
+B08269,U0021,I0099,2026-07-27T21:59:00Z,4,1,170.98,completed,Night,Adult,Guided Tours
+B08270,U0864,I0060,2026-07-27T21:59:00Z,3,2,454.77,completed,Night,Mature,Spa & Wellness
+B08271,U0230,I0069,2026-07-27T22:59:00Z,5,1,39.65,completed,Night,Adult,Beverage
+B08272,U0173,I0078,2026-07-27T23:59:00Z,5,2,54.46,completed,Night,Adult,Transportation
+B08273,U0665,I0005,2026-07-28T00:59:00Z,5,3,240.0,completed,Night,Middle-aged,Accommodation Upgrade
+B08274,U0516,I0003,2026-07-28T03:59:00Z,4,1,260.0,completed,Night,Middle-aged,Accommodation Upgrade
+B08275,U0468,I0068,2026-07-28T05:59:00Z,4,1,123.07,completed,Morning,Established Adult,Beverage
+B08276,U0968,I0167,2026-07-28T08:59:00Z,3,1,8.7,completed,Morning,Young Adult,Fitness
+B08277,U0894,I0167,2026-07-28T09:59:00Z,4,1,8.09,completed,Morning,Middle-aged,Fitness
+B08278,U0091,I0077,2026-07-28T10:59:00Z,4,2,51.99,completed,Morning,Mature,Transportation
+B08279,U0408,I0117,2026-07-28T10:59:00Z,4,2,58.1,completed,Morning,Middle-aged,Laundry & Cleaning
+B08280,U0167,I0110,2026-07-28T13:59:00Z,4,1,82.87,completed,Afternoon,Established Adult,Recreation
+B08281,U0429,I0028,2026-07-28T16:59:00Z,3,1,33.48,completed,Afternoon,Senior,Dining
+B08282,U0405,I0056,2026-07-28T17:59:00Z,5,2,356.74,completed,Evening,Established Adult,Spa & Wellness
+B08283,U0506,I0184,2026-07-28T17:59:00Z,5,1,32.68,completed,Evening,Middle-aged,Retail & Souvenirs
+B08284,U0965,I0098,2026-07-28T19:59:00Z,5,2,321.01,completed,Evening,Adult,Guided Tours
+B08285,U0363,I0023,2026-07-28T20:59:00Z,5,1,122.81,completed,Evening,Middle-aged,Dining
+B08286,U0878,I0005,2026-07-29T01:59:00Z,4,3,240.0,completed,Night,Adult,Accommodation Upgrade
+B08287,U0452,I0076,2026-07-29T02:59:00Z,4,1,119.81,completed,Night,Adult,Transportation
+B08288,U0822,I0136,2026-07-29T02:59:00Z,4,2,237.78,completed,Night,Established Adult,Concierge Services
+B08289,U0205,I0139,2026-07-29T03:59:00Z,3,1,17.31,completed,Night,Adult,Concierge Services
+B08290,U0295,I0181,2026-07-29T03:59:00Z,4,2,226.18,completed,Night,Senior,Retail & Souvenirs
+B08291,U0373,I0148,2026-07-29T03:59:00Z,4,1,199.08,completed,Night,Middle-aged,Meeting & Events
+B08292,U0377,I0026,2026-07-29T06:59:00Z,2,1,89.81,completed,Morning,Established Adult,Dining
+B08293,U0783,I0150,2026-07-29T10:59:00Z,4,1,225.33,completed,Morning,Established Adult,Meeting & Events
+B08294,U0568,I0188,2026-07-29T11:59:00Z,5,1,79.37,completed,Morning,Mature,Entertainment
+B08295,U0707,I0038,2026-07-29T11:59:00Z,5,1,31.11,completed,Morning,Middle-aged,Room Service
+B08296,U0331,I0005,2026-07-29T12:59:00Z,4,1,80.0,completed,Afternoon,Middle-aged,Accommodation Upgrade
+B08297,U0523,I0165,2026-07-29T13:59:00Z,4,1,117.85,completed,Afternoon,Mature,Fitness
+B08298,U0930,I0133,2026-07-29T13:59:00Z,4,2,15.36,completed,Afternoon,Senior,Concierge Services
+B08299,U0304,I0042,2026-07-29T19:59:00Z,4,1,33.73,completed,Evening,Established Adult,Room Service
+B08300,U0237,I0143,2026-07-29T21:59:00Z,5,4,250.45,completed,Night,Mature,Concierge Services
+B08301,U0419,I0012,2026-07-29T21:59:00Z,2,1,167.4,completed,Night,Senior,Accommodation Upgrade
+B08302,U0856,I0191,2026-07-29T22:59:00Z,2,1,93.61,completed,Night,Senior,Entertainment
+B08303,U0062,I0021,2026-07-30T00:59:00Z,3,1,42.45,completed,Night,Mature,Dining
+B08304,U0830,I0145,2026-07-30T00:59:00Z,5,1,216.64,completed,Night,Adult,Meeting & Events
+B08305,U0119,I0051,2026-07-30T02:59:00Z,4,1,190.76,completed,Night,Adult,Spa & Wellness
+B08306,U0304,I0028,2026-07-30T03:59:00Z,3,2,66.97,completed,Night,Established Adult,Dining
+B08307,U0168,I0123,2026-07-30T04:59:00Z,4,2,86.74,completed,Night,Middle-aged,Laundry & Cleaning
+B08308,U0434,I0186,2026-07-30T09:59:00Z,4,3,87.56,completed,Morning,Mature,Retail & Souvenirs
+B08309,U0829,I0166,2026-07-30T09:59:00Z,5,1,23.42,completed,Morning,Mature,Fitness
+B08310,U0294,I0122,2026-07-30T15:59:00Z,4,2,53.1,completed,Afternoon,Young Adult,Laundry & Cleaning
+B08311,U0310,I0004,2026-07-30T17:59:00Z,4,2,349.2,completed,Evening,Young Adult,Accommodation Upgrade
+B08312,U0157,I0087,2026-07-30T18:59:00Z,4,1,52.05,completed,Evening,Middle-aged,Transportation
+B08313,U0408,I0053,2026-07-30T18:59:00Z,3,1,131.45,completed,Evening,Middle-aged,Spa & Wellness
+B08314,U0426,I0119,2026-07-30T19:59:00Z,4,1,103.3,completed,Evening,Middle-aged,Laundry & Cleaning
+B08315,U0303,I0053,2026-07-30T20:59:00Z,3,1,131.45,completed,Evening,Middle-aged,Spa & Wellness
+B08316,U0062,I0175,2026-07-31T02:59:00Z,3,1,80.49,completed,Night,Mature,Retail & Souvenirs
+B08317,U0827,I0029,2026-07-31T03:59:00Z,4,1,103.85,completed,Night,Adult,Dining
+B08318,U0257,I0071,2026-07-31T04:59:00Z,5,3,166.68,completed,Night,Middle-aged,Beverage
+B08319,U0037,I0002,2026-07-31T08:59:00Z,2,1,120.0,completed,Morning,Young Adult,Accommodation Upgrade
+B08320,U0509,I0134,2026-07-31T09:59:00Z,4,2,61.4,completed,Morning,Mature,Concierge Services
+B08321,U0527,I0023,2026-07-31T10:59:00Z,4,1,114.21,completed,Morning,Senior,Dining
+B08322,U0608,I0088,2026-07-31T12:59:00Z,4,1,71.49,completed,Afternoon,Mature,Transportation
+B08323,U0541,I0003,2026-07-31T14:59:00Z,3,1,260.0,completed,Afternoon,Middle-aged,Accommodation Upgrade
+B08324,U0667,I0109,2026-07-31T14:59:00Z,5,2,91.54,completed,Afternoon,Senior,Recreation
+B08325,U0279,I0049,2026-07-31T18:59:00Z,4,2,316.8,completed,Evening,Established Adult,Spa & Wellness
+B08326,U0743,I0122,2026-07-31T22:59:00Z,3,1,26.55,completed,Night,Middle-aged,Laundry & Cleaning
+B08327,U0366,I0149,2026-08-01T00:59:00Z,3,1,207.69,completed,Night,Adult,Meeting & Events
+B08328,U0999,I0170,2026-08-01T04:59:00Z,5,1,98.6,completed,Night,Established Adult,Fitness
+B08329,U0489,I0069,2026-08-01T13:59:00Z,4,1,34.89,completed,Afternoon,Established Adult,Beverage
+B08330,U0579,I0167,2026-08-01T13:59:00Z,5,2,17.4,completed,Afternoon,Middle-aged,Fitness
+B08331,U0066,I0098,2026-08-01T17:59:00Z,4,3,508.87,completed,Evening,Established Adult,Guided Tours
+B08332,U0087,I0158,2026-08-01T18:59:00Z,3,1,66.54,completed,Evening,Middle-aged,Meeting & Events
+B08333,U0650,I0158,2026-08-01T18:59:00Z,1,1,66.54,completed,Evening,Established Adult,Meeting & Events
+B08334,U0365,I0135,2026-08-01T20:59:00Z,4,1,80.01,completed,Evening,Middle-aged,Concierge Services
+B08335,U0218,I0023,2026-08-02T00:59:00Z,4,4,491.24,completed,Night,Adult,Dining
+B08336,U0860,I0188,2026-08-02T02:59:00Z,5,2,163.64,completed,Night,Middle-aged,Entertainment
+B08337,U0536,I0198,2026-08-02T05:59:00Z,4,3,177.39,completed,Morning,Established Adult,Entertainment
+B08338,U0021,I0071,2026-08-02T07:59:00Z,4,1,51.67,completed,Morning,Adult,Beverage
+B08339,U0191,I0004,2026-08-02T09:59:00Z,5,2,349.2,completed,Morning,Mature,Accommodation Upgrade
+B08340,U0342,I0116,2026-08-02T09:59:00Z,5,3,290.04,completed,Morning,Established Adult,Recreation
+B08341,U0563,I0159,2026-08-02T10:59:00Z,4,1,42.31,completed,Morning,Adult,Fitness
+B08342,U0694,I0085,2026-08-02T11:59:00Z,5,3,355.44,completed,Morning,Established Adult,Transportation
+B08343,U0798,I0098,2026-08-02T12:59:00Z,4,1,176.92,completed,Afternoon,Young Adult,Guided Tours
+B08344,U0256,I0155,2026-08-02T14:59:00Z,5,1,125.01,completed,Afternoon,Adult,Meeting & Events
+B08345,U0500,I0140,2026-08-02T14:59:00Z,3,3,132.9,completed,Afternoon,Established Adult,Concierge Services
+B08346,U0531,I0125,2026-08-02T14:59:00Z,3,1,100.04,completed,Afternoon,Adult,Laundry & Cleaning
+B08347,U0750,I0043,2026-08-02T14:59:00Z,5,2,72.4,completed,Afternoon,Senior,Room Service
+B08348,U0872,I0185,2026-08-02T14:59:00Z,5,1,112.17,completed,Afternoon,Young Adult,Retail & Souvenirs
+B08349,U0231,I0095,2026-08-02T15:59:00Z,5,2,120.43,completed,Afternoon,Established Adult,Guided Tours
+B08350,U0254,I0181,2026-08-02T17:59:00Z,5,2,226.18,completed,Evening,Middle-aged,Retail & Souvenirs
+B08351,U0119,I0038,2026-08-02T18:59:00Z,1,2,57.86,completed,Evening,Adult,Room Service
+B08352,U0440,I0071,2026-08-02T20:59:00Z,4,1,53.89,completed,Evening,Established Adult,Beverage
+B08353,U0911,I0160,2026-08-02T20:59:00Z,4,1,21.04,completed,Evening,Middle-aged,Fitness
+B08354,U0423,I0092,2026-08-02T21:59:00Z,3,1,152.42,completed,Night,Middle-aged,Guided Tours
+B08355,U0310,I0002,2026-08-02T23:59:00Z,3,1,116.4,completed,Night,Young Adult,Accommodation Upgrade
+B08356,U0407,I0092,2026-08-03T00:59:00Z,3,2,327.78,completed,Night,Young Adult,Guided Tours
+B08357,U0297,I0089,2026-08-03T04:59:00Z,4,1,186.74,completed,Night,Adult,Guided Tours
+B08358,U0316,I0095,2026-08-03T04:59:00Z,4,2,113.96,completed,Night,Adult,Guided Tours
+B08359,U0547,I0071,2026-08-03T07:59:00Z,4,1,55.56,completed,Morning,Adult,Beverage
+B08360,U0062,I0069,2026-08-03T08:59:00Z,5,2,73.75,completed,Morning,Mature,Beverage
+B08361,U0915,I0148,2026-08-03T08:59:00Z,3,1,185.14,completed,Morning,Established Adult,Meeting & Events
+B08362,U0687,I0084,2026-08-03T10:59:00Z,4,2,75.74,completed,Morning,Established Adult,Transportation
+B08363,U0792,I0138,2026-08-03T11:59:00Z,4,1,120.66,completed,Morning,Middle-aged,Concierge Services
+B08364,U0555,I0160,2026-08-03T13:59:00Z,5,1,20.17,completed,Afternoon,Adult,Fitness
+B08365,U0391,I0170,2026-08-03T16:59:00Z,3,1,86.77,completed,Afternoon,Middle-aged,Fitness
+B08366,U0914,I0019,2026-08-03T16:59:00Z,4,1,98.6,completed,Afternoon,Adult,Dining
+B08367,U0996,I0198,2026-08-03T19:59:00Z,5,4,208.14,completed,Evening,Mature,Entertainment
+B08368,U0342,I0099,2026-08-03T20:59:00Z,4,1,183.85,completed,Evening,Established Adult,Guided Tours
+B08369,U0410,I0146,2026-08-03T22:59:00Z,5,2,319.06,completed,Night,Mature,Meeting & Events
+B08370,U0092,I0160,2026-08-04T01:59:00Z,4,1,19.09,completed,Night,Young Adult,Fitness
+B08371,U0254,I0191,2026-08-04T04:59:00Z,4,2,193.0,completed,Night,Middle-aged,Entertainment
+B08372,U0178,I0026,2026-08-04T06:59:00Z,3,4,344.43,completed,Morning,Young Adult,Dining
+B08373,U0558,I0170,2026-08-04T09:59:00Z,3,2,191.28,completed,Morning,Young Adult,Fitness
+B08374,U0650,I0188,2026-08-04T09:59:00Z,4,1,79.37,completed,Morning,Established Adult,Entertainment
+B08375,U0671,I0097,2026-08-04T10:59:00Z,4,1,226.66,completed,Morning,Adult,Guided Tours
+B08376,U0728,I0053,2026-08-04T11:59:00Z,3,4,525.8,completed,Morning,Young Adult,Spa & Wellness
+B08377,U0804,I0126,2026-08-04T11:59:00Z,5,1,94.69,completed,Morning,Established Adult,Laundry & Cleaning
+B08378,U0918,I0002,2026-08-04T15:59:00Z,5,3,334.8,completed,Afternoon,Middle-aged,Accommodation Upgrade
+B08379,U0100,I0138,2026-08-04T16:59:00Z,4,1,124.39,completed,Afternoon,Adult,Concierge Services
+B08380,U0663,I0014,2026-08-04T16:59:00Z,4,1,80.0,completed,Afternoon,Middle-aged,Accommodation Upgrade
+B08381,U0241,I0047,2026-08-04T17:59:00Z,5,1,60.91,completed,Evening,Senior,Spa & Wellness
+B08382,U0391,I0179,2026-08-04T19:59:00Z,4,3,75.0,completed,Evening,Middle-aged,Retail & Souvenirs
+B08383,U0209,I0192,2026-08-05T00:59:00Z,4,1,60.66,completed,Night,Mature,Entertainment
+B08384,U0607,I0081,2026-08-05T03:59:00Z,4,1,13.68,completed,Night,Young Adult,Transportation
+B08385,U0816,I0114,2026-08-05T03:59:00Z,3,2,248.44,completed,Night,Young Adult,Recreation
+B08386,U0070,I0163,2026-08-05T10:59:00Z,5,2,171.22,completed,Morning,Established Adult,Fitness
+B08387,U0841,I0079,2026-08-05T12:59:00Z,4,2,43.8,completed,Afternoon,Established Adult,Transportation
+B08388,U0948,I0002,2026-08-05T14:59:00Z,3,1,111.6,completed,Afternoon,Established Adult,Accommodation Upgrade
+B08389,U0051,I0121,2026-08-05T15:59:00Z,5,2,91.6,completed,Afternoon,Mature,Laundry & Cleaning
+B08390,U0091,I0073,2026-08-05T15:59:00Z,4,1,15.13,completed,Afternoon,Mature,Beverage
+B08391,U0703,I0058,2026-08-05T17:59:00Z,5,2,294.24,completed,Evening,Established Adult,Spa & Wellness
+B08392,U0753,I0044,2026-08-05T21:59:00Z,4,1,42.26,completed,Night,Young Adult,Room Service
+B08393,U0344,I0069,2026-08-05T22:59:00Z,5,2,76.92,completed,Night,Middle-aged,Beverage
+B08394,U0963,I0088,2026-08-05T22:59:00Z,5,1,71.49,completed,Night,Established Adult,Transportation
+B08395,U0210,I0023,2026-08-06T01:59:00Z,4,2,245.62,completed,Night,Established Adult,Dining
+B08396,U0237,I0143,2026-08-06T01:59:00Z,5,1,62.61,completed,Night,Mature,Concierge Services
+B08397,U0860,I0185,2026-08-06T02:59:00Z,4,2,231.28,completed,Night,Middle-aged,Retail & Souvenirs
+B08398,U0812,I0027,2026-08-06T04:59:00Z,4,2,209.39,completed,Night,Senior,Dining
+B08399,U0114,I0022,2026-08-06T05:59:00Z,4,2,59.1,completed,Morning,Middle-aged,Dining
+B08400,U0907,I0038,2026-08-06T05:59:00Z,5,1,28.93,completed,Morning,Senior,Room Service
+B08401,U0155,I0037,2026-08-06T07:59:00Z,5,1,93.69,completed,Morning,Mature,Room Service
+B08402,U0239,I0012,2026-08-06T07:59:00Z,4,1,174.6,completed,Morning,Middle-aged,Accommodation Upgrade
+B08403,U0114,I0167,2026-08-06T08:59:00Z,4,1,8.7,completed,Morning,Middle-aged,Fitness
+B08404,U0998,I0008,2026-08-06T09:59:00Z,5,3,240.0,completed,Morning,Mature,Accommodation Upgrade
+B08405,U0375,I0053,2026-08-06T10:59:00Z,5,3,382.52,completed,Morning,Young Adult,Spa & Wellness
+B08406,U0489,I0116,2026-08-06T11:59:00Z,4,1,85.08,completed,Morning,Established Adult,Recreation
+B08407,U0645,I0177,2026-08-06T11:59:00Z,5,2,73.5,completed,Morning,Young Adult,Retail & Souvenirs
+B08408,U0805,I0078,2026-08-06T12:59:00Z,3,3,75.97,completed,Afternoon,Middle-aged,Transportation
+B08409,U0048,I0065,2026-08-06T13:59:00Z,5,1,99.61,completed,Afternoon,Established Adult,Beverage
+B08410,U0856,I0158,2026-08-06T13:59:00Z,3,1,66.54,completed,Afternoon,Senior,Meeting & Events
+B08411,U0749,I0076,2026-08-06T20:59:00Z,5,1,119.81,completed,Evening,Established Adult,Transportation
+B08412,U0500,I0070,2026-08-06T22:59:00Z,4,4,184.88,completed,Night,Established Adult,Beverage
+B08413,U0982,I0065,2026-08-07T02:59:00Z,4,1,92.64,completed,Night,Mature,Beverage
+B08414,U0792,I0138,2026-08-07T06:59:00Z,4,2,241.32,completed,Morning,Middle-aged,Concierge Services
+B08415,U0888,I0109,2026-08-07T08:59:00Z,4,1,45.77,completed,Morning,Adult,Recreation
+B08416,U0884,I0169,2026-08-07T09:59:00Z,4,3,143.84,completed,Morning,Established Adult,Fitness
+B08417,U0895,I0002,2026-08-07T10:59:00Z,4,4,465.6,completed,Morning,Senior,Accommodation Upgrade
+B08418,U0769,I0007,2026-08-07T14:59:00Z,4,1,174.6,completed,Afternoon,Middle-aged,Accommodation Upgrade
+B08419,U0440,I0002,2026-08-07T16:59:00Z,4,1,116.4,completed,Afternoon,Established Adult,Accommodation Upgrade
+B08420,U0536,I0021,2026-08-07T16:59:00Z,5,1,45.64,completed,Afternoon,Established Adult,Dining
+B08421,U0658,I0147,2026-08-07T16:59:00Z,4,1,176.82,completed,Afternoon,Middle-aged,Meeting & Events
+B08422,U0433,I0086,2026-08-07T19:59:00Z,4,1,62.43,completed,Evening,Mature,Transportation
+B08423,U0542,I0148,2026-08-07T19:59:00Z,4,1,193.11,completed,Evening,Adult,Meeting & Events
+B08424,U0857,I0099,2026-08-07T19:59:00Z,3,1,178.33,completed,Evening,Middle-aged,Guided Tours
+B08425,U0119,I0094,2026-08-07T20:59:00Z,4,1,86.88,completed,Evening,Adult,Guided Tours
+B08426,U0840,I0138,2026-08-07T20:59:00Z,3,1,120.66,completed,Evening,Young Adult,Concierge Services
+B08427,U0245,I0055,2026-08-07T21:59:00Z,5,1,100.77,completed,Night,Senior,Spa & Wellness
+B08428,U0183,I0085,2026-08-07T23:59:00Z,3,2,229.85,completed,Night,Mature,Transportation
+B08429,U0764,I0007,2026-08-08T00:59:00Z,4,3,523.8,completed,Night,Middle-aged,Accommodation Upgrade
+B08430,U0155,I0194,2026-08-08T01:59:00Z,4,1,63.43,completed,Night,Mature,Entertainment
+B08431,U0437,I0094,2026-08-08T03:59:00Z,4,1,90.62,completed,Night,Established Adult,Guided Tours
+B08432,U0359,I0130,2026-08-08T06:59:00Z,4,1,106.27,completed,Morning,Senior,Laundry & Cleaning
+B08433,U0459,I0176,2026-08-08T06:59:00Z,4,3,292.53,completed,Morning,Adult,Retail & Souvenirs
+B08434,U0398,I0199,2026-08-08T07:59:00Z,4,1,110.8,completed,Morning,Adult,Entertainment
+B08435,U0590,I0054,2026-08-08T07:59:00Z,4,1,214.69,completed,Morning,Adult,Spa & Wellness
+B08436,U0793,I0094,2026-08-08T08:59:00Z,5,1,90.62,completed,Morning,Middle-aged,Guided Tours
+B08437,U0339,I0140,2026-08-08T11:59:00Z,4,1,38.98,completed,Morning,Established Adult,Concierge Services
+B08438,U0636,I0118,2026-08-08T16:59:00Z,4,1,116.85,completed,Afternoon,Established Adult,Laundry & Cleaning
+B08439,U0362,I0151,2026-08-08T17:59:00Z,4,4,194.35,completed,Evening,Adult,Meeting & Events
+B08440,U0735,I0101,2026-08-08T17:59:00Z,4,4,205.16,completed,Evening,Middle-aged,Guided Tours
+B08441,U0167,I0110,2026-08-08T19:59:00Z,4,3,248.6,completed,Evening,Established Adult,Recreation
+B08442,U0980,I0131,2026-08-08T20:59:00Z,2,2,186.16,completed,Evening,Established Adult,Concierge Services
+B08443,U1000,I0022,2026-08-08T20:59:00Z,4,1,26.0,completed,Evening,Young Adult,Dining
+B08444,U0671,I0132,2026-08-09T00:59:00Z,2,4,395.14,completed,Night,Adult,Concierge Services
+B08445,U0044,I0026,2026-08-09T01:59:00Z,4,1,89.81,completed,Night,Mature,Dining
+B08446,U0406,I0058,2026-08-09T07:59:00Z,4,1,147.12,completed,Morning,Senior,Spa & Wellness
+B08447,U0547,I0143,2026-08-09T09:59:00Z,5,2,129.1,completed,Morning,Adult,Concierge Services
+B08448,U0817,I0007,2026-08-09T09:59:00Z,4,1,180.0,completed,Morning,Middle-aged,Accommodation Upgrade
+B08449,U0158,I0034,2026-08-09T10:59:00Z,4,2,207.96,completed,Morning,Established Adult,Room Service
+B08450,U0394,I0022,2026-08-09T19:59:00Z,4,2,59.1,completed,Evening,Young Adult,Dining
+B08451,U0319,I0124,2026-08-09T20:59:00Z,3,2,91.38,completed,Evening,Senior,Laundry & Cleaning
+B08452,U0796,I0060,2026-08-09T21:59:00Z,3,2,468.84,completed,Night,Established Adult,Spa & Wellness
+B08453,U0585,I0193,2026-08-09T23:59:00Z,4,1,104.24,completed,Night,Senior,Entertainment
+B08454,U0749,I0029,2026-08-10T00:59:00Z,4,2,207.7,completed,Night,Established Adult,Dining
+B08455,U0161,I0175,2026-08-10T01:59:00Z,5,1,83.95,completed,Night,Senior,Retail & Souvenirs
+B08456,U0365,I0094,2026-08-10T01:59:00Z,5,1,93.42,completed,Night,Middle-aged,Guided Tours
+B08457,U0932,I0193,2026-08-10T02:59:00Z,2,1,96.94,completed,Night,Adult,Entertainment
+B08458,U0249,I0085,2026-08-10T06:59:00Z,4,2,236.96,completed,Morning,Middle-aged,Transportation
+B08459,U0975,I0104,2026-08-10T08:59:00Z,5,2,215.86,completed,Morning,Adult,Recreation
+B08460,U0226,I0066,2026-08-10T11:59:00Z,5,2,64.71,completed,Morning,Established Adult,Beverage
+B08461,U0508,I0091,2026-08-10T15:59:00Z,4,1,45.42,completed,Afternoon,Established Adult,Guided Tours
+B08462,U0086,I0020,2026-08-10T16:59:00Z,5,2,185.66,completed,Afternoon,Mature,Dining
+B08463,U0342,I0085,2026-08-10T16:59:00Z,4,1,118.48,completed,Afternoon,Established Adult,Transportation
+B08464,U0034,I0182,2026-08-10T20:59:00Z,4,2,111.64,completed,Evening,Established Adult,Retail & Souvenirs
+B08465,U0249,I0019,2026-08-10T22:59:00Z,4,1,98.6,completed,Night,Middle-aged,Dining
+B08466,U0049,I0125,2026-08-11T02:59:00Z,4,1,93.04,completed,Night,Mature,Laundry & Cleaning
+B08467,U0516,I0098,2026-08-11T03:59:00Z,4,1,182.39,completed,Night,Middle-aged,Guided Tours
+B08468,U0184,I0134,2026-08-11T04:59:00Z,3,3,92.1,completed,Night,Established Adult,Concierge Services
+B08469,U0020,I0152,2026-08-11T05:59:00Z,5,4,558.25,completed,Morning,Established Adult,Meeting & Events
+B08470,U0247,I0126,2026-08-11T08:59:00Z,5,1,94.69,completed,Morning,Middle-aged,Laundry & Cleaning
+B08471,U0304,I0158,2026-08-11T08:59:00Z,3,1,66.54,completed,Morning,Established Adult,Meeting & Events
+B08472,U0017,I0060,2026-08-11T10:59:00Z,4,1,234.42,completed,Morning,Young Adult,Spa & Wellness
+B08473,U0862,I0197,2026-08-11T11:59:00Z,3,3,131.83,completed,Morning,Established Adult,Entertainment
+B08474,U0865,I0164,2026-08-11T11:59:00Z,3,2,51.64,completed,Morning,Established Adult,Fitness
+B08475,U0080,I0054,2026-08-11T12:59:00Z,4,1,223.92,completed,Afternoon,Middle-aged,Spa & Wellness
+B08476,U0311,I0168,2026-08-11T12:59:00Z,4,1,10.56,completed,Afternoon,Senior,Fitness
+B08477,U0781,I0125,2026-08-11T19:59:00Z,5,1,100.04,completed,Evening,Middle-aged,Laundry & Cleaning
+B08478,U0885,I0158,2026-08-11T22:59:00Z,4,4,266.17,completed,Night,Senior,Meeting & Events
+B08479,U0247,I0134,2026-08-12T00:59:00Z,4,1,31.65,completed,Night,Middle-aged,Concierge Services
+B08480,U0747,I0008,2026-08-12T01:59:00Z,4,2,148.8,completed,Night,Young Adult,Accommodation Upgrade
+B08481,U0796,I0167,2026-08-12T03:59:00Z,4,1,8.7,completed,Night,Established Adult,Fitness
+B08482,U0568,I0059,2026-08-12T07:59:00Z,5,1,169.7,completed,Morning,Mature,Spa & Wellness
+B08483,U0175,I0053,2026-08-12T08:59:00Z,4,2,255.01,completed,Morning,Adult,Spa & Wellness
+B08484,U0735,I0170,2026-08-12T10:59:00Z,4,1,91.7,completed,Morning,Middle-aged,Fitness
+B08485,U0936,I0016,2026-08-12T10:59:00Z,4,1,63.64,completed,Morning,Established Adult,Dining
+B08486,U0226,I0036,2026-08-12T11:59:00Z,5,4,158.7,completed,Morning,Established Adult,Room Service
+B08487,U0286,I0069,2026-08-12T14:59:00Z,3,1,39.65,completed,Afternoon,Adult,Beverage
+B08488,U0313,I0020,2026-08-12T14:59:00Z,4,1,92.83,completed,Afternoon,Adult,Dining
+B08489,U0473,I0195,2026-08-12T14:59:00Z,4,3,126.57,completed,Afternoon,Established Adult,Entertainment
+B08490,U0747,I0186,2026-08-12T17:59:00Z,4,1,27.98,completed,Evening,Young Adult,Retail & Souvenirs
+B08491,U0397,I0164,2026-08-12T20:59:00Z,4,2,53.24,completed,Evening,Established Adult,Fitness
+B08492,U0695,I0016,2026-08-12T20:59:00Z,4,1,61.73,completed,Evening,Adult,Dining
+B08493,U0933,I0151,2026-08-12T22:59:00Z,5,1,50.09,completed,Night,Established Adult,Meeting & Events
+B08494,U0177,I0066,2026-08-12T23:59:00Z,4,3,101.24,completed,Night,Middle-aged,Beverage
+B08495,U0467,I0197,2026-08-13T00:59:00Z,3,1,47.25,completed,Night,Middle-aged,Entertainment
+B08496,U0043,I0134,2026-08-13T01:59:00Z,3,1,29.43,completed,Night,Established Adult,Concierge Services
+B08497,U0725,I0062,2026-08-13T02:59:00Z,4,1,56.11,completed,Night,Established Adult,Beverage
+B08498,U0943,I0149,2026-08-13T14:59:00Z,3,3,642.33,completed,Afternoon,Established Adult,Meeting & Events
+B08499,U0975,I0152,2026-08-13T16:59:00Z,4,1,143.88,completed,Afternoon,Adult,Meeting & Events
+B08500,U0116,I0067,2026-08-13T18:59:00Z,4,1,20.9,completed,Evening,Middle-aged,Beverage
+B08501,U0489,I0071,2026-08-13T20:59:00Z,4,1,48.89,completed,Evening,Established Adult,Beverage
+B08502,U0366,I0086,2026-08-13T21:59:00Z,3,1,65.12,completed,Night,Adult,Transportation
+B08503,U0144,I0080,2026-08-13T23:59:00Z,5,1,8.12,completed,Night,Mature,Transportation
+B08504,U0753,I0154,2026-08-13T23:59:00Z,4,1,92.9,completed,Night,Young Adult,Meeting & Events
+B08505,U0629,I0121,2026-08-14T00:59:00Z,5,1,44.43,completed,Night,Young Adult,Laundry & Cleaning
+B08506,U0810,I0050,2026-08-14T02:59:00Z,5,1,64.74,completed,Night,Established Adult,Spa & Wellness
+B08507,U0124,I0146,2026-08-14T05:59:00Z,5,1,154.74,completed,Morning,Established Adult,Meeting & Events
+B08508,U0284,I0028,2026-08-14T06:59:00Z,4,1,33.48,completed,Morning,Young Adult,Dining
+B08509,U0761,I0040,2026-08-14T07:59:00Z,5,1,85.71,completed,Morning,Middle-aged,Room Service
+B08510,U0993,I0170,2026-08-14T08:59:00Z,4,2,173.54,completed,Morning,Established Adult,Fitness
+B08511,U0001,I0193,2026-08-14T09:59:00Z,4,1,104.24,completed,Morning,Middle-aged,Entertainment
+B08512,U0216,I0164,2026-08-14T09:59:00Z,5,1,25.82,completed,Morning,Established Adult,Fitness
+B08513,U0640,I0088,2026-08-14T09:59:00Z,5,1,76.87,completed,Morning,Senior,Transportation
+B08514,U0394,I0193,2026-08-14T12:59:00Z,4,1,104.24,completed,Afternoon,Young Adult,Entertainment
+B08515,U0979,I0143,2026-08-14T12:59:00Z,5,2,125.23,completed,Afternoon,Middle-aged,Concierge Services
+B08516,U0080,I0109,2026-08-14T13:59:00Z,4,1,44.4,completed,Afternoon,Middle-aged,Recreation
+B08517,U0268,I0151,2026-08-14T17:59:00Z,4,2,100.18,completed,Evening,Adult,Meeting & Events
+B08518,U0729,I0028,2026-08-14T17:59:00Z,5,1,34.52,completed,Evening,Middle-aged,Dining
+B08519,U0308,I0145,2026-08-14T19:59:00Z,3,3,604.43,completed,Evening,Middle-aged,Meeting & Events
+B08520,U0406,I0050,2026-08-14T19:59:00Z,4,2,129.48,completed,Evening,Senior,Spa & Wellness
+B08521,U0361,I0150,2026-08-14T20:59:00Z,2,1,209.56,completed,Evening,Established Adult,Meeting & Events
+B08522,U0814,I0021,2026-08-14T21:59:00Z,3,2,88.54,completed,Night,Adult,Dining
+B08523,U0323,I0071,2026-08-15T04:59:00Z,4,3,155.01,completed,Night,Established Adult,Beverage
+B08524,U0796,I0132,2026-08-15T05:59:00Z,5,3,305.52,completed,Morning,Established Adult,Concierge Services
+B08525,U0559,I0062,2026-08-15T10:59:00Z,4,2,120.66,completed,Morning,Adult,Beverage
+B08526,U0674,I0194,2026-08-15T10:59:00Z,5,4,253.72,completed,Morning,Adult,Entertainment
+B08527,U0793,I0111,2026-08-15T14:59:00Z,4,1,55.51,completed,Afternoon,Middle-aged,Recreation
+B08528,U0878,I0105,2026-08-15T14:59:00Z,4,1,125.54,completed,Afternoon,Adult,Recreation
+B08529,U0972,I0096,2026-08-15T16:59:00Z,2,1,184.05,completed,Afternoon,Established Adult,Guided Tours
+B08530,U0233,I0138,2026-08-15T21:59:00Z,3,1,124.39,completed,Night,Established Adult,Concierge Services
+B08531,U0327,I0014,2026-08-15T23:59:00Z,4,3,240.0,completed,Night,Mature,Accommodation Upgrade
+B08532,U0374,I0176,2026-08-16T00:59:00Z,5,1,97.51,completed,Night,Middle-aged,Retail & Souvenirs
+B08533,U0781,I0160,2026-08-16T01:59:00Z,4,1,21.69,completed,Night,Middle-aged,Fitness
+B08534,U0303,I0022,2026-08-16T02:59:00Z,5,3,88.65,completed,Night,Middle-aged,Dining
+B08535,U0679,I0051,2026-08-16T03:59:00Z,2,4,820.48,completed,Night,Mature,Spa & Wellness
+B08536,U0485,I0049,2026-08-16T05:59:00Z,3,1,165.21,completed,Morning,Mature,Spa & Wellness
+B08537,U0046,I0069,2026-08-16T07:59:00Z,4,1,38.46,completed,Morning,Middle-aged,Beverage
+B08538,U0389,I0145,2026-08-16T08:59:00Z,5,3,630.42,completed,Morning,Middle-aged,Meeting & Events
+B08539,U0406,I0068,2026-08-16T08:59:00Z,5,1,126.88,completed,Morning,Senior,Beverage
+B08540,U0183,I0188,2026-08-16T09:59:00Z,5,1,79.37,completed,Morning,Mature,Entertainment
+B08541,U0386,I0040,2026-08-16T13:59:00Z,3,1,85.71,completed,Afternoon,Adult,Room Service
+B08542,U0393,I0020,2026-08-16T14:59:00Z,4,2,172.66,completed,Afternoon,Established Adult,Dining
+B08543,U0481,I0118,2026-08-16T15:59:00Z,4,1,125.64,completed,Afternoon,Established Adult,Laundry & Cleaning
+B08544,U0825,I0068,2026-08-16T15:59:00Z,4,2,253.76,completed,Afternoon,Adult,Beverage
+B08545,U0224,I0111,2026-08-16T16:59:00Z,4,1,53.22,completed,Afternoon,Senior,Recreation
+B08546,U0449,I0050,2026-08-16T17:59:00Z,5,1,62.8,completed,Evening,Mature,Spa & Wellness
+B08547,U0357,I0031,2026-08-16T18:59:00Z,4,1,61.38,completed,Evening,Middle-aged,Room Service
+B08548,U0603,I0092,2026-08-16T18:59:00Z,5,3,457.25,completed,Evening,Adult,Guided Tours
+B08549,U0197,I0031,2026-08-16T19:59:00Z,3,1,57.08,completed,Evening,Middle-aged,Room Service
+B08550,U0374,I0053,2026-08-16T19:59:00Z,4,2,262.9,completed,Evening,Middle-aged,Spa & Wellness
+B08551,U0676,I0156,2026-08-17T06:59:00Z,4,1,119.99,completed,Morning,Adult,Meeting & Events
+B08552,U0801,I0143,2026-08-17T12:59:00Z,5,1,64.55,completed,Afternoon,Established Adult,Concierge Services
+B08553,U0951,I0167,2026-08-17T12:59:00Z,3,3,26.1,completed,Afternoon,Established Adult,Fitness
+B08554,U0301,I0088,2026-08-17T13:59:00Z,4,3,230.61,completed,Afternoon,Mature,Transportation
+B08555,U0037,I0099,2026-08-17T14:59:00Z,3,1,183.85,completed,Afternoon,Young Adult,Guided Tours
+B08556,U0989,I0078,2026-08-17T14:59:00Z,4,2,47.92,completed,Afternoon,Established Adult,Transportation
+B08557,U0080,I0198,2026-08-17T18:59:00Z,5,1,57.36,completed,Evening,Middle-aged,Entertainment
+B08558,U0526,I0092,2026-08-17T18:59:00Z,5,3,491.67,completed,Evening,Middle-aged,Guided Tours
+B08559,U0867,I0073,2026-08-17T21:59:00Z,4,1,16.27,completed,Night,Adult,Beverage
+B08560,U0568,I0068,2026-08-18T00:59:00Z,4,3,369.22,completed,Night,Mature,Beverage
+B08561,U0511,I0047,2026-08-18T02:59:00Z,5,3,188.37,completed,Night,Mature,Spa & Wellness
+B08562,U0943,I0050,2026-08-18T03:59:00Z,4,1,64.74,completed,Night,Established Adult,Spa & Wellness
+B08563,U0459,I0188,2026-08-18T06:59:00Z,3,1,81.82,completed,Morning,Adult,Entertainment
+B08564,U0252,I0105,2026-08-18T07:59:00Z,3,1,121.77,completed,Morning,Adult,Recreation
+B08565,U0618,I0050,2026-08-18T09:59:00Z,3,2,120.42,completed,Morning,Mature,Spa & Wellness
+B08566,U0773,I0092,2026-08-18T11:59:00Z,4,1,163.89,completed,Morning,Established Adult,Guided Tours
+B08567,U0754,I0168,2026-08-18T15:59:00Z,4,2,19.64,completed,Afternoon,Mature,Fitness
+B08568,U0151,I0146,2026-08-18T17:59:00Z,5,1,159.53,completed,Evening,Adult,Meeting & Events
+B08569,U0364,I0160,2026-08-18T17:59:00Z,3,1,20.17,completed,Evening,Adult,Fitness
+B08570,U0547,I0070,2026-08-18T20:59:00Z,4,1,46.22,completed,Evening,Adult,Beverage
+B08571,U0084,I0034,2026-08-18T22:59:00Z,4,2,193.4,completed,Night,Adult,Room Service
+B08572,U0378,I0040,2026-08-18T22:59:00Z,4,2,150.85,completed,Night,Mature,Room Service
+B08573,U0619,I0026,2026-08-18T22:59:00Z,5,1,89.81,completed,Night,Mature,Dining
+B08574,U0096,I0188,2026-08-19T00:59:00Z,3,1,81.82,completed,Night,Established Adult,Entertainment
+B08575,U0788,I0126,2026-08-19T00:59:00Z,5,1,94.69,completed,Night,Adult,Laundry & Cleaning
+B08576,U0927,I0077,2026-08-19T00:59:00Z,4,1,27.95,completed,Night,Middle-aged,Transportation
+B08577,U0894,I0119,2026-08-19T07:59:00Z,4,2,192.14,completed,Morning,Middle-aged,Laundry & Cleaning
+B08578,U0984,I0135,2026-08-19T08:59:00Z,3,1,74.41,completed,Morning,Middle-aged,Concierge Services
+B08579,U0674,I0178,2026-08-19T09:59:00Z,5,3,89.46,completed,Morning,Adult,Retail & Souvenirs
+B08580,U0406,I0083,2026-08-19T10:59:00Z,4,2,165.42,completed,Morning,Senior,Transportation
+B08581,U0115,I0012,2026-08-19T13:59:00Z,4,1,174.6,completed,Afternoon,Established Adult,Accommodation Upgrade
+B08582,U0636,I0123,2026-08-19T14:59:00Z,5,1,40.33,completed,Afternoon,Established Adult,Laundry & Cleaning
+B08583,U0010,I0166,2026-08-19T16:59:00Z,4,4,82.44,completed,Afternoon,Middle-aged,Fitness
+B08584,U0240,I0026,2026-08-19T16:59:00Z,5,1,92.59,completed,Afternoon,Mature,Dining
+B08585,U0695,I0068,2026-08-19T18:59:00Z,5,4,492.29,completed,Evening,Adult,Beverage
+B08586,U0575,I0185,2026-08-19T22:59:00Z,4,1,101.76,completed,Night,Adult,Retail & Souvenirs
+B08587,U0029,I0198,2026-08-20T03:59:00Z,4,1,59.13,completed,Night,Middle-aged,Entertainment
+B08588,U0527,I0081,2026-08-20T04:59:00Z,4,1,12.72,completed,Night,Senior,Transportation
+B08589,U0689,I0043,2026-08-20T05:59:00Z,4,4,144.8,completed,Morning,Adult,Room Service
+B08590,U0515,I0026,2026-08-20T06:59:00Z,5,2,185.18,completed,Morning,Middle-aged,Dining
+B08591,U0230,I0138,2026-08-20T08:59:00Z,5,2,248.78,completed,Morning,Adult,Concierge Services
+B08592,U0146,I0027,2026-08-20T09:59:00Z,5,1,118.97,completed,Morning,Middle-aged,Dining
+B08593,U0506,I0198,2026-08-20T09:59:00Z,4,2,118.26,completed,Morning,Middle-aged,Entertainment
+B08594,U0192,I0047,2026-08-20T12:59:00Z,4,3,182.72,completed,Afternoon,Middle-aged,Spa & Wellness
+B08595,U0017,I0195,2026-08-20T14:59:00Z,5,1,42.19,completed,Afternoon,Young Adult,Entertainment
+B08596,U0527,I0054,2026-08-20T18:59:00Z,5,2,429.38,completed,Evening,Senior,Spa & Wellness
+B08597,U0660,I0113,2026-08-20T22:59:00Z,5,1,76.35,completed,Night,Mature,Recreation
+B08598,U0075,I0002,2026-08-20T23:59:00Z,5,1,116.4,completed,Night,Mature,Accommodation Upgrade
+B08599,U0190,I0053,2026-08-21T01:59:00Z,4,1,131.45,completed,Night,Adult,Spa & Wellness
+B08600,U0516,I0129,2026-08-21T01:59:00Z,3,1,17.95,completed,Night,Middle-aged,Laundry & Cleaning
+B08601,U0806,I0111,2026-08-21T07:59:00Z,5,1,53.22,completed,Morning,Middle-aged,Recreation
+B08602,U0546,I0091,2026-08-21T08:59:00Z,5,1,44.06,completed,Morning,Middle-aged,Guided Tours
+B08603,U0109,I0020,2026-08-21T09:59:00Z,4,1,86.33,completed,Morning,Adult,Dining
+B08604,U0865,I0148,2026-08-21T09:59:00Z,5,2,386.22,completed,Morning,Established Adult,Meeting & Events
+B08605,U0725,I0064,2026-08-21T10:59:00Z,4,3,321.18,completed,Morning,Established Adult,Beverage
+B08606,U0682,I0039,2026-08-21T11:59:00Z,4,1,90.13,completed,Morning,Established Adult,Room Service
+B08607,U0500,I0016,2026-08-21T13:59:00Z,5,2,127.28,completed,Afternoon,Established Adult,Dining
+B08608,U0067,I0148,2026-08-21T16:59:00Z,2,1,199.08,completed,Afternoon,Middle-aged,Meeting & Events
+B08609,U0440,I0068,2026-08-21T16:59:00Z,4,1,123.07,completed,Afternoon,Established Adult,Beverage
+B08610,U0619,I0006,2026-08-21T16:59:00Z,3,3,232.8,completed,Afternoon,Mature,Accommodation Upgrade
+B08611,U0946,I0034,2026-08-21T16:59:00Z,3,2,207.96,completed,Afternoon,Middle-aged,Room Service
+B08612,U0328,I0089,2026-08-21T21:59:00Z,4,1,181.14,completed,Night,Established Adult,Guided Tours
+B08613,U0357,I0109,2026-08-21T21:59:00Z,4,1,45.77,completed,Night,Middle-aged,Recreation
+B08614,U0845,I0016,2026-08-22T01:59:00Z,5,1,63.64,completed,Night,Middle-aged,Dining
+B08615,U0265,I0004,2026-08-22T05:59:00Z,5,1,174.6,completed,Morning,Middle-aged,Accommodation Upgrade
+B08616,U0193,I0187,2026-08-22T08:59:00Z,5,1,18.61,completed,Morning,Senior,Entertainment
+B08617,U0764,I0078,2026-08-22T08:59:00Z,4,2,52.83,completed,Morning,Middle-aged,Transportation
+B08618,U0562,I0095,2026-08-22T11:59:00Z,4,1,62.81,completed,Morning,Middle-aged,Guided Tours
+B08619,U0761,I0057,2026-08-22T15:59:00Z,5,1,87.57,completed,Afternoon,Middle-aged,Spa & Wellness
+B08620,U0008,I0166,2026-08-22T16:59:00Z,4,1,23.42,completed,Afternoon,Senior,Fitness
+B08621,U0736,I0118,2026-08-22T17:59:00Z,3,1,121.87,completed,Evening,Senior,Laundry & Cleaning
+B08622,U0159,I0027,2026-08-22T19:59:00Z,5,1,104.69,completed,Evening,Young Adult,Dining
+B08623,U0370,I0166,2026-08-22T19:59:00Z,4,1,22.72,completed,Evening,Adult,Fitness
+B08624,U0396,I0047,2026-08-22T20:59:00Z,5,1,62.79,completed,Evening,Established Adult,Spa & Wellness
+B08625,U0604,I0094,2026-08-22T20:59:00Z,4,1,93.42,completed,Evening,Established Adult,Guided Tours
+B08626,U0871,I0030,2026-08-22T20:59:00Z,4,2,126.46,completed,Evening,Middle-aged,Dining
+B08627,U0026,I0002,2026-08-22T22:59:00Z,4,1,116.4,completed,Night,Middle-aged,Accommodation Upgrade
+B08628,U0763,I0145,2026-08-22T22:59:00Z,4,1,201.48,completed,Night,Mature,Meeting & Events
+B08629,U0972,I0129,2026-08-22T23:59:00Z,3,1,17.95,completed,Night,Established Adult,Laundry & Cleaning
+B08630,U0938,I0027,2026-08-23T00:59:00Z,4,2,237.94,completed,Night,Middle-aged,Dining
+B08631,U0080,I0060,2026-08-23T03:59:00Z,3,1,227.39,completed,Night,Middle-aged,Spa & Wellness
+B08632,U0785,I0104,2026-08-23T06:59:00Z,4,1,107.93,completed,Morning,Mature,Recreation
+B08633,U0080,I0138,2026-08-23T07:59:00Z,5,2,241.32,completed,Morning,Middle-aged,Concierge Services
+B08634,U0409,I0199,2026-08-23T09:59:00Z,4,1,110.8,completed,Morning,Young Adult,Entertainment
+B08635,U0187,I0078,2026-08-23T10:59:00Z,5,2,54.46,completed,Morning,Established Adult,Transportation
+B08636,U0313,I0066,2026-08-23T10:59:00Z,3,2,69.58,completed,Morning,Adult,Beverage
+B08637,U0577,I0199,2026-08-23T13:59:00Z,3,1,119.14,completed,Afternoon,Middle-aged,Entertainment
+B08638,U0590,I0054,2026-08-23T14:59:00Z,4,2,429.38,completed,Afternoon,Adult,Spa & Wellness
+B08639,U0836,I0098,2026-08-23T14:59:00Z,5,2,364.78,completed,Afternoon,Middle-aged,Guided Tours
+B08640,U0329,I0167,2026-08-23T16:59:00Z,3,3,26.1,completed,Afternoon,Middle-aged,Fitness
+B08641,U0932,I0039,2026-08-23T17:59:00Z,4,1,83.82,completed,Evening,Adult,Room Service
+B08642,U0538,I0092,2026-08-23T18:59:00Z,4,4,635.89,completed,Evening,Middle-aged,Guided Tours
+B08643,U0774,I0134,2026-08-23T21:59:00Z,4,1,30.7,completed,Night,Mature,Concierge Services
+B08644,U0391,I0170,2026-08-23T23:59:00Z,4,1,86.77,completed,Night,Middle-aged,Fitness
+B08645,U0143,I0085,2026-08-24T00:59:00Z,5,2,220.37,completed,Night,Mature,Transportation
+B08646,U0520,I0109,2026-08-24T07:59:00Z,4,1,45.77,completed,Morning,Middle-aged,Recreation
+B08647,U0021,I0163,2026-08-24T08:59:00Z,2,1,82.08,completed,Morning,Adult,Fitness
+B08648,U0952,I0186,2026-08-24T08:59:00Z,4,1,27.98,completed,Morning,Senior,Retail & Souvenirs
+B08649,U0968,I0036,2026-08-24T10:59:00Z,4,1,42.66,completed,Morning,Young Adult,Room Service
+B08650,U0668,I0198,2026-08-24T11:59:00Z,4,2,118.26,completed,Morning,Mature,Entertainment
+B08651,U0041,I0068,2026-08-24T13:59:00Z,5,2,246.15,completed,Afternoon,Middle-aged,Beverage
+B08652,U0894,I0098,2026-08-24T15:59:00Z,4,1,169.62,completed,Afternoon,Middle-aged,Guided Tours
+B08653,U0912,I0059,2026-08-24T20:59:00Z,5,2,349.9,completed,Evening,Mature,Spa & Wellness
+B08654,U0064,I0170,2026-08-24T21:59:00Z,5,1,98.6,completed,Night,Mature,Fitness
+B08655,U0249,I0032,2026-08-24T22:59:00Z,4,1,59.46,completed,Night,Middle-aged,Room Service
+B08656,U0304,I0005,2026-08-24T23:59:00Z,5,1,77.6,completed,Night,Established Adult,Accommodation Upgrade
+B08657,U0357,I0138,2026-08-25T00:59:00Z,5,3,373.17,completed,Night,Middle-aged,Concierge Services
+B08658,U0702,I0147,2026-08-25T00:59:00Z,5,3,501.94,completed,Night,Established Adult,Meeting & Events
+B08659,U0947,I0200,2026-08-25T00:59:00Z,4,3,37.29,completed,Night,Middle-aged,Entertainment
+B08660,U0268,I0147,2026-08-25T04:59:00Z,3,1,190.13,completed,Night,Adult,Meeting & Events
+B08661,U0445,I0170,2026-08-25T04:59:00Z,4,1,95.64,completed,Night,Senior,Fitness
+B08662,U0540,I0057,2026-08-25T07:59:00Z,5,2,154.12,completed,Morning,Established Adult,Spa & Wellness
+B08663,U0986,I0038,2026-08-25T07:59:00Z,4,1,28.93,completed,Morning,Established Adult,Room Service
+B08664,U0195,I0198,2026-08-25T11:59:00Z,4,1,54.99,completed,Morning,Middle-aged,Entertainment
+B08665,U0217,I0143,2026-08-25T14:59:00Z,5,1,64.55,completed,Afternoon,Established Adult,Concierge Services
+B08666,U0856,I0170,2026-08-25T16:59:00Z,5,1,95.64,completed,Afternoon,Senior,Fitness
+B08667,U0031,I0091,2026-08-25T20:59:00Z,3,2,84.48,completed,Evening,Mature,Guided Tours
+B08668,U0882,I0026,2026-08-25T21:59:00Z,4,4,359.25,completed,Night,Adult,Dining
+B08669,U0365,I0115,2026-08-25T22:59:00Z,4,1,42.79,completed,Night,Middle-aged,Recreation
+B08670,U0943,I0029,2026-08-25T22:59:00Z,4,1,103.85,completed,Night,Established Adult,Dining
+B08671,U0440,I0073,2026-08-26T00:59:00Z,4,3,47.35,completed,Night,Established Adult,Beverage
+B08672,U0252,I0105,2026-08-26T01:59:00Z,5,2,243.55,completed,Night,Adult,Recreation
+B08673,U0914,I0005,2026-08-26T01:59:00Z,4,1,80.0,completed,Night,Adult,Accommodation Upgrade
+B08674,U0385,I0014,2026-08-26T02:59:00Z,5,1,80.0,completed,Night,Young Adult,Accommodation Upgrade
+B08675,U0801,I0180,2026-08-26T06:59:00Z,4,1,32.05,completed,Morning,Established Adult,Retail & Souvenirs
+B08676,U0483,I0182,2026-08-26T07:59:00Z,4,1,55.82,completed,Morning,Mature,Retail & Souvenirs
+B08677,U0763,I0143,2026-08-26T10:59:00Z,5,2,120.06,completed,Morning,Mature,Concierge Services
+B08678,U0354,I0026,2026-08-26T18:59:00Z,3,2,179.62,completed,Evening,Middle-aged,Dining
+B08679,U0500,I0186,2026-08-26T18:59:00Z,4,3,90.27,completed,Evening,Established Adult,Retail & Souvenirs
+B08680,U0193,I0055,2026-08-26T21:59:00Z,3,1,91.42,completed,Night,Senior,Spa & Wellness
+B08681,U0414,I0054,2026-08-26T23:59:00Z,3,2,461.7,completed,Night,Adult,Spa & Wellness
+B08682,U0912,I0070,2026-08-27T00:59:00Z,4,1,46.22,completed,Night,Mature,Beverage
+B08683,U0322,I0004,2026-08-27T01:59:00Z,4,2,334.8,completed,Night,Established Adult,Accommodation Upgrade
+B08684,U0571,I0078,2026-08-27T01:59:00Z,3,1,25.32,completed,Night,Established Adult,Transportation
+B08685,U0109,I0105,2026-08-27T02:59:00Z,5,1,116.75,completed,Night,Adult,Recreation
+B08686,U0248,I0170,2026-08-27T03:59:00Z,3,1,98.6,completed,Night,Established Adult,Fitness
+B08687,U0804,I0134,2026-08-27T03:59:00Z,4,1,31.65,completed,Night,Established Adult,Concierge Services
+B08688,U0235,I0016,2026-08-27T04:59:00Z,5,2,123.46,completed,Night,Middle-aged,Dining
+B08689,U0712,I0108,2026-08-27T04:59:00Z,5,1,43.09,completed,Night,Established Adult,Recreation
+B08690,U0439,I0193,2026-08-27T06:59:00Z,5,1,104.24,completed,Morning,Senior,Entertainment
+B08691,U0010,I0166,2026-08-27T07:59:00Z,5,2,41.22,completed,Morning,Middle-aged,Fitness
+B08692,U0085,I0197,2026-08-27T07:59:00Z,5,3,141.75,completed,Morning,Established Adult,Entertainment
+B08693,U0848,I0051,2026-08-27T08:59:00Z,3,2,397.93,completed,Morning,Mature,Spa & Wellness
+B08694,U0232,I0053,2026-08-27T11:59:00Z,4,2,262.9,completed,Morning,Adult,Spa & Wellness
+B08695,U0704,I0053,2026-08-27T14:59:00Z,4,2,262.9,completed,Afternoon,Senior,Spa & Wellness
+B08696,U0146,I0027,2026-08-27T15:59:00Z,5,1,118.97,completed,Afternoon,Middle-aged,Dining
+B08697,U0175,I0152,2026-08-27T15:59:00Z,4,1,139.56,completed,Afternoon,Adult,Meeting & Events
+B08698,U0856,I0150,2026-08-27T15:59:00Z,4,2,437.14,completed,Afternoon,Senior,Meeting & Events
+B08699,U0996,I0198,2026-08-27T15:59:00Z,4,1,52.03,completed,Afternoon,Mature,Entertainment
+B08700,U0313,I0111,2026-08-27T16:59:00Z,3,4,228.92,completed,Afternoon,Adult,Recreation
+B08701,U0591,I0029,2026-08-27T19:59:00Z,5,4,402.94,completed,Evening,Established Adult,Dining
+B08702,U0834,I0066,2026-08-27T20:59:00Z,4,1,34.79,completed,Evening,Mature,Beverage
+B08703,U0131,I0029,2026-08-28T04:59:00Z,3,3,311.55,completed,Night,Established Adult,Dining
+B08704,U0202,I0104,2026-08-28T09:59:00Z,4,2,209.38,completed,Morning,Middle-aged,Recreation
+B08705,U0285,I0094,2026-08-28T11:59:00Z,4,1,93.42,completed,Morning,Mature,Guided Tours
+B08706,U0026,I0002,2026-08-28T12:59:00Z,4,1,116.4,completed,Afternoon,Middle-aged,Accommodation Upgrade
+B08707,U0300,I0064,2026-08-28T14:59:00Z,4,1,107.06,completed,Afternoon,Senior,Beverage
+B08708,U0310,I0050,2026-08-28T15:59:00Z,4,1,62.8,completed,Afternoon,Young Adult,Spa & Wellness
+B08709,U0508,I0152,2026-08-28T17:59:00Z,4,2,287.76,completed,Evening,Established Adult,Meeting & Events
+B08710,U0770,I0122,2026-08-28T18:59:00Z,3,1,26.55,completed,Evening,Young Adult,Laundry & Cleaning
+B08711,U0814,I0153,2026-08-28T18:59:00Z,4,1,51.22,completed,Evening,Adult,Meeting & Events
+B08712,U0618,I0050,2026-08-28T19:59:00Z,3,1,60.21,completed,Evening,Mature,Spa & Wellness
+B08713,U0575,I0100,2026-08-28T21:59:00Z,2,1,108.09,completed,Night,Adult,Guided Tours
+B08714,U0527,I0026,2026-08-28T23:59:00Z,3,1,86.11,completed,Night,Senior,Dining
+B08715,U0815,I0104,2026-08-28T23:59:00Z,5,1,107.93,completed,Night,Established Adult,Recreation
+B08716,U0291,I0029,2026-08-29T00:59:00Z,5,1,91.39,completed,Night,Young Adult,Dining
+B08717,U0334,I0143,2026-08-29T00:59:00Z,4,1,62.61,completed,Night,Established Adult,Concierge Services
+B08718,U0164,I0021,2026-08-29T01:59:00Z,3,1,40.16,completed,Night,Established Adult,Dining
+B08719,U0610,I0006,2026-08-29T02:59:00Z,4,1,80.0,completed,Night,Middle-aged,Accommodation Upgrade
+B08720,U0232,I0028,2026-08-29T04:59:00Z,4,2,69.04,completed,Night,Adult,Dining
+B08721,U0542,I0068,2026-08-29T06:59:00Z,5,1,123.07,completed,Morning,Adult,Beverage
+B08722,U0118,I0074,2026-08-29T07:59:00Z,4,2,179.31,completed,Morning,Middle-aged,Beverage
+B08723,U0463,I0182,2026-08-29T08:59:00Z,5,1,63.43,completed,Morning,Mature,Retail & Souvenirs
+B08724,U0121,I0080,2026-08-29T09:59:00Z,5,1,8.12,completed,Morning,Middle-aged,Transportation
+B08725,U0453,I0034,2026-08-29T11:59:00Z,5,1,103.98,completed,Morning,Middle-aged,Room Service
+B08726,U0546,I0149,2026-08-29T12:59:00Z,4,2,415.37,completed,Afternoon,Middle-aged,Meeting & Events
+B08727,U0262,I0092,2026-08-29T13:59:00Z,5,2,327.78,completed,Afternoon,Established Adult,Guided Tours
+B08728,U0350,I0050,2026-08-29T13:59:00Z,4,1,62.8,completed,Afternoon,Established Adult,Spa & Wellness
+B08729,U0125,I0186,2026-08-29T17:59:00Z,4,1,30.09,completed,Evening,Adult,Retail & Souvenirs
+B08730,U0497,I0005,2026-08-29T18:59:00Z,5,1,80.0,completed,Evening,Adult,Accommodation Upgrade
+B08731,U0581,I0171,2026-08-29T22:59:00Z,4,1,89.59,completed,Night,Middle-aged,Fitness
+B08732,U0593,I0134,2026-08-30T00:59:00Z,4,2,63.3,completed,Night,Established Adult,Concierge Services
+B08733,U0259,I0038,2026-08-30T01:59:00Z,4,1,31.11,completed,Night,Established Adult,Room Service
+B08734,U0084,I0173,2026-08-30T02:59:00Z,4,1,118.21,completed,Night,Adult,Retail & Souvenirs
+B08735,U0638,I0077,2026-08-30T03:59:00Z,4,1,25.99,completed,Night,Middle-aged,Transportation
+B08736,U0961,I0068,2026-08-30T07:59:00Z,4,1,126.88,completed,Morning,Middle-aged,Beverage
+B08737,U0487,I0007,2026-08-30T09:59:00Z,4,2,316.8,completed,Morning,Middle-aged,Accommodation Upgrade
+B08738,U0643,I0196,2026-08-30T09:59:00Z,3,3,67.1,completed,Morning,Middle-aged,Entertainment
+B08739,U0822,I0022,2026-08-30T09:59:00Z,2,1,29.55,completed,Morning,Established Adult,Dining
+B08740,U0625,I0124,2026-08-30T13:59:00Z,4,1,45.69,completed,Afternoon,Middle-aged,Laundry & Cleaning
+B08741,U0950,I0130,2026-08-30T15:59:00Z,4,1,93.52,completed,Afternoon,Middle-aged,Laundry & Cleaning
+B08742,U0110,I0150,2026-08-30T17:59:00Z,4,2,437.14,completed,Evening,Middle-aged,Meeting & Events
+B08743,U0406,I0093,2026-08-30T17:59:00Z,5,4,431.52,completed,Evening,Senior,Guided Tours
+B08744,U0842,I0134,2026-08-30T23:59:00Z,4,1,30.7,completed,Night,Middle-aged,Concierge Services
+B08745,U0195,I0088,2026-08-31T01:59:00Z,5,1,71.49,completed,Night,Middle-aged,Transportation
+B08746,U0936,I0029,2026-08-31T02:59:00Z,3,1,103.85,completed,Night,Established Adult,Dining
+B08747,U0733,I0150,2026-08-31T04:59:00Z,3,2,437.14,completed,Night,Adult,Meeting & Events
+B08748,U0150,I0143,2026-08-31T05:59:00Z,5,1,60.03,completed,Morning,Established Adult,Concierge Services
+B08749,U0099,I0085,2026-08-31T08:59:00Z,4,1,114.93,completed,Morning,Middle-aged,Transportation
+B08750,U0739,I0007,2026-08-31T08:59:00Z,4,2,349.2,completed,Morning,Middle-aged,Accommodation Upgrade
+B08751,U0764,I0104,2026-08-31T09:59:00Z,3,1,104.69,completed,Morning,Middle-aged,Recreation
+B08752,U0449,I0065,2026-08-31T13:59:00Z,5,1,96.62,completed,Afternoon,Mature,Beverage
+B08753,U0677,I0194,2026-08-31T13:59:00Z,5,4,235.96,completed,Afternoon,Middle-aged,Entertainment
+B08754,U0424,I0038,2026-08-31T14:59:00Z,2,4,115.73,completed,Afternoon,Middle-aged,Room Service
+B08755,U0702,I0005,2026-08-31T18:59:00Z,2,1,70.4,completed,Evening,Established Adult,Accommodation Upgrade
+B08756,U0014,I0136,2026-08-31T19:59:00Z,4,2,209.25,completed,Evening,Adult,Concierge Services
+B08757,U0586,I0163,2026-08-31T21:59:00Z,4,1,88.26,completed,Night,Established Adult,Fitness
+B08758,U0061,I0075,2026-09-01T00:59:00Z,5,1,117.84,completed,Night,Middle-aged,Transportation
+B08759,U0276,I0061,2026-09-01T00:59:00Z,3,1,82.38,completed,Night,Adult,Beverage
+B08760,U0284,I0167,2026-09-01T01:59:00Z,4,1,8.44,completed,Night,Young Adult,Fitness
+B08761,U0069,I0188,2026-09-01T03:59:00Z,4,1,79.37,completed,Night,Established Adult,Entertainment
+B08762,U0692,I0148,2026-09-01T04:59:00Z,5,2,386.22,completed,Night,Adult,Meeting & Events
+B08763,U0812,I0059,2026-09-01T04:59:00Z,4,2,307.91,completed,Night,Senior,Spa & Wellness
+B08764,U0046,I0069,2026-09-01T05:59:00Z,4,1,38.46,completed,Morning,Middle-aged,Beverage
+B08765,U0171,I0192,2026-09-01T05:59:00Z,4,1,63.27,completed,Morning,Established Adult,Entertainment
+B08766,U0520,I0145,2026-09-01T05:59:00Z,4,1,216.64,completed,Morning,Middle-aged,Meeting & Events
+B08767,U0286,I0083,2026-09-01T07:59:00Z,4,1,82.71,completed,Morning,Adult,Transportation
+B08768,U0007,I0035,2026-09-01T09:59:00Z,5,2,29.68,completed,Morning,Established Adult,Room Service
+B08769,U0233,I0086,2026-09-01T11:59:00Z,3,1,67.13,completed,Morning,Established Adult,Transportation
+B08770,U0775,I0078,2026-09-01T11:59:00Z,4,2,54.46,completed,Morning,Young Adult,Transportation
+B08771,U0138,I0067,2026-09-01T13:59:00Z,3,1,20.9,completed,Afternoon,Middle-aged,Beverage
+B08772,U0941,I0105,2026-09-01T13:59:00Z,2,1,110.48,completed,Afternoon,Middle-aged,Recreation
+B08773,U0062,I0086,2026-09-01T14:59:00Z,5,1,62.43,completed,Afternoon,Mature,Transportation
+B08774,U0038,I0094,2026-09-01T17:59:00Z,4,1,86.88,completed,Evening,Adult,Guided Tours
+B08775,U0131,I0193,2026-09-01T23:59:00Z,4,1,104.24,completed,Night,Established Adult,Entertainment
+B08776,U0515,I0085,2026-09-02T02:59:00Z,4,1,118.48,completed,Night,Middle-aged,Transportation
+B08777,U0405,I0088,2026-09-02T03:59:00Z,4,1,76.87,completed,Night,Established Adult,Transportation
+B08778,U0459,I0022,2026-09-02T03:59:00Z,4,3,88.65,completed,Night,Adult,Dining
+B08779,U0865,I0069,2026-09-02T03:59:00Z,4,1,38.46,completed,Night,Established Adult,Beverage
+B08780,U0053,I0006,2026-09-02T04:59:00Z,4,1,74.4,completed,Night,Established Adult,Accommodation Upgrade
+B08781,U0984,I0005,2026-09-02T04:59:00Z,4,1,74.4,completed,Night,Middle-aged,Accommodation Upgrade
+B08782,U0252,I0044,2026-09-02T14:59:00Z,4,1,42.26,completed,Afternoon,Adult,Room Service
+B08783,U0214,I0181,2026-09-02T15:59:00Z,4,1,113.09,completed,Afternoon,Mature,Retail & Souvenirs
+B08784,U0976,I0164,2026-09-02T17:59:00Z,4,1,23.43,completed,Evening,Mature,Fitness
+B08785,U0456,I0051,2026-09-02T19:59:00Z,2,4,820.48,completed,Evening,Established Adult,Spa & Wellness
+B08786,U0852,I0086,2026-09-02T19:59:00Z,4,2,118.15,completed,Evening,Established Adult,Transportation
+B08787,U0906,I0029,2026-09-02T19:59:00Z,4,1,91.39,completed,Evening,Middle-aged,Dining
+B08788,U0754,I0134,2026-09-02T20:59:00Z,5,1,29.43,completed,Evening,Mature,Concierge Services
+B08789,U0207,I0030,2026-09-02T21:59:00Z,3,1,63.23,completed,Night,Middle-aged,Dining
+B08790,U0392,I0092,2026-09-02T22:59:00Z,4,1,163.89,completed,Night,Middle-aged,Guided Tours
+B08791,U0374,I0199,2026-09-03T01:59:00Z,4,1,119.14,completed,Night,Middle-aged,Entertainment
+B08792,U0725,I0064,2026-09-03T01:59:00Z,4,1,107.06,completed,Night,Established Adult,Beverage
+B08793,U0928,I0143,2026-09-03T05:59:00Z,4,1,62.61,completed,Morning,Established Adult,Concierge Services
+B08794,U0577,I0099,2026-09-03T07:59:00Z,2,1,183.85,completed,Morning,Middle-aged,Guided Tours
+B08795,U0699,I0036,2026-09-03T09:59:00Z,4,1,39.67,completed,Morning,Established Adult,Room Service
+B08796,U0986,I0167,2026-09-03T10:59:00Z,4,1,8.09,completed,Morning,Established Adult,Fitness
+B08797,U0374,I0182,2026-09-03T15:59:00Z,4,1,63.43,completed,Afternoon,Middle-aged,Retail & Souvenirs
+B08798,U0780,I0142,2026-09-03T17:59:00Z,4,2,224.14,completed,Evening,Middle-aged,Concierge Services
+B08799,U0941,I0112,2026-09-03T17:59:00Z,2,1,21.96,completed,Evening,Middle-aged,Recreation
+B08800,U0332,I0133,2026-09-03T23:59:00Z,3,1,8.26,completed,Night,Middle-aged,Concierge Services
+B08801,U0363,I0086,2026-09-04T03:59:00Z,5,1,67.13,completed,Night,Middle-aged,Transportation
+B08802,U0573,I0072,2026-09-04T07:59:00Z,5,2,31.93,completed,Morning,Established Adult,Beverage
+B08803,U0306,I0082,2026-09-04T09:59:00Z,4,1,61.48,completed,Morning,Young Adult,Transportation
+B08804,U0943,I0185,2026-09-04T09:59:00Z,5,4,462.56,completed,Morning,Established Adult,Retail & Souvenirs
+B08805,U0774,I0058,2026-09-04T11:59:00Z,5,1,142.71,completed,Morning,Mature,Spa & Wellness
+B08806,U0533,I0120,2026-09-04T14:59:00Z,4,2,106.98,completed,Afternoon,Young Adult,Laundry & Cleaning
+B08807,U0980,I0014,2026-09-04T14:59:00Z,4,3,211.2,completed,Afternoon,Established Adult,Accommodation Upgrade
+B08808,U0980,I0153,2026-09-04T15:59:00Z,5,3,139.39,completed,Afternoon,Established Adult,Meeting & Events
+B08809,U0346,I0138,2026-09-04T16:59:00Z,4,2,241.32,completed,Afternoon,Mature,Concierge Services
+B08810,U0791,I0146,2026-09-04T16:59:00Z,3,1,159.53,completed,Afternoon,Middle-aged,Meeting & Events
+B08811,U0324,I0144,2026-09-04T18:59:00Z,5,1,23.15,completed,Evening,Mature,Concierge Services
+B08812,U0005,I0170,2026-09-04T21:59:00Z,3,2,191.28,completed,Night,Established Adult,Fitness
+B08813,U0262,I0101,2026-09-04T22:59:00Z,4,1,55.15,completed,Night,Established Adult,Guided Tours
+B08814,U0543,I0137,2026-09-05T03:59:00Z,5,1,62.27,completed,Night,Young Adult,Concierge Services
+B08815,U0759,I0066,2026-09-05T04:59:00Z,3,3,101.24,completed,Night,Adult,Beverage
+B08816,U0250,I0028,2026-09-05T07:59:00Z,5,1,32.1,completed,Morning,Young Adult,Dining
+B08817,U0563,I0159,2026-09-05T07:59:00Z,4,1,42.31,completed,Morning,Adult,Fitness
+B08818,U0341,I0198,2026-09-05T09:59:00Z,4,1,57.36,completed,Morning,Adult,Entertainment
+B08819,U0817,I0007,2026-09-05T10:59:00Z,5,1,180.0,completed,Morning,Middle-aged,Accommodation Upgrade
+B08820,U0281,I0014,2026-09-05T11:59:00Z,4,4,310.4,completed,Morning,Middle-aged,Accommodation Upgrade
+B08821,U0266,I0121,2026-09-05T13:59:00Z,4,1,45.8,completed,Afternoon,Established Adult,Laundry & Cleaning
+B08822,U0117,I0197,2026-09-05T14:59:00Z,3,1,47.25,completed,Afternoon,Mature,Entertainment
+B08823,U0423,I0173,2026-09-05T14:59:00Z,4,1,118.21,completed,Afternoon,Middle-aged,Retail & Souvenirs
+B08824,U0852,I0094,2026-09-05T14:59:00Z,4,1,82.21,completed,Afternoon,Established Adult,Guided Tours
+B08825,U0104,I0077,2026-09-05T20:59:00Z,4,1,27.95,completed,Evening,Adult,Transportation
+B08826,U0163,I0018,2026-09-06T06:59:00Z,3,1,78.5,completed,Morning,Senior,Dining
+B08827,U0836,I0040,2026-09-06T06:59:00Z,4,1,85.71,completed,Morning,Middle-aged,Room Service
+B08828,U0917,I0094,2026-09-06T06:59:00Z,5,1,90.62,completed,Morning,Senior,Guided Tours
+B08829,U0350,I0120,2026-09-06T07:59:00Z,4,1,51.89,completed,Morning,Established Adult,Laundry & Cleaning
+B08830,U0424,I0081,2026-09-06T07:59:00Z,5,1,12.72,completed,Morning,Middle-aged,Transportation
+B08831,U0759,I0097,2026-09-06T07:59:00Z,4,1,226.66,completed,Morning,Adult,Guided Tours
+B08832,U0773,I0150,2026-09-06T09:59:00Z,4,1,225.33,completed,Morning,Established Adult,Meeting & Events
+B08833,U0818,I0040,2026-09-06T09:59:00Z,3,1,85.71,completed,Morning,Adult,Room Service
+B08834,U0145,I0133,2026-09-06T10:59:00Z,4,2,16.02,completed,Morning,Established Adult,Concierge Services
+B08835,U0066,I0033,2026-09-06T11:59:00Z,4,2,70.48,completed,Morning,Established Adult,Room Service
+B08836,U0682,I0077,2026-09-06T11:59:00Z,4,1,27.95,completed,Morning,Established Adult,Transportation
+B08837,U0947,I0092,2026-09-06T12:59:00Z,4,1,163.89,completed,Afternoon,Middle-aged,Guided Tours
+B08838,U0132,I0052,2026-09-06T18:59:00Z,4,1,144.01,completed,Evening,Middle-aged,Spa & Wellness
+B08839,U0111,I0170,2026-09-06T22:59:00Z,5,1,95.64,completed,Night,Adult,Fitness
+B08840,U0341,I0186,2026-09-06T23:59:00Z,3,1,29.19,completed,Night,Adult,Retail & Souvenirs
+B08841,U0219,I0145,2026-09-07T00:59:00Z,5,1,216.64,completed,Night,Established Adult,Meeting & Events
+B08842,U0321,I0094,2026-09-07T00:59:00Z,4,1,86.88,completed,Night,Middle-aged,Guided Tours
+B08843,U0009,I0070,2026-09-07T15:59:00Z,5,1,42.98,completed,Afternoon,Established Adult,Beverage
+B08844,U0629,I0029,2026-09-07T17:59:00Z,5,2,201.47,completed,Evening,Young Adult,Dining
+B08845,U0593,I0043,2026-09-07T18:59:00Z,3,1,36.2,completed,Evening,Established Adult,Room Service
+B08846,U0603,I0109,2026-09-07T18:59:00Z,5,1,42.57,completed,Evening,Adult,Recreation
+B08847,U0227,I0135,2026-09-07T22:59:00Z,5,1,80.01,completed,Night,Mature,Concierge Services
+B08848,U0214,I0012,2026-09-08T00:59:00Z,5,1,180.0,completed,Night,Mature,Accommodation Upgrade
+B08849,U0296,I0034,2026-09-08T04:59:00Z,5,2,201.72,completed,Night,Adult,Room Service
+B08850,U0466,I0098,2026-09-08T05:59:00Z,5,1,182.39,completed,Morning,Middle-aged,Guided Tours
+B08851,U0619,I0021,2026-09-08T05:59:00Z,5,1,44.27,completed,Morning,Mature,Dining
+B08852,U0777,I0028,2026-09-08T06:59:00Z,3,2,69.04,completed,Morning,Adult,Dining
+B08853,U0115,I0185,2026-09-08T08:59:00Z,5,1,112.17,completed,Morning,Established Adult,Retail & Souvenirs
+B08854,U0336,I0055,2026-09-08T08:59:00Z,4,1,91.42,completed,Morning,Adult,Spa & Wellness
+B08855,U0640,I0028,2026-09-08T08:59:00Z,4,2,69.04,completed,Morning,Senior,Dining
+B08856,U0354,I0026,2026-09-08T09:59:00Z,5,1,89.81,completed,Morning,Middle-aged,Dining
+B08857,U0818,I0018,2026-09-08T09:59:00Z,4,2,157.0,completed,Morning,Adult,Dining
+B08858,U0168,I0109,2026-09-08T11:59:00Z,5,1,45.77,completed,Morning,Middle-aged,Recreation
+B08859,U0829,I0014,2026-09-08T11:59:00Z,5,1,80.0,completed,Morning,Mature,Accommodation Upgrade
+B08860,U0284,I0197,2026-09-08T16:59:00Z,4,2,91.66,completed,Afternoon,Young Adult,Entertainment
+B08861,U0814,I0198,2026-09-08T18:59:00Z,5,1,57.36,completed,Evening,Adult,Entertainment
+B08862,U0245,I0196,2026-09-08T20:59:00Z,4,2,46.66,completed,Evening,Senior,Entertainment
+B08863,U0002,I0071,2026-09-09T02:59:00Z,5,1,55.56,completed,Night,Middle-aged,Beverage
+B08864,U0274,I0118,2026-09-09T06:59:00Z,4,3,376.92,completed,Morning,Adult,Laundry & Cleaning
+B08865,U0131,I0168,2026-09-09T08:59:00Z,4,1,10.56,completed,Morning,Established Adult,Fitness
+B08866,U0377,I0016,2026-09-09T15:59:00Z,2,1,61.73,completed,Afternoon,Established Adult,Dining
+B08867,U0982,I0153,2026-09-09T15:59:00Z,4,1,49.1,completed,Afternoon,Mature,Meeting & Events
+B08868,U0818,I0141,2026-09-09T23:59:00Z,3,1,76.72,completed,Night,Adult,Concierge Services
+B08869,U0909,I0138,2026-09-10T03:59:00Z,4,3,373.17,completed,Night,Senior,Concierge Services
+B08870,U0562,I0169,2026-09-10T07:59:00Z,4,3,143.84,completed,Morning,Middle-aged,Fitness
+B08871,U0452,I0049,2026-09-10T11:59:00Z,3,1,170.32,completed,Morning,Adult,Spa & Wellness
+B08872,U0835,I0110,2026-09-10T13:59:00Z,3,1,85.43,completed,Afternoon,Established Adult,Recreation
+B08873,U0117,I0171,2026-09-10T14:59:00Z,5,3,288.99,completed,Afternoon,Mature,Fitness
+B08874,U0996,I0007,2026-09-10T14:59:00Z,3,4,633.6,completed,Afternoon,Mature,Accommodation Upgrade
+B08875,U0089,I0111,2026-09-10T15:59:00Z,5,1,53.22,completed,Afternoon,Established Adult,Recreation
+B08876,U0698,I0138,2026-09-10T15:59:00Z,3,3,328.39,completed,Afternoon,Senior,Concierge Services
+B08877,U0883,I0047,2026-09-10T17:59:00Z,5,3,188.37,completed,Evening,Established Adult,Spa & Wellness
+B08878,U0090,I0159,2026-09-10T18:59:00Z,4,2,84.62,completed,Evening,Adult,Fitness
+B08879,U0958,I0177,2026-09-10T18:59:00Z,4,1,32.34,completed,Evening,Adult,Retail & Souvenirs
+B08880,U0142,I0091,2026-09-10T20:59:00Z,4,1,44.06,completed,Evening,Established Adult,Guided Tours
+B08881,U0830,I0036,2026-09-10T20:59:00Z,3,1,42.66,completed,Evening,Adult,Room Service
+B08882,U0784,I0114,2026-09-10T21:59:00Z,4,1,109.31,completed,Night,Middle-aged,Recreation
+B08883,U0172,I0197,2026-09-10T22:59:00Z,4,1,47.25,completed,Night,Adult,Entertainment
+B08884,U0769,I0056,2026-09-10T22:59:00Z,2,1,173.02,completed,Night,Middle-aged,Spa & Wellness
+B08885,U0938,I0034,2026-09-10T22:59:00Z,4,1,103.98,completed,Night,Middle-aged,Room Service
+B08886,U0800,I0004,2026-09-10T23:59:00Z,5,1,180.0,completed,Night,Established Adult,Accommodation Upgrade
+B08887,U0365,I0156,2026-09-11T01:59:00Z,4,2,247.4,completed,Night,Middle-aged,Meeting & Events
+B08888,U0461,I0143,2026-09-11T01:59:00Z,4,2,125.23,completed,Night,Adult,Concierge Services
+B08889,U0914,I0114,2026-09-11T01:59:00Z,4,1,124.22,completed,Night,Adult,Recreation
+B08890,U0327,I0114,2026-09-11T03:59:00Z,3,2,248.44,completed,Night,Mature,Recreation
+B08891,U0352,I0106,2026-09-11T03:59:00Z,4,2,206.12,completed,Night,Adult,Recreation
+B08892,U0429,I0080,2026-09-11T03:59:00Z,4,2,15.75,completed,Night,Senior,Transportation
+B08893,U0492,I0126,2026-09-11T03:59:00Z,3,3,249.98,completed,Night,Established Adult,Laundry & Cleaning
+B08894,U0527,I0081,2026-09-11T04:59:00Z,4,3,38.17,completed,Night,Senior,Transportation
+B08895,U0130,I0079,2026-09-11T08:59:00Z,4,1,21.24,completed,Morning,Middle-aged,Transportation
+B08896,U0425,I0109,2026-09-11T08:59:00Z,3,1,44.4,completed,Morning,Mature,Recreation
+B08897,U0461,I0119,2026-09-11T09:59:00Z,4,2,200.4,completed,Morning,Adult,Laundry & Cleaning
+B08898,U0405,I0105,2026-09-11T11:59:00Z,5,1,125.54,completed,Morning,Established Adult,Recreation
+B08899,U0496,I0038,2026-09-11T12:59:00Z,3,1,30.18,completed,Afternoon,Adult,Room Service
+B08900,U0252,I0186,2026-09-11T13:59:00Z,4,1,29.19,completed,Afternoon,Adult,Retail & Souvenirs
+B08901,U0677,I0114,2026-09-11T13:59:00Z,4,1,115.52,completed,Afternoon,Middle-aged,Recreation
+B08902,U0285,I0088,2026-09-11T17:59:00Z,4,2,153.74,completed,Evening,Mature,Transportation
+B08903,U0652,I0143,2026-09-11T18:59:00Z,4,1,60.03,completed,Evening,Mature,Concierge Services
+B08904,U0955,I0028,2026-09-11T18:59:00Z,5,1,34.52,completed,Evening,Middle-aged,Dining
+B08905,U0657,I0028,2026-09-11T22:59:00Z,5,1,33.48,completed,Night,Mature,Dining
+B08906,U0836,I0038,2026-09-11T22:59:00Z,5,2,62.22,completed,Night,Middle-aged,Room Service
+B08907,U0749,I0197,2026-09-12T00:59:00Z,4,4,189.0,completed,Night,Established Adult,Entertainment
+B08908,U0878,I0164,2026-09-12T03:59:00Z,5,1,26.62,completed,Night,Adult,Fitness
+B08909,U0738,I0099,2026-09-12T05:59:00Z,4,4,647.15,completed,Morning,Established Adult,Guided Tours
+B08910,U0178,I0068,2026-09-12T06:59:00Z,5,1,118.0,completed,Morning,Young Adult,Beverage
+B08911,U0178,I0143,2026-09-12T09:59:00Z,4,4,240.13,completed,Morning,Young Adult,Concierge Services
+B08912,U0931,I0151,2026-09-12T10:59:00Z,5,2,97.17,completed,Morning,Established Adult,Meeting & Events
+B08913,U0928,I0114,2026-09-12T13:59:00Z,4,1,120.49,completed,Afternoon,Established Adult,Recreation
+B08914,U0914,I0197,2026-09-12T14:59:00Z,4,1,47.25,completed,Afternoon,Adult,Entertainment
+B08915,U0766,I0167,2026-09-12T15:59:00Z,3,1,7.66,completed,Afternoon,Established Adult,Fitness
+B08916,U0632,I0059,2026-09-12T18:59:00Z,4,2,307.91,completed,Evening,Senior,Spa & Wellness
+B08917,U0244,I0197,2026-09-12T19:59:00Z,4,2,87.88,completed,Evening,Middle-aged,Entertainment
+B08918,U0365,I0156,2026-09-12T20:59:00Z,4,3,371.1,completed,Evening,Middle-aged,Meeting & Events
+B08919,U0587,I0098,2026-09-12T21:59:00Z,4,1,182.39,completed,Night,Middle-aged,Guided Tours
+B08920,U0966,I0016,2026-09-12T21:59:00Z,4,1,63.64,completed,Night,Middle-aged,Dining
+B08921,U0918,I0002,2026-09-12T23:59:00Z,4,1,111.6,completed,Night,Middle-aged,Accommodation Upgrade
+B08922,U0905,I0157,2026-09-13T03:59:00Z,3,2,224.14,completed,Night,Young Adult,Meeting & Events
+B08923,U0031,I0091,2026-09-13T04:59:00Z,5,1,42.24,completed,Night,Mature,Guided Tours
+B08924,U0114,I0003,2026-09-13T05:59:00Z,4,1,260.0,completed,Morning,Middle-aged,Accommodation Upgrade
+B08925,U0311,I0188,2026-09-13T07:59:00Z,3,3,245.46,completed,Morning,Senior,Entertainment
+B08926,U0049,I0005,2026-09-13T09:59:00Z,4,3,223.2,completed,Morning,Mature,Accommodation Upgrade
+B08927,U0442,I0097,2026-09-13T09:59:00Z,4,2,453.32,completed,Morning,Middle-aged,Guided Tours
+B08928,U0753,I0154,2026-09-13T11:59:00Z,4,1,92.9,completed,Morning,Young Adult,Meeting & Events
+B08929,U0230,I0065,2026-09-13T14:59:00Z,3,1,99.61,completed,Afternoon,Adult,Beverage
+B08930,U0720,I0098,2026-09-13T14:59:00Z,5,1,176.92,completed,Afternoon,Established Adult,Guided Tours
+B08931,U0656,I0078,2026-09-13T18:59:00Z,2,2,54.46,completed,Evening,Adult,Transportation
+B08932,U0618,I0114,2026-09-13T22:59:00Z,5,2,231.05,completed,Night,Mature,Recreation
+B08933,U0943,I0088,2026-09-14T00:59:00Z,4,1,76.87,completed,Night,Established Adult,Transportation
+B08934,U0949,I0166,2026-09-14T01:59:00Z,3,2,46.84,completed,Night,Adult,Fitness
+B08935,U0469,I0193,2026-09-14T07:59:00Z,4,1,104.24,completed,Morning,Young Adult,Entertainment
+B08936,U0149,I0045,2026-09-14T09:59:00Z,4,1,30.04,completed,Morning,Established Adult,Room Service
+B08937,U0549,I0138,2026-09-14T09:59:00Z,5,1,115.68,completed,Morning,Middle-aged,Concierge Services
+B08938,U0790,I0097,2026-09-14T13:59:00Z,4,1,233.67,completed,Afternoon,Adult,Guided Tours
+B08939,U0049,I0005,2026-09-14T14:59:00Z,4,1,74.4,completed,Afternoon,Mature,Accommodation Upgrade
+B08940,U0017,I0173,2026-09-14T15:59:00Z,4,1,127.11,completed,Afternoon,Young Adult,Retail & Souvenirs
+B08941,U0252,I0029,2026-09-14T15:59:00Z,4,1,100.73,completed,Afternoon,Adult,Dining
+B08942,U0904,I0092,2026-09-14T15:59:00Z,4,1,144.22,completed,Afternoon,Mature,Guided Tours
+B08943,U0027,I0119,2026-09-14T16:59:00Z,4,1,100.2,completed,Afternoon,Mature,Laundry & Cleaning
+B08944,U0389,I0118,2026-09-14T16:59:00Z,4,3,365.61,completed,Afternoon,Middle-aged,Laundry & Cleaning
+B08945,U0971,I0169,2026-09-14T17:59:00Z,4,1,47.95,completed,Evening,Middle-aged,Fitness
+B08946,U0305,I0069,2026-09-14T18:59:00Z,4,1,38.46,completed,Evening,Adult,Beverage
+B08947,U0440,I0088,2026-09-14T19:59:00Z,4,1,74.56,completed,Evening,Established Adult,Transportation
+B08948,U0310,I0004,2026-09-14T22:59:00Z,5,1,174.6,completed,Night,Young Adult,Accommodation Upgrade
+B08949,U0852,I0004,2026-09-14T22:59:00Z,3,1,158.4,completed,Night,Established Adult,Accommodation Upgrade
+B08950,U0178,I0134,2026-09-15T00:59:00Z,4,1,29.43,completed,Night,Young Adult,Concierge Services
+B08951,U0583,I0109,2026-09-15T00:59:00Z,5,3,133.19,completed,Night,Young Adult,Recreation
+B08952,U0858,I0170,2026-09-15T00:59:00Z,4,2,191.28,completed,Night,Established Adult,Fitness
+B08953,U0071,I0086,2026-09-15T03:59:00Z,5,2,130.23,completed,Night,Established Adult,Transportation
+B08954,U0753,I0035,2026-09-15T03:59:00Z,2,1,14.39,completed,Night,Young Adult,Room Service
+B08955,U0339,I0101,2026-09-15T05:59:00Z,5,1,48.53,completed,Morning,Established Adult,Guided Tours
+B08956,U0136,I0003,2026-09-15T07:59:00Z,4,1,252.2,completed,Morning,Middle-aged,Accommodation Upgrade
+B08957,U0306,I0090,2026-09-15T07:59:00Z,4,1,132.04,completed,Morning,Young Adult,Guided Tours
+B08958,U0989,I0004,2026-09-15T08:59:00Z,3,1,158.4,completed,Morning,Established Adult,Accommodation Upgrade
+B08959,U0091,I0059,2026-09-15T10:59:00Z,5,3,488.11,completed,Morning,Mature,Spa & Wellness
+B08960,U0648,I0054,2026-09-15T10:59:00Z,5,2,461.7,completed,Morning,Established Adult,Spa & Wellness
+B08961,U0182,I0058,2026-09-15T11:59:00Z,3,1,147.12,completed,Morning,Young Adult,Spa & Wellness
+B08962,U0374,I0053,2026-09-15T12:59:00Z,4,1,131.45,completed,Afternoon,Middle-aged,Spa & Wellness
+B08963,U0532,I0136,2026-09-16T02:59:00Z,5,1,115.32,completed,Night,Adult,Concierge Services
+B08964,U0231,I0116,2026-09-16T04:59:00Z,4,1,89.91,completed,Night,Established Adult,Recreation
+B08965,U0054,I0135,2026-09-16T06:59:00Z,3,1,74.41,completed,Morning,Young Adult,Concierge Services
+B08966,U0397,I0078,2026-09-16T06:59:00Z,2,2,54.46,completed,Morning,Established Adult,Transportation
+B08967,U0127,I0098,2026-09-16T07:59:00Z,4,2,364.78,completed,Morning,Young Adult,Guided Tours
+B08968,U0654,I0023,2026-09-16T13:59:00Z,4,1,122.81,completed,Afternoon,Established Adult,Dining
+B08969,U0879,I0094,2026-09-16T14:59:00Z,3,3,271.85,completed,Afternoon,Middle-aged,Guided Tours
+B08970,U0518,I0133,2026-09-16T16:59:00Z,5,1,7.27,completed,Afternoon,Senior,Concierge Services
+B08971,U0069,I0181,2026-09-16T20:59:00Z,5,1,109.7,completed,Evening,Established Adult,Retail & Souvenirs
+B08972,U0714,I0104,2026-09-16T20:59:00Z,4,2,215.86,completed,Evening,Established Adult,Recreation
+B08973,U0671,I0178,2026-09-16T22:59:00Z,3,2,57.85,completed,Night,Adult,Retail & Souvenirs
+B08974,U0811,I0120,2026-09-16T23:59:00Z,3,1,53.49,completed,Night,Middle-aged,Laundry & Cleaning
+B08975,U0449,I0150,2026-09-17T00:59:00Z,4,2,437.14,completed,Night,Mature,Meeting & Events
+B08976,U0792,I0074,2026-09-17T06:59:00Z,5,1,89.66,completed,Morning,Middle-aged,Beverage
+B08977,U0109,I0167,2026-09-17T08:59:00Z,4,1,8.09,completed,Morning,Adult,Fitness
+B08978,U0244,I0118,2026-09-17T09:59:00Z,5,2,233.69,completed,Morning,Middle-aged,Laundry & Cleaning
+B08979,U0001,I0118,2026-09-17T11:59:00Z,4,1,125.64,completed,Morning,Middle-aged,Laundry & Cleaning
+B08980,U0440,I0098,2026-09-17T15:59:00Z,5,1,176.92,completed,Afternoon,Established Adult,Guided Tours
+B08981,U0713,I0004,2026-09-17T18:59:00Z,5,1,174.6,completed,Evening,Mature,Accommodation Upgrade
+B08982,U0376,I0110,2026-09-17T20:59:00Z,3,1,85.43,completed,Evening,Established Adult,Recreation
+B08983,U0818,I0170,2026-09-17T20:59:00Z,4,3,295.8,completed,Evening,Adult,Fitness
+B08984,U0975,I0068,2026-09-17T20:59:00Z,4,1,126.88,completed,Evening,Adult,Beverage
+B08985,U0161,I0003,2026-09-18T00:59:00Z,4,1,252.2,completed,Night,Senior,Accommodation Upgrade
+B08986,U0580,I0059,2026-09-18T02:59:00Z,5,4,699.8,completed,Night,Established Adult,Spa & Wellness
+B08987,U0938,I0092,2026-09-18T03:59:00Z,3,2,327.78,completed,Night,Middle-aged,Guided Tours
+B08988,U0026,I0111,2026-09-18T05:59:00Z,1,2,111.03,completed,Morning,Middle-aged,Recreation
+B08989,U0087,I0055,2026-09-18T06:59:00Z,4,3,302.32,completed,Morning,Middle-aged,Spa & Wellness
+B08990,U0749,I0199,2026-09-18T06:59:00Z,2,1,119.14,completed,Morning,Established Adult,Entertainment
+B08991,U0471,I0028,2026-09-18T10:59:00Z,3,1,33.48,completed,Morning,Adult,Dining
+B08992,U0215,I0030,2026-09-18T14:59:00Z,4,1,63.23,completed,Afternoon,Middle-aged,Dining
+B08993,U0321,I0070,2026-09-18T14:59:00Z,4,1,42.98,completed,Afternoon,Middle-aged,Beverage
+B08994,U0003,I0118,2026-09-18T15:59:00Z,4,1,125.64,completed,Afternoon,Adult,Laundry & Cleaning
+B08995,U0696,I0099,2026-09-18T16:59:00Z,4,2,367.7,completed,Afternoon,Established Adult,Guided Tours
+B08996,U0597,I0095,2026-09-18T18:59:00Z,3,1,60.22,completed,Evening,Adult,Guided Tours
+B08997,U0616,I0069,2026-09-19T01:59:00Z,4,1,38.46,completed,Night,Established Adult,Beverage
+B08998,U0557,I0017,2026-09-19T04:59:00Z,4,1,12.31,completed,Night,Established Adult,Dining
+B08999,U0840,I0125,2026-09-19T05:59:00Z,3,2,194.08,completed,Morning,Young Adult,Laundry & Cleaning
+B09000,U0309,I0128,2026-09-19T07:59:00Z,5,1,29.72,completed,Morning,Middle-aged,Laundry & Cleaning
+B09001,U0066,I0002,2026-09-19T11:59:00Z,4,1,111.6,completed,Morning,Established Adult,Accommodation Upgrade
+B09002,U0245,I0196,2026-09-19T11:59:00Z,5,1,23.33,completed,Morning,Senior,Entertainment
+B09003,U0570,I0022,2026-09-19T17:59:00Z,4,1,29.55,completed,Evening,Young Adult,Dining
+B09004,U0119,I0175,2026-09-19T18:59:00Z,5,1,80.49,completed,Evening,Adult,Retail & Souvenirs
+B09005,U0068,I0047,2026-09-19T19:59:00Z,4,1,60.91,completed,Evening,Adult,Spa & Wellness
+B09006,U0577,I0020,2026-09-19T20:59:00Z,4,2,185.66,completed,Evening,Middle-aged,Dining
+B09007,U0946,I0086,2026-09-19T22:59:00Z,4,1,67.13,completed,Night,Middle-aged,Transportation
+B09008,U0306,I0126,2026-09-19T23:59:00Z,5,1,91.85,completed,Night,Young Adult,Laundry & Cleaning
+B09009,U0014,I0146,2026-09-20T01:59:00Z,4,3,421.16,completed,Night,Adult,Meeting & Events
+B09010,U0228,I0037,2026-09-20T03:59:00Z,5,1,93.69,completed,Night,Mature,Room Service
+B09011,U0390,I0118,2026-09-20T04:59:00Z,4,1,125.64,completed,Night,Established Adult,Laundry & Cleaning
+B09012,U0393,I0175,2026-09-20T04:59:00Z,3,1,80.49,completed,Night,Established Adult,Retail & Souvenirs
+B09013,U0855,I0065,2026-09-20T06:59:00Z,3,4,398.44,completed,Morning,Young Adult,Beverage
+B09014,U0734,I0083,2026-09-20T09:59:00Z,5,1,82.71,completed,Morning,Established Adult,Transportation
+B09015,U0821,I0078,2026-09-20T09:59:00Z,4,1,27.23,completed,Morning,Established Adult,Transportation
+B09016,U0443,I0158,2026-09-20T10:59:00Z,4,1,68.6,completed,Morning,Mature,Meeting & Events
+B09017,U0658,I0064,2026-09-20T10:59:00Z,5,1,107.06,completed,Morning,Middle-aged,Beverage
+B09018,U0611,I0018,2026-09-20T12:59:00Z,2,3,219.01,completed,Afternoon,Middle-aged,Dining
+B09019,U0881,I0066,2026-09-20T12:59:00Z,4,1,32.35,completed,Afternoon,Established Adult,Beverage
+B09020,U0051,I0040,2026-09-20T13:59:00Z,4,1,85.71,completed,Afternoon,Mature,Room Service
+B09021,U0511,I0163,2026-09-20T17:59:00Z,4,2,176.52,completed,Evening,Mature,Fitness
+B09022,U0568,I0025,2026-09-20T17:59:00Z,5,1,48.32,completed,Evening,Mature,Dining
+B09023,U0797,I0086,2026-09-20T18:59:00Z,4,3,195.35,completed,Evening,Middle-aged,Transportation
+B09024,U0375,I0053,2026-09-20T19:59:00Z,4,1,127.51,completed,Evening,Young Adult,Spa & Wellness
+B09025,U0046,I0145,2026-09-20T20:59:00Z,3,1,210.14,completed,Evening,Middle-aged,Meeting & Events
+B09026,U0981,I0032,2026-09-20T21:59:00Z,4,4,209.3,completed,Night,Mature,Room Service
+B09027,U0151,I0141,2026-09-21T01:59:00Z,3,1,76.72,completed,Night,Adult,Concierge Services
+B09028,U0478,I0036,2026-09-21T04:59:00Z,5,1,41.38,completed,Night,Established Adult,Room Service
+B09029,U0421,I0138,2026-09-21T05:59:00Z,3,1,120.66,completed,Morning,Adult,Concierge Services
+B09030,U0078,I0105,2026-09-21T06:59:00Z,4,2,251.08,completed,Morning,Adult,Recreation
+B09031,U0211,I0067,2026-09-21T08:59:00Z,5,3,64.65,completed,Morning,Adult,Beverage
+B09032,U0241,I0051,2026-09-21T09:59:00Z,4,1,198.97,completed,Morning,Senior,Spa & Wellness
+B09033,U0517,I0199,2026-09-21T09:59:00Z,4,3,314.53,completed,Morning,Mature,Entertainment
+B09034,U0839,I0026,2026-09-21T11:59:00Z,5,1,92.59,completed,Morning,Middle-aged,Dining
+B09035,U0985,I0026,2026-09-21T14:59:00Z,4,2,185.18,completed,Afternoon,Adult,Dining
+B09036,U0918,I0058,2026-09-21T15:59:00Z,3,1,136.82,completed,Afternoon,Middle-aged,Spa & Wellness
+B09037,U0090,I0199,2026-09-21T16:59:00Z,5,1,119.14,completed,Afternoon,Adult,Entertainment
+B09038,U0955,I0088,2026-09-21T17:59:00Z,5,3,230.61,completed,Evening,Middle-aged,Transportation
+B09039,U0310,I0004,2026-09-21T18:59:00Z,5,1,174.6,completed,Evening,Young Adult,Accommodation Upgrade
+B09040,U0045,I0045,2026-09-21T19:59:00Z,4,1,30.04,completed,Evening,Young Adult,Room Service
+B09041,U0342,I0028,2026-09-21T22:59:00Z,3,2,69.04,completed,Night,Established Adult,Dining
+B09042,U0186,I0148,2026-09-21T23:59:00Z,4,2,386.22,completed,Night,Middle-aged,Meeting & Events
+B09043,U0759,I0092,2026-09-21T23:59:00Z,4,1,158.97,completed,Night,Adult,Guided Tours
+B09044,U0763,I0022,2026-09-22T01:59:00Z,4,2,54.96,completed,Night,Mature,Dining
+B09045,U0149,I0106,2026-09-22T03:59:00Z,4,4,383.38,completed,Night,Established Adult,Recreation
+B09046,U0902,I0194,2026-09-22T04:59:00Z,5,2,117.98,completed,Night,Adult,Entertainment
+B09047,U0746,I0173,2026-09-22T06:59:00Z,3,2,236.42,completed,Morning,Established Adult,Retail & Souvenirs
+B09048,U0054,I0012,2026-09-22T07:59:00Z,5,2,334.8,completed,Morning,Young Adult,Accommodation Upgrade
+B09049,U0474,I0012,2026-09-22T07:59:00Z,3,2,360.0,completed,Morning,Mature,Accommodation Upgrade
+B09050,U0929,I0086,2026-09-22T07:59:00Z,5,2,130.23,completed,Morning,Mature,Transportation
+B09051,U0763,I0119,2026-09-22T08:59:00Z,4,2,192.14,completed,Morning,Mature,Laundry & Cleaning
+B09052,U0189,I0145,2026-09-22T12:59:00Z,4,1,190.64,completed,Afternoon,Mature,Meeting & Events
+B09053,U0774,I0058,2026-09-22T14:59:00Z,4,1,142.71,completed,Afternoon,Mature,Spa & Wellness
+B09054,U0906,I0004,2026-09-22T14:59:00Z,4,3,475.2,completed,Afternoon,Middle-aged,Accommodation Upgrade
+B09055,U0964,I0126,2026-09-22T14:59:00Z,4,3,284.07,completed,Afternoon,Established Adult,Laundry & Cleaning
+B09056,U0336,I0188,2026-09-22T15:59:00Z,4,2,144.0,completed,Afternoon,Adult,Entertainment
+B09057,U0461,I0050,2026-09-22T17:59:00Z,4,4,251.19,completed,Evening,Adult,Spa & Wellness
+B09058,U0053,I0049,2026-09-22T18:59:00Z,4,4,633.59,completed,Evening,Established Adult,Spa & Wellness
+B09059,U0345,I0194,2026-09-22T19:59:00Z,4,1,63.43,completed,Evening,Middle-aged,Entertainment
+B09060,U0888,I0111,2026-09-22T21:59:00Z,4,3,171.69,completed,Night,Adult,Recreation
+B09061,U0046,I0036,2026-09-22T23:59:00Z,4,1,41.38,completed,Night,Middle-aged,Room Service
+B09062,U0941,I0004,2026-09-22T23:59:00Z,4,1,158.4,completed,Night,Middle-aged,Accommodation Upgrade
+B09063,U0256,I0196,2026-09-23T00:59:00Z,5,1,24.05,completed,Night,Adult,Entertainment
+B09064,U0061,I0022,2026-09-23T01:59:00Z,4,1,29.55,completed,Night,Middle-aged,Dining
+B09065,U0642,I0089,2026-09-23T03:59:00Z,3,1,173.67,completed,Night,Adult,Guided Tours
+B09066,U0168,I0113,2026-09-23T04:59:00Z,3,3,229.05,completed,Night,Middle-aged,Recreation
+B09067,U0902,I0074,2026-09-23T04:59:00Z,5,1,85.96,completed,Night,Adult,Beverage
+B09068,U0348,I0096,2026-09-23T06:59:00Z,5,2,342.33,completed,Morning,Middle-aged,Guided Tours
+B09069,U0849,I0051,2026-09-23T06:59:00Z,4,1,205.12,completed,Morning,Young Adult,Spa & Wellness
+B09070,U0181,I0159,2026-09-23T07:59:00Z,3,3,123.12,completed,Morning,Established Adult,Fitness
+B09071,U0124,I0069,2026-09-23T10:59:00Z,4,1,38.46,completed,Morning,Established Adult,Beverage
+B09072,U0683,I0119,2026-09-23T10:59:00Z,4,1,100.2,completed,Morning,Senior,Laundry & Cleaning
+B09073,U0538,I0071,2026-09-23T11:59:00Z,4,1,53.89,completed,Morning,Middle-aged,Beverage
+B09074,U0941,I0004,2026-09-23T13:59:00Z,4,1,158.4,completed,Afternoon,Middle-aged,Accommodation Upgrade
+B09075,U0131,I0188,2026-09-23T16:59:00Z,5,1,81.82,completed,Afternoon,Established Adult,Entertainment
+B09076,U0064,I0080,2026-09-23T18:59:00Z,5,1,8.12,completed,Evening,Mature,Transportation
+B09077,U0091,I0066,2026-09-23T22:59:00Z,4,4,129.42,completed,Night,Mature,Beverage
+B09078,U0552,I0086,2026-09-23T23:59:00Z,5,1,67.13,completed,Night,Adult,Transportation
+B09079,U0632,I0088,2026-09-23T23:59:00Z,4,2,135.29,completed,Night,Senior,Transportation
+B09080,U0729,I0043,2026-09-24T02:59:00Z,4,2,72.4,completed,Night,Middle-aged,Room Service
+B09081,U0090,I0159,2026-09-24T04:59:00Z,4,1,42.31,completed,Night,Adult,Fitness
+B09082,U0759,I0078,2026-09-24T04:59:00Z,5,1,26.41,completed,Night,Adult,Transportation
+B09083,U0397,I0091,2026-09-24T07:59:00Z,4,1,45.42,completed,Morning,Established Adult,Guided Tours
+B09084,U0574,I0193,2026-09-24T07:59:00Z,4,1,104.24,completed,Morning,Established Adult,Entertainment
+B09085,U0968,I0177,2026-09-24T08:59:00Z,3,1,36.75,completed,Morning,Young Adult,Retail & Souvenirs
+B09086,U0677,I0114,2026-09-24T13:59:00Z,4,3,346.57,completed,Afternoon,Middle-aged,Recreation
+B09087,U0968,I0177,2026-09-24T13:59:00Z,4,2,73.5,completed,Afternoon,Young Adult,Retail & Souvenirs
+B09088,U0643,I0109,2026-09-24T15:59:00Z,4,1,42.57,completed,Afternoon,Middle-aged,Recreation
+B09089,U0741,I0021,2026-09-24T16:59:00Z,4,3,132.81,completed,Afternoon,Mature,Dining
+B09090,U0779,I0080,2026-09-24T16:59:00Z,5,1,7.55,completed,Afternoon,Adult,Transportation
+B09091,U0569,I0079,2026-09-24T17:59:00Z,4,1,21.9,completed,Evening,Adult,Transportation
+B09092,U0731,I0080,2026-09-24T21:59:00Z,3,1,8.12,completed,Night,Middle-aged,Transportation
+B09093,U0536,I0078,2026-09-25T00:59:00Z,4,1,27.23,completed,Night,Established Adult,Transportation
+B09094,U0539,I0078,2026-09-25T00:59:00Z,4,2,54.46,completed,Night,Mature,Transportation
+B09095,U0537,I0040,2026-09-25T01:59:00Z,4,1,85.71,completed,Night,Established Adult,Room Service
+B09096,U0767,I0197,2026-09-25T05:59:00Z,4,4,175.77,completed,Morning,Adult,Entertainment
+B09097,U0691,I0191,2026-09-25T06:59:00Z,3,3,289.5,completed,Morning,Adult,Entertainment
+B09098,U0580,I0007,2026-09-25T10:59:00Z,5,1,180.0,completed,Morning,Established Adult,Accommodation Upgrade
+B09099,U0191,I0022,2026-09-25T11:59:00Z,4,1,28.66,completed,Morning,Mature,Dining
+B09100,U0040,I0163,2026-09-25T12:59:00Z,3,3,264.78,completed,Afternoon,Middle-aged,Fitness
+B09101,U0440,I0055,2026-09-25T16:59:00Z,5,1,100.77,completed,Afternoon,Established Adult,Spa & Wellness
+B09102,U0862,I0151,2026-09-25T20:59:00Z,4,1,46.58,completed,Evening,Established Adult,Meeting & Events
+B09103,U0024,I0017,2026-09-25T22:59:00Z,5,2,24.62,completed,Night,Established Adult,Dining
+B09104,U0190,I0113,2026-09-26T04:59:00Z,4,2,152.7,completed,Night,Adult,Recreation
+B09105,U0960,I0011,2026-09-26T06:59:00Z,5,3,540.0,completed,Morning,Adult,Accommodation Upgrade
+B09106,U0295,I0190,2026-09-26T09:59:00Z,4,1,81.56,completed,Morning,Senior,Entertainment
+B09107,U0798,I0091,2026-09-26T09:59:00Z,4,1,44.06,completed,Morning,Young Adult,Guided Tours
+B09108,U0392,I0026,2026-09-26T11:59:00Z,4,1,92.59,completed,Morning,Middle-aged,Dining
+B09109,U0568,I0016,2026-09-26T11:59:00Z,4,2,123.46,completed,Morning,Mature,Dining
+B09110,U0993,I0070,2026-09-26T12:59:00Z,5,1,40.67,completed,Afternoon,Established Adult,Beverage
+B09111,U0662,I0185,2026-09-26T16:59:00Z,4,1,115.64,completed,Afternoon,Established Adult,Retail & Souvenirs
+B09112,U0175,I0053,2026-09-26T22:59:00Z,4,1,127.51,completed,Night,Adult,Spa & Wellness
+B09113,U0749,I0013,2026-09-26T23:59:00Z,5,1,120.0,completed,Night,Established Adult,Accommodation Upgrade
+B09114,U0852,I0091,2026-09-26T23:59:00Z,4,1,39.97,completed,Night,Established Adult,Guided Tours
+B09115,U0305,I0068,2026-09-27T01:59:00Z,4,1,123.07,completed,Night,Adult,Beverage
+B09116,U0250,I0005,2026-09-27T11:59:00Z,5,1,74.4,completed,Morning,Young Adult,Accommodation Upgrade
+B09117,U0422,I0124,2026-09-27T11:59:00Z,2,3,127.48,completed,Morning,Senior,Laundry & Cleaning
+B09118,U0614,I0169,2026-09-27T13:59:00Z,4,1,49.43,completed,Afternoon,Adult,Fitness
+B09119,U0799,I0118,2026-09-27T18:59:00Z,5,1,121.87,completed,Evening,Young Adult,Laundry & Cleaning
+B09120,U0217,I0004,2026-09-27T19:59:00Z,4,2,360.0,completed,Evening,Established Adult,Accommodation Upgrade
+B09121,U0101,I0061,2026-09-27T21:59:00Z,4,1,82.38,completed,Night,Middle-aged,Beverage
+B09122,U0704,I0073,2026-09-27T21:59:00Z,4,2,32.54,completed,Night,Senior,Beverage
+B09123,U0241,I0027,2026-09-27T23:59:00Z,4,1,115.4,completed,Night,Senior,Dining
+B09124,U0380,I0189,2026-09-27T23:59:00Z,4,3,311.28,completed,Night,Adult,Entertainment
+B09125,U0241,I0066,2026-09-28T02:59:00Z,2,2,67.49,completed,Night,Senior,Beverage
+B09126,U0814,I0069,2026-09-28T02:59:00Z,4,1,38.46,completed,Night,Adult,Beverage
+B09127,U0938,I0109,2026-09-28T04:59:00Z,3,2,91.54,completed,Night,Middle-aged,Recreation
+B09128,U0466,I0168,2026-09-28T05:59:00Z,4,1,10.56,completed,Morning,Middle-aged,Fitness
+B09129,U0214,I0054,2026-09-28T07:59:00Z,5,1,230.85,completed,Morning,Mature,Spa & Wellness
+B09130,U0299,I0040,2026-09-28T08:59:00Z,5,3,239.13,completed,Morning,Senior,Room Service
+B09131,U0948,I0027,2026-09-28T09:59:00Z,5,2,221.28,completed,Morning,Established Adult,Dining
+B09132,U0408,I0002,2026-09-28T10:59:00Z,5,1,120.0,completed,Morning,Middle-aged,Accommodation Upgrade
+B09133,U0930,I0028,2026-09-28T10:59:00Z,5,2,64.21,completed,Morning,Senior,Dining
+B09134,U0575,I0088,2026-09-28T11:59:00Z,4,1,67.65,completed,Morning,Adult,Transportation
+B09135,U0885,I0179,2026-09-28T11:59:00Z,3,2,55.12,completed,Morning,Senior,Retail & Souvenirs
+B09136,U0272,I0016,2026-09-28T12:59:00Z,5,1,63.64,completed,Afternoon,Middle-aged,Dining
+B09137,U0163,I0146,2026-09-28T16:59:00Z,5,1,159.53,completed,Afternoon,Senior,Meeting & Events
+B09138,U0222,I0004,2026-09-28T17:59:00Z,4,1,158.4,completed,Evening,Adult,Accommodation Upgrade
+B09139,U0473,I0053,2026-09-28T18:59:00Z,4,1,131.45,completed,Evening,Established Adult,Spa & Wellness
+B09140,U0670,I0050,2026-09-28T18:59:00Z,3,1,64.74,completed,Evening,Adult,Spa & Wellness
+B09141,U0702,I0032,2026-09-28T18:59:00Z,3,1,52.32,completed,Evening,Established Adult,Room Service
+B09142,U0353,I0059,2026-09-28T21:59:00Z,4,1,174.95,completed,Night,Mature,Spa & Wellness
+B09143,U0875,I0197,2026-09-28T21:59:00Z,4,1,45.83,completed,Night,Middle-aged,Entertainment
+B09144,U0985,I0169,2026-09-28T22:59:00Z,4,1,49.43,completed,Night,Adult,Fitness
+B09145,U0740,I0020,2026-09-28T23:59:00Z,4,1,92.83,completed,Night,Middle-aged,Dining
+B09146,U0799,I0167,2026-09-28T23:59:00Z,4,1,8.44,completed,Night,Young Adult,Fitness
+B09147,U0947,I0078,2026-09-28T23:59:00Z,4,2,54.46,completed,Night,Middle-aged,Transportation
+B09148,U0061,I0136,2026-09-29T01:59:00Z,3,1,118.89,completed,Night,Middle-aged,Concierge Services
+B09149,U0443,I0158,2026-09-29T01:59:00Z,5,2,137.2,completed,Night,Mature,Meeting & Events
+B09150,U0532,I0173,2026-09-29T01:59:00Z,4,1,123.3,completed,Night,Adult,Retail & Souvenirs
+B09151,U0674,I0088,2026-09-29T02:59:00Z,4,3,230.61,completed,Night,Adult,Transportation
+B09152,U0687,I0088,2026-09-29T03:59:00Z,3,2,153.74,completed,Night,Established Adult,Transportation
+B09153,U0214,I0086,2026-09-29T04:59:00Z,4,1,67.13,completed,Night,Mature,Transportation
+B09154,U0748,I0026,2026-09-29T04:59:00Z,4,1,92.59,completed,Night,Established Adult,Dining
+B09155,U0962,I0125,2026-09-29T04:59:00Z,4,1,100.04,completed,Night,Middle-aged,Laundry & Cleaning
+B09156,U0274,I0027,2026-09-29T06:59:00Z,4,1,118.97,completed,Morning,Adult,Dining
+B09157,U0698,I0066,2026-09-29T09:59:00Z,4,2,61.23,completed,Morning,Senior,Beverage
+B09158,U0747,I0023,2026-09-29T09:59:00Z,3,1,114.21,completed,Morning,Young Adult,Dining
+B09159,U0158,I0068,2026-09-29T12:59:00Z,5,1,126.88,completed,Afternoon,Established Adult,Beverage
+B09160,U0300,I0042,2026-09-29T12:59:00Z,4,4,129.34,completed,Afternoon,Senior,Room Service
+B09161,U0426,I0125,2026-09-29T12:59:00Z,4,2,200.08,completed,Afternoon,Middle-aged,Laundry & Cleaning
+B09162,U0195,I0038,2026-09-29T13:59:00Z,4,1,28.93,completed,Afternoon,Middle-aged,Room Service
+B09163,U0365,I0199,2026-09-29T13:59:00Z,2,2,238.28,completed,Afternoon,Middle-aged,Entertainment
+B09164,U0125,I0066,2026-09-29T15:59:00Z,4,2,69.58,completed,Afternoon,Adult,Beverage
+B09165,U0939,I0120,2026-09-29T20:59:00Z,3,1,53.49,completed,Evening,Adult,Laundry & Cleaning
+B09166,U0316,I0150,2026-09-29T22:59:00Z,4,1,198.29,completed,Night,Adult,Meeting & Events
+B09167,U0575,I0088,2026-09-29T22:59:00Z,5,1,67.65,completed,Night,Adult,Transportation
+B09168,U0720,I0104,2026-09-30T01:59:00Z,4,1,104.69,completed,Night,Established Adult,Recreation
+B09169,U0391,I0183,2026-09-30T02:59:00Z,5,1,75.33,completed,Night,Middle-aged,Retail & Souvenirs
+B09170,U0383,I0091,2026-09-30T07:59:00Z,4,1,45.42,completed,Morning,Established Adult,Guided Tours
+B09171,U0058,I0042,2026-09-30T10:59:00Z,4,1,30.6,completed,Morning,Mature,Room Service
+B09172,U0136,I0003,2026-09-30T12:59:00Z,4,1,252.2,completed,Afternoon,Middle-aged,Accommodation Upgrade
+B09173,U0443,I0098,2026-09-30T13:59:00Z,4,1,182.39,completed,Afternoon,Mature,Guided Tours
+B09174,U0588,I0023,2026-09-30T15:59:00Z,4,1,114.21,completed,Afternoon,Adult,Dining
+B09175,U0773,I0068,2026-09-30T15:59:00Z,4,1,126.88,completed,Afternoon,Established Adult,Beverage
+B09176,U0106,I0084,2026-09-30T17:59:00Z,4,1,37.87,completed,Evening,Established Adult,Transportation
+B09177,U0431,I0096,2026-09-30T18:59:00Z,4,2,368.1,completed,Evening,Adult,Guided Tours
+B09178,U0616,I0114,2026-09-30T19:59:00Z,4,1,120.49,completed,Evening,Established Adult,Recreation
+B09179,U0798,I0012,2026-10-01T03:59:00Z,3,1,174.6,completed,Night,Young Adult,Accommodation Upgrade
+B09180,U0245,I0118,2026-10-01T09:59:00Z,3,1,121.87,completed,Morning,Senior,Laundry & Cleaning
+B09181,U0340,I0042,2026-10-01T15:59:00Z,5,2,61.2,completed,Afternoon,Established Adult,Room Service
+B09182,U0336,I0037,2026-10-02T00:59:00Z,4,1,82.45,completed,Night,Adult,Room Service
+B09183,U0606,I0148,2026-10-02T02:59:00Z,5,1,193.11,completed,Night,Established Adult,Meeting & Events
+B09184,U0007,I0099,2026-10-02T04:59:00Z,4,2,367.7,completed,Night,Established Adult,Guided Tours
+B09185,U0519,I0154,2026-10-02T12:59:00Z,4,4,383.08,completed,Afternoon,Established Adult,Meeting & Events
+B09186,U0568,I0051,2026-10-02T12:59:00Z,3,2,397.93,completed,Afternoon,Mature,Spa & Wellness
+B09187,U0402,I0137,2026-10-02T13:59:00Z,4,3,186.81,completed,Afternoon,Middle-aged,Concierge Services
+B09188,U0045,I0088,2026-10-03T02:59:00Z,3,1,71.49,completed,Night,Young Adult,Transportation
+B09189,U0985,I0098,2026-10-03T02:59:00Z,4,1,182.39,completed,Night,Adult,Guided Tours
+B09190,U0812,I0050,2026-10-03T04:59:00Z,5,1,56.97,completed,Night,Senior,Spa & Wellness
+B09191,U0517,I0146,2026-10-03T05:59:00Z,4,2,280.77,completed,Morning,Mature,Meeting & Events
+B09192,U0695,I0197,2026-10-03T11:59:00Z,4,1,45.83,completed,Morning,Adult,Entertainment
+B09193,U0178,I0068,2026-10-03T13:59:00Z,5,1,118.0,completed,Afternoon,Young Adult,Beverage
+B09194,U0617,I0198,2026-10-03T16:59:00Z,4,1,59.13,completed,Afternoon,Middle-aged,Entertainment
+B09195,U0544,I0053,2026-10-03T17:59:00Z,5,2,231.35,completed,Evening,Young Adult,Spa & Wellness
+B09196,U0366,I0138,2026-10-03T19:59:00Z,4,1,120.66,completed,Evening,Adult,Concierge Services
+B09197,U0030,I0164,2026-10-03T20:59:00Z,4,2,53.24,completed,Evening,Mature,Fitness
+B09198,U0142,I0167,2026-10-03T23:59:00Z,2,1,8.44,completed,Night,Established Adult,Fitness
+B09199,U0505,I0167,2026-10-04T03:59:00Z,2,3,24.27,completed,Night,Established Adult,Fitness
+B09200,U0359,I0134,2026-10-04T06:59:00Z,2,1,31.65,completed,Morning,Senior,Concierge Services
+B09201,U0106,I0088,2026-10-04T07:59:00Z,5,1,76.87,completed,Morning,Established Adult,Transportation
+B09202,U0954,I0029,2026-10-04T07:59:00Z,5,1,100.73,completed,Morning,Young Adult,Dining
+B09203,U0520,I0170,2026-10-04T13:59:00Z,4,2,197.2,completed,Afternoon,Middle-aged,Fitness
+B09204,U0799,I0004,2026-10-04T13:59:00Z,4,2,349.2,completed,Afternoon,Young Adult,Accommodation Upgrade
+B09205,U0773,I0077,2026-10-04T15:59:00Z,3,1,27.95,completed,Afternoon,Established Adult,Transportation
+B09206,U0712,I0109,2026-10-04T21:59:00Z,4,1,45.77,completed,Night,Established Adult,Recreation
+B09207,U0867,I0152,2026-10-04T21:59:00Z,3,1,143.88,completed,Night,Adult,Meeting & Events
+B09208,U0428,I0118,2026-10-04T23:59:00Z,5,2,251.28,completed,Night,Established Adult,Laundry & Cleaning
+B09209,U0091,I0188,2026-10-05T00:59:00Z,4,1,76.09,completed,Night,Mature,Entertainment
+B09210,U0257,I0184,2026-10-05T00:59:00Z,5,1,32.68,completed,Night,Middle-aged,Retail & Souvenirs
+B09211,U0402,I0021,2026-10-05T00:59:00Z,5,1,45.64,completed,Night,Middle-aged,Dining
+B09212,U0729,I0060,2026-10-05T00:59:00Z,3,1,234.42,completed,Night,Middle-aged,Spa & Wellness
+B09213,U0275,I0014,2026-10-05T02:59:00Z,3,1,74.4,completed,Night,Established Adult,Accommodation Upgrade
+B09214,U0895,I0028,2026-10-05T02:59:00Z,4,2,66.97,completed,Night,Senior,Dining
+B09215,U0142,I0098,2026-10-05T07:59:00Z,5,2,353.84,completed,Morning,Established Adult,Guided Tours
+B09216,U0234,I0199,2026-10-05T08:59:00Z,5,2,231.13,completed,Morning,Adult,Entertainment
+B09217,U0749,I0131,2026-10-05T08:59:00Z,3,1,105.77,completed,Morning,Established Adult,Concierge Services
+B09218,U0163,I0176,2026-10-05T11:59:00Z,5,1,97.51,completed,Morning,Senior,Retail & Souvenirs
+B09219,U0206,I0134,2026-10-05T13:59:00Z,5,1,30.7,completed,Afternoon,Mature,Concierge Services
+B09220,U0001,I0133,2026-10-05T14:59:00Z,4,1,8.26,completed,Afternoon,Middle-aged,Concierge Services
+B09221,U0110,I0199,2026-10-05T16:59:00Z,4,1,115.57,completed,Afternoon,Middle-aged,Entertainment
+B09222,U0296,I0034,2026-10-05T18:59:00Z,4,1,100.86,completed,Evening,Adult,Room Service
+B09223,U0296,I0108,2026-10-05T18:59:00Z,4,1,41.8,completed,Evening,Adult,Recreation
+B09224,U0703,I0065,2026-10-05T19:59:00Z,4,1,99.61,completed,Evening,Established Adult,Beverage
+B09225,U0712,I0108,2026-10-06T02:59:00Z,4,1,43.09,completed,Night,Established Adult,Recreation
+B09226,U0993,I0038,2026-10-06T02:59:00Z,4,1,27.38,completed,Night,Established Adult,Room Service
+B09227,U0887,I0108,2026-10-06T03:59:00Z,3,1,40.07,completed,Night,Established Adult,Recreation
+B09228,U0051,I0142,2026-10-06T05:59:00Z,3,2,224.14,completed,Morning,Mature,Concierge Services
+B09229,U0126,I0145,2026-10-06T07:59:00Z,4,1,216.64,completed,Morning,Young Adult,Meeting & Events
+B09230,U0265,I0152,2026-10-06T09:59:00Z,4,1,139.56,completed,Morning,Middle-aged,Meeting & Events
+B09231,U0040,I0074,2026-10-06T13:59:00Z,4,3,277.29,completed,Afternoon,Middle-aged,Beverage
+B09232,U0359,I0130,2026-10-06T13:59:00Z,5,1,106.27,completed,Afternoon,Senior,Laundry & Cleaning
+B09233,U0451,I0121,2026-10-06T14:59:00Z,5,1,40.3,completed,Afternoon,Established Adult,Laundry & Cleaning
+B09234,U0868,I0012,2026-10-06T14:59:00Z,4,1,180.0,completed,Afternoon,Middle-aged,Accommodation Upgrade
+B09235,U0736,I0118,2026-10-06T17:59:00Z,5,3,365.61,completed,Evening,Senior,Laundry & Cleaning
+B09236,U0440,I0047,2026-10-06T19:59:00Z,5,2,121.81,completed,Evening,Established Adult,Spa & Wellness
+B09237,U0608,I0138,2026-10-06T19:59:00Z,4,2,231.37,completed,Evening,Mature,Concierge Services
+B09238,U0452,I0109,2026-10-06T20:59:00Z,4,1,45.77,completed,Evening,Adult,Recreation
+B09239,U0480,I0126,2026-10-07T00:59:00Z,3,3,264.19,completed,Night,Established Adult,Laundry & Cleaning
+B09240,U0037,I0143,2026-10-07T01:59:00Z,3,1,64.55,completed,Night,Young Adult,Concierge Services
+B09241,U0297,I0139,2026-10-07T01:59:00Z,4,2,37.22,completed,Night,Adult,Concierge Services
+B09242,U0486,I0134,2026-10-07T03:59:00Z,3,2,63.3,completed,Night,Established Adult,Concierge Services
+B09243,U0768,I0145,2026-10-07T03:59:00Z,4,1,216.64,completed,Night,Middle-aged,Meeting & Events
+B09244,U0266,I0043,2026-10-07T05:59:00Z,3,2,72.4,completed,Morning,Established Adult,Room Service
+B09245,U0610,I0167,2026-10-07T05:59:00Z,4,1,8.7,completed,Morning,Middle-aged,Fitness
+B09246,U0104,I0177,2026-10-07T06:59:00Z,4,4,147.0,completed,Morning,Adult,Retail & Souvenirs
+B09247,U0599,I0004,2026-10-07T08:59:00Z,3,3,540.0,completed,Morning,Mature,Accommodation Upgrade
+B09248,U0682,I0016,2026-10-07T08:59:00Z,4,1,63.64,completed,Morning,Established Adult,Dining
+B09249,U0489,I0200,2026-10-07T10:59:00Z,5,1,10.94,completed,Morning,Established Adult,Entertainment
+B09250,U0378,I0114,2026-10-07T11:59:00Z,4,2,218.63,completed,Morning,Mature,Recreation
+B09251,U0541,I0003,2026-10-07T11:59:00Z,4,1,260.0,completed,Morning,Middle-aged,Accommodation Upgrade
+B09252,U0987,I0015,2026-10-07T13:59:00Z,4,4,720.0,completed,Afternoon,Middle-aged,Accommodation Upgrade
+B09253,U0780,I0142,2026-10-07T14:59:00Z,5,1,112.07,completed,Afternoon,Middle-aged,Concierge Services
+B09254,U0720,I0147,2026-10-07T15:59:00Z,4,1,184.43,completed,Afternoon,Established Adult,Meeting & Events
+B09255,U0451,I0119,2026-10-07T17:59:00Z,5,1,90.9,completed,Evening,Established Adult,Laundry & Cleaning
+B09256,U0745,I0078,2026-10-07T17:59:00Z,5,2,47.92,completed,Evening,Middle-aged,Transportation
+B09257,U0754,I0051,2026-10-07T18:59:00Z,5,1,190.76,completed,Evening,Mature,Spa & Wellness
+B09258,U0866,I0053,2026-10-07T18:59:00Z,4,2,262.9,completed,Evening,Adult,Spa & Wellness
+B09259,U0323,I0008,2026-10-07T19:59:00Z,2,1,74.4,completed,Evening,Established Adult,Accommodation Upgrade
+B09260,U0412,I0016,2026-10-07T20:59:00Z,5,2,127.28,completed,Evening,Middle-aged,Dining
+B09261,U0213,I0141,2026-10-07T21:59:00Z,4,1,71.35,completed,Night,Mature,Concierge Services
+B09262,U0750,I0029,2026-10-07T22:59:00Z,5,1,103.85,completed,Night,Senior,Dining
+B09263,U0999,I0038,2026-10-07T22:59:00Z,4,4,124.44,completed,Night,Established Adult,Room Service
+B09264,U0789,I0184,2026-10-08T03:59:00Z,4,1,30.39,completed,Night,Mature,Retail & Souvenirs
+B09265,U0365,I0156,2026-10-08T05:59:00Z,5,3,371.1,completed,Morning,Middle-aged,Meeting & Events
+B09266,U0428,I0138,2026-10-08T05:59:00Z,3,2,248.78,completed,Morning,Established Adult,Concierge Services
+B09267,U0605,I0109,2026-10-08T09:59:00Z,4,1,45.77,completed,Morning,Mature,Recreation
+B09268,U0457,I0188,2026-10-08T10:59:00Z,5,1,76.09,completed,Morning,Mature,Entertainment
+B09269,U0276,I0196,2026-10-08T13:59:00Z,5,1,24.05,completed,Afternoon,Adult,Entertainment
+B09270,U0406,I0069,2026-10-08T16:59:00Z,4,4,158.6,completed,Afternoon,Senior,Beverage
+B09271,U0419,I0026,2026-10-08T20:59:00Z,4,2,172.22,completed,Evening,Senior,Dining
+B09272,U0500,I0056,2026-10-08T22:59:00Z,4,1,178.37,completed,Night,Established Adult,Spa & Wellness
+B09273,U0836,I0026,2026-10-09T00:59:00Z,3,3,277.77,completed,Night,Middle-aged,Dining
+B09274,U0419,I0036,2026-10-09T03:59:00Z,3,2,79.35,completed,Night,Senior,Room Service
+B09275,U0775,I0156,2026-10-09T03:59:00Z,4,2,247.4,completed,Night,Young Adult,Meeting & Events
+B09276,U0162,I0053,2026-10-09T04:59:00Z,5,1,122.25,completed,Night,Mature,Spa & Wellness
+B09277,U0485,I0145,2026-10-09T04:59:00Z,4,3,630.42,completed,Night,Mature,Meeting & Events
+B09278,U0473,I0145,2026-10-09T08:59:00Z,4,1,216.64,completed,Morning,Established Adult,Meeting & Events
+B09279,U0758,I0134,2026-10-09T08:59:00Z,5,2,61.4,completed,Morning,Mature,Concierge Services
+B09280,U0947,I0134,2026-10-09T08:59:00Z,3,1,31.65,completed,Morning,Middle-aged,Concierge Services
+B09281,U0657,I0028,2026-10-09T09:59:00Z,5,1,33.48,completed,Morning,Mature,Dining
+B09282,U0963,I0088,2026-10-09T11:59:00Z,4,1,71.49,completed,Morning,Established Adult,Transportation
+B09283,U0346,I0160,2026-10-09T13:59:00Z,4,1,21.04,completed,Afternoon,Mature,Fitness
+B09284,U0563,I0071,2026-10-09T13:59:00Z,5,2,111.12,completed,Afternoon,Adult,Beverage
+B09285,U0863,I0117,2026-10-09T13:59:00Z,5,1,29.05,completed,Afternoon,Senior,Laundry & Cleaning
+B09286,U0956,I0035,2026-10-09T13:59:00Z,3,1,14.84,completed,Afternoon,Adult,Room Service
+B09287,U0087,I0080,2026-10-09T15:59:00Z,4,1,7.88,completed,Afternoon,Middle-aged,Transportation
+B09288,U0831,I0170,2026-10-10T02:59:00Z,4,2,191.28,completed,Night,Young Adult,Fitness
+B09289,U0999,I0054,2026-10-10T02:59:00Z,4,2,461.7,completed,Night,Established Adult,Spa & Wellness
+B09290,U0281,I0049,2026-10-10T03:59:00Z,4,1,165.21,completed,Night,Middle-aged,Spa & Wellness
+B09291,U0390,I0033,2026-10-10T03:59:00Z,4,1,37.89,completed,Night,Established Adult,Room Service
+B09292,U0434,I0042,2026-10-10T05:59:00Z,4,1,33.73,completed,Morning,Mature,Room Service
+B09293,U0845,I0094,2026-10-10T05:59:00Z,5,1,93.42,completed,Morning,Middle-aged,Guided Tours
+B09294,U0366,I0114,2026-10-10T09:59:00Z,5,1,120.49,completed,Morning,Adult,Recreation
+B09295,U0854,I0043,2026-10-10T10:59:00Z,4,1,36.2,completed,Morning,Established Adult,Room Service
+B09296,U0409,I0058,2026-10-10T11:59:00Z,3,2,273.64,completed,Morning,Young Adult,Spa & Wellness
+B09297,U0543,I0043,2026-10-10T11:59:00Z,5,1,36.2,completed,Morning,Young Adult,Room Service
+B09298,U0896,I0134,2026-10-10T12:59:00Z,4,2,63.3,completed,Afternoon,Established Adult,Concierge Services
+B09299,U0900,I0130,2026-10-10T14:59:00Z,5,2,212.54,completed,Afternoon,Mature,Laundry & Cleaning
+B09300,U0888,I0059,2026-10-10T15:59:00Z,4,1,174.95,completed,Afternoon,Adult,Spa & Wellness
+B09301,U0788,I0104,2026-10-10T16:59:00Z,4,1,107.93,completed,Afternoon,Adult,Recreation
+B09302,U0872,I0068,2026-10-10T16:59:00Z,4,1,123.07,completed,Afternoon,Young Adult,Beverage
+B09303,U0748,I0027,2026-10-10T18:59:00Z,4,1,118.97,completed,Evening,Established Adult,Dining
+B09304,U0470,I0181,2026-10-10T22:59:00Z,4,1,109.7,completed,Night,Middle-aged,Retail & Souvenirs
+B09305,U0304,I0026,2026-10-11T03:59:00Z,5,1,89.81,completed,Night,Established Adult,Dining
+B09306,U0801,I0053,2026-10-11T03:59:00Z,4,4,525.8,completed,Night,Established Adult,Spa & Wellness
+B09307,U0896,I0064,2026-10-11T03:59:00Z,4,1,115.12,completed,Night,Established Adult,Beverage
+B09308,U0984,I0088,2026-10-11T05:59:00Z,4,2,142.98,completed,Morning,Middle-aged,Transportation
+B09309,U0862,I0058,2026-10-11T06:59:00Z,4,1,136.82,completed,Morning,Established Adult,Spa & Wellness
+B09310,U0159,I0138,2026-10-11T08:59:00Z,4,1,109.46,completed,Morning,Young Adult,Concierge Services
+B09311,U0084,I0012,2026-10-11T11:59:00Z,2,1,167.4,completed,Morning,Adult,Accommodation Upgrade
+B09312,U0795,I0196,2026-10-11T11:59:00Z,2,1,23.33,completed,Morning,Middle-aged,Entertainment
+B09313,U0033,I0098,2026-10-11T13:59:00Z,5,1,160.5,completed,Afternoon,Established Adult,Guided Tours
+B09314,U0993,I0163,2026-10-11T14:59:00Z,4,1,77.67,completed,Afternoon,Established Adult,Fitness
+B09315,U0485,I0146,2026-10-11T16:59:00Z,4,2,309.49,completed,Afternoon,Mature,Meeting & Events
+B09316,U0128,I0088,2026-10-11T18:59:00Z,4,1,71.49,completed,Evening,Adult,Transportation
+B09317,U0511,I0096,2026-10-11T18:59:00Z,5,2,368.1,completed,Evening,Mature,Guided Tours
+B09318,U0785,I0195,2026-10-11T18:59:00Z,4,1,42.19,completed,Evening,Mature,Entertainment
+B09319,U0696,I0179,2026-10-11T20:59:00Z,4,1,28.41,completed,Evening,Established Adult,Retail & Souvenirs
+B09320,U0807,I0138,2026-10-11T20:59:00Z,4,1,124.39,completed,Evening,Established Adult,Concierge Services
+B09321,U0396,I0023,2026-10-11T21:59:00Z,4,1,122.81,completed,Night,Established Adult,Dining
+B09322,U0386,I0133,2026-10-11T22:59:00Z,3,1,8.26,completed,Night,Adult,Concierge Services
+B09323,U0847,I0034,2026-10-11T22:59:00Z,4,2,207.96,completed,Night,Adult,Room Service
+B09324,U0628,I0136,2026-10-12T00:59:00Z,5,1,104.62,completed,Night,Established Adult,Concierge Services
+B09325,U0393,I0053,2026-10-12T03:59:00Z,4,3,366.75,completed,Night,Established Adult,Spa & Wellness
+B09326,U0802,I0163,2026-10-12T03:59:00Z,4,1,88.26,completed,Night,Established Adult,Fitness
+B09327,U0560,I0077,2026-10-12T05:59:00Z,3,1,27.95,completed,Morning,Middle-aged,Transportation
+B09328,U0781,I0155,2026-10-12T09:59:00Z,4,2,250.02,completed,Morning,Middle-aged,Meeting & Events
+B09329,U0291,I0143,2026-10-12T11:59:00Z,5,2,113.61,completed,Morning,Young Adult,Concierge Services
+B09330,U0754,I0126,2026-10-12T13:59:00Z,3,1,88.06,completed,Afternoon,Mature,Laundry & Cleaning
+B09331,U0242,I0075,2026-10-12T15:59:00Z,2,2,228.61,completed,Afternoon,Established Adult,Transportation
+B09332,U0732,I0055,2026-10-12T15:59:00Z,4,1,96.62,completed,Afternoon,Adult,Spa & Wellness
+B09333,U0965,I0004,2026-10-12T18:59:00Z,4,1,158.4,completed,Evening,Adult,Accommodation Upgrade
+B09334,U0220,I0156,2026-10-12T20:59:00Z,3,1,115.04,completed,Evening,Middle-aged,Meeting & Events
+B09335,U0769,I0088,2026-10-13T00:59:00Z,4,3,223.69,completed,Night,Middle-aged,Transportation
+B09336,U0925,I0055,2026-10-13T01:59:00Z,4,1,103.89,completed,Night,Middle-aged,Spa & Wellness
+B09337,U0475,I0067,2026-10-13T03:59:00Z,4,3,64.65,completed,Night,Middle-aged,Beverage
+B09338,U0918,I0002,2026-10-13T03:59:00Z,5,1,111.6,completed,Night,Middle-aged,Accommodation Upgrade
+B09339,U0259,I0022,2026-10-13T05:59:00Z,5,1,29.55,completed,Morning,Established Adult,Dining
+B09340,U0661,I0036,2026-10-13T05:59:00Z,5,1,42.66,completed,Morning,Mature,Room Service
+B09341,U0520,I0109,2026-10-13T07:59:00Z,4,3,137.31,completed,Morning,Middle-aged,Recreation
+B09342,U0766,I0058,2026-10-13T10:59:00Z,2,4,517.86,completed,Morning,Established Adult,Spa & Wellness
+B09343,U0047,I0124,2026-10-13T11:59:00Z,4,1,42.49,completed,Morning,Senior,Laundry & Cleaning
+B09344,U0299,I0163,2026-10-13T13:59:00Z,4,1,82.08,completed,Afternoon,Senior,Fitness
+B09345,U0364,I0067,2026-10-13T13:59:00Z,3,1,20.04,completed,Afternoon,Adult,Beverage
+B09346,U0864,I0047,2026-10-13T13:59:00Z,5,3,182.72,completed,Afternoon,Mature,Spa & Wellness
+B09347,U0358,I0075,2026-10-13T14:59:00Z,5,1,114.3,completed,Afternoon,Mature,Transportation
+B09348,U0181,I0047,2026-10-13T18:59:00Z,4,1,60.91,completed,Evening,Established Adult,Spa & Wellness
+B09349,U0260,I0040,2026-10-14T00:59:00Z,4,1,79.71,completed,Night,Middle-aged,Room Service
+B09350,U0853,I0088,2026-10-14T01:59:00Z,3,2,142.98,completed,Night,Mature,Transportation
+B09351,U0467,I0167,2026-10-14T03:59:00Z,4,3,26.1,completed,Night,Middle-aged,Fitness
+B09352,U0340,I0122,2026-10-14T08:59:00Z,4,1,23.36,completed,Morning,Established Adult,Laundry & Cleaning
+B09353,U0264,I0173,2026-10-14T10:59:00Z,5,1,118.21,completed,Morning,Mature,Retail & Souvenirs
+B09354,U0310,I0149,2026-10-14T11:59:00Z,3,1,207.69,completed,Morning,Young Adult,Meeting & Events
+B09355,U0500,I0134,2026-10-14T11:59:00Z,4,1,31.65,completed,Morning,Established Adult,Concierge Services
+B09356,U0142,I0097,2026-10-14T13:59:00Z,4,1,226.66,completed,Afternoon,Established Adult,Guided Tours
+B09357,U0772,I0078,2026-10-14T13:59:00Z,3,1,25.32,completed,Afternoon,Established Adult,Transportation
+B09358,U0946,I0043,2026-10-14T15:59:00Z,3,1,36.2,completed,Afternoon,Middle-aged,Room Service
+B09359,U0329,I0043,2026-10-14T17:59:00Z,4,1,36.2,completed,Evening,Middle-aged,Room Service
+B09360,U0088,I0028,2026-10-14T18:59:00Z,4,2,69.04,completed,Evening,Adult,Dining
+B09361,U0136,I0086,2026-10-14T18:59:00Z,4,2,130.23,completed,Evening,Middle-aged,Transportation
+B09362,U0212,I0076,2026-10-14T18:59:00Z,3,1,105.43,completed,Evening,Adult,Transportation
+B09363,U0129,I0111,2026-10-14T19:59:00Z,4,1,50.36,completed,Evening,Adult,Recreation
+B09364,U0826,I0198,2026-10-14T19:59:00Z,4,1,59.13,completed,Evening,Adult,Entertainment
+B09365,U0632,I0186,2026-10-14T20:59:00Z,4,1,26.48,completed,Evening,Senior,Retail & Souvenirs
+B09366,U0042,I0038,2026-10-15T01:59:00Z,3,1,31.11,completed,Night,Adult,Room Service
+B09367,U0153,I0027,2026-10-15T01:59:00Z,5,2,237.94,completed,Night,Senior,Dining
+B09368,U0263,I0165,2026-10-15T01:59:00Z,4,2,235.69,completed,Night,Established Adult,Fitness
+B09369,U0035,I0194,2026-10-15T02:59:00Z,4,1,63.43,completed,Night,Established Adult,Entertainment
+B09370,U0982,I0027,2026-10-15T05:59:00Z,4,1,110.64,completed,Morning,Mature,Dining
+B09371,U0411,I0006,2026-10-15T12:59:00Z,5,1,80.0,completed,Afternoon,Established Adult,Accommodation Upgrade
+B09372,U0513,I0055,2026-10-15T12:59:00Z,4,1,100.77,completed,Afternoon,Established Adult,Spa & Wellness
+B09373,U0172,I0006,2026-10-15T16:59:00Z,4,3,240.0,completed,Afternoon,Adult,Accommodation Upgrade
+B09374,U0972,I0160,2026-10-15T17:59:00Z,3,1,21.69,completed,Evening,Established Adult,Fitness
+B09375,U0553,I0138,2026-10-15T18:59:00Z,5,1,120.66,completed,Evening,Mature,Concierge Services
+B09376,U0004,I0168,2026-10-15T19:59:00Z,4,1,9.82,completed,Evening,Established Adult,Fitness
+B09377,U0683,I0144,2026-10-15T19:59:00Z,5,1,22.46,completed,Evening,Senior,Concierge Services
+B09378,U0417,I0109,2026-10-15T22:59:00Z,2,1,44.4,completed,Night,Established Adult,Recreation
+B09379,U0805,I0051,2026-10-15T22:59:00Z,3,1,190.76,completed,Night,Middle-aged,Spa & Wellness
+B09380,U0145,I0005,2026-10-15T23:59:00Z,3,2,155.2,completed,Night,Established Adult,Accommodation Upgrade
+B09381,U0408,I0053,2026-10-16T00:59:00Z,4,3,394.35,completed,Night,Middle-aged,Spa & Wellness
+B09382,U0930,I0106,2026-10-16T01:59:00Z,3,3,287.54,completed,Night,Senior,Recreation
+B09383,U0093,I0092,2026-10-16T03:59:00Z,5,2,317.95,completed,Night,Young Adult,Guided Tours
+B09384,U0914,I0193,2026-10-16T04:59:00Z,4,1,104.24,completed,Night,Adult,Entertainment
+B09385,U0862,I0013,2026-10-16T05:59:00Z,4,1,111.6,completed,Morning,Established Adult,Accommodation Upgrade
+B09386,U0736,I0118,2026-10-16T06:59:00Z,3,3,365.61,completed,Morning,Senior,Laundry & Cleaning
+B09387,U0411,I0006,2026-10-16T08:59:00Z,5,1,80.0,completed,Morning,Established Adult,Accommodation Upgrade
+B09388,U0989,I0120,2026-10-16T11:59:00Z,4,2,94.14,completed,Morning,Established Adult,Laundry & Cleaning
+B09389,U0265,I0050,2026-10-16T13:59:00Z,3,4,251.19,completed,Afternoon,Middle-aged,Spa & Wellness
+B09390,U0500,I0042,2026-10-16T13:59:00Z,4,2,69.54,completed,Afternoon,Established Adult,Room Service
+B09391,U0536,I0073,2026-10-16T17:59:00Z,5,1,16.27,completed,Evening,Established Adult,Beverage
+B09392,U0158,I0068,2026-10-16T19:59:00Z,5,1,126.88,completed,Evening,Established Adult,Beverage
+B09393,U0059,I0199,2026-10-16T21:59:00Z,4,3,314.53,completed,Night,Adult,Entertainment
+B09394,U0486,I0016,2026-10-16T22:59:00Z,3,1,63.64,completed,Night,Established Adult,Dining
+B09395,U0881,I0020,2026-10-16T23:59:00Z,4,1,86.33,completed,Night,Established Adult,Dining
+B09396,U0471,I0034,2026-10-17T01:59:00Z,5,3,302.58,completed,Night,Adult,Room Service
+B09397,U0798,I0145,2026-10-17T04:59:00Z,5,2,420.28,completed,Night,Young Adult,Meeting & Events
+B09398,U0813,I0101,2026-10-17T04:59:00Z,3,3,160.49,completed,Night,Young Adult,Guided Tours
+B09399,U0398,I0069,2026-10-17T06:59:00Z,3,1,36.87,completed,Morning,Adult,Beverage
+B09400,U0244,I0197,2026-10-17T07:59:00Z,5,1,43.94,completed,Morning,Middle-aged,Entertainment
+B09401,U0386,I0053,2026-10-17T07:59:00Z,4,4,525.8,completed,Morning,Adult,Spa & Wellness
+B09402,U0026,I0149,2026-10-17T08:59:00Z,4,2,415.37,completed,Morning,Middle-aged,Meeting & Events
+B09403,U0410,I0143,2026-10-17T14:59:00Z,3,3,193.65,completed,Afternoon,Mature,Concierge Services
+B09404,U0678,I0091,2026-10-17T16:59:00Z,4,2,84.48,completed,Afternoon,Adult,Guided Tours
+B09405,U0864,I0167,2026-10-17T18:59:00Z,3,1,8.44,completed,Evening,Mature,Fitness
+B09406,U0702,I0125,2026-10-17T22:59:00Z,4,2,176.07,completed,Night,Established Adult,Laundry & Cleaning
+B09407,U0313,I0119,2026-10-17T23:59:00Z,4,1,103.3,completed,Night,Adult,Laundry & Cleaning
+B09408,U0656,I0114,2026-10-18T01:59:00Z,5,1,124.22,completed,Night,Adult,Recreation
+B09409,U0161,I0040,2026-10-18T02:59:00Z,4,4,332.55,completed,Night,Senior,Room Service
+B09410,U0310,I0074,2026-10-18T02:59:00Z,5,1,89.66,completed,Night,Young Adult,Beverage
+B09411,U0931,I0085,2026-10-18T02:59:00Z,4,1,114.93,completed,Night,Established Adult,Transportation
+B09412,U0010,I0118,2026-10-18T05:59:00Z,5,1,110.56,completed,Morning,Middle-aged,Laundry & Cleaning
+B09413,U0787,I0080,2026-10-18T05:59:00Z,3,1,7.88,completed,Morning,Young Adult,Transportation
+B09414,U0893,I0113,2026-10-18T06:59:00Z,4,1,74.06,completed,Morning,Adult,Recreation
+B09415,U0323,I0053,2026-10-18T13:59:00Z,3,1,122.25,completed,Afternoon,Established Adult,Spa & Wellness
+B09416,U0738,I0060,2026-10-18T13:59:00Z,5,1,206.29,completed,Afternoon,Established Adult,Spa & Wellness
+B09417,U0022,I0093,2026-10-18T20:59:00Z,3,2,209.29,completed,Evening,Adult,Guided Tours
+B09418,U0374,I0058,2026-10-18T23:59:00Z,3,1,147.12,completed,Night,Middle-aged,Spa & Wellness
+B09419,U0406,I0044,2026-10-18T23:59:00Z,5,4,174.28,completed,Night,Senior,Room Service
+B09420,U0189,I0068,2026-10-19T00:59:00Z,4,1,111.65,completed,Night,Mature,Beverage
+B09421,U0985,I0196,2026-10-19T02:59:00Z,4,2,48.1,completed,Night,Adult,Entertainment
+B09422,U0599,I0181,2026-10-19T06:59:00Z,4,2,226.18,completed,Morning,Mature,Retail & Souvenirs
+B09423,U0342,I0093,2026-10-19T09:59:00Z,4,2,215.76,completed,Morning,Established Adult,Guided Tours
+B09424,U0914,I0188,2026-10-19T11:59:00Z,5,3,245.46,completed,Morning,Adult,Entertainment
+B09425,U0752,I0140,2026-10-19T12:59:00Z,4,1,41.2,completed,Afternoon,Mature,Concierge Services
+B09426,U0301,I0029,2026-10-19T14:59:00Z,5,1,103.85,completed,Afternoon,Mature,Dining
+B09427,U0462,I0134,2026-10-19T15:59:00Z,5,2,61.4,completed,Afternoon,Middle-aged,Concierge Services
+B09428,U0907,I0081,2026-10-19T15:59:00Z,5,1,12.72,completed,Afternoon,Senior,Transportation
+B09429,U0241,I0060,2026-10-19T17:59:00Z,4,2,454.77,completed,Evening,Senior,Spa & Wellness
+B09430,U0940,I0166,2026-10-19T17:59:00Z,3,1,22.72,completed,Evening,Middle-aged,Fitness
+B09431,U0135,I0022,2026-10-19T18:59:00Z,4,4,114.65,completed,Evening,Adult,Dining
+B09432,U0669,I0131,2026-10-19T20:59:00Z,4,2,196.73,completed,Evening,Adult,Concierge Services
+B09433,U0589,I0102,2026-10-19T21:59:00Z,4,1,159.12,completed,Night,Middle-aged,Guided Tours
+B09434,U0692,I0105,2026-10-19T22:59:00Z,5,2,243.55,completed,Night,Adult,Recreation
+B09435,U0363,I0123,2026-10-20T02:59:00Z,5,2,86.74,completed,Night,Middle-aged,Laundry & Cleaning
+B09436,U0485,I0083,2026-10-20T03:59:00Z,5,1,80.23,completed,Night,Mature,Transportation
+B09437,U0051,I0049,2026-10-20T04:59:00Z,4,1,170.32,completed,Night,Mature,Spa & Wellness
+B09438,U0032,I0150,2026-10-20T11:59:00Z,4,2,437.14,completed,Morning,Adult,Meeting & Events
+B09439,U0539,I0143,2026-10-20T12:59:00Z,4,3,193.65,completed,Afternoon,Mature,Concierge Services
+B09440,U0363,I0112,2026-10-20T14:59:00Z,4,2,49.9,completed,Afternoon,Middle-aged,Recreation
+B09441,U0171,I0164,2026-10-20T17:59:00Z,3,1,25.82,completed,Evening,Established Adult,Fitness
+B09442,U0868,I0099,2026-10-20T20:59:00Z,4,1,183.85,completed,Evening,Middle-aged,Guided Tours
+B09443,U0273,I0032,2026-10-20T21:59:00Z,3,2,118.92,completed,Night,Established Adult,Room Service
+B09444,U0066,I0175,2026-10-20T22:59:00Z,4,3,241.47,completed,Night,Established Adult,Retail & Souvenirs
+B09445,U0148,I0167,2026-10-21T01:59:00Z,4,1,8.7,completed,Night,Senior,Fitness
+B09446,U0464,I0184,2026-10-21T04:59:00Z,4,3,98.04,completed,Night,Adult,Retail & Souvenirs
+B09447,U0862,I0146,2026-10-21T06:59:00Z,4,1,148.36,completed,Morning,Established Adult,Meeting & Events
+B09448,U0889,I0111,2026-10-21T06:59:00Z,5,1,55.51,completed,Morning,Adult,Recreation
+B09449,U0798,I0069,2026-10-21T08:59:00Z,4,1,38.46,completed,Morning,Young Adult,Beverage
+B09450,U0975,I0005,2026-10-21T10:59:00Z,4,3,240.0,completed,Morning,Adult,Accommodation Upgrade
+B09451,U0178,I0012,2026-10-21T12:59:00Z,3,1,167.4,completed,Afternoon,Young Adult,Accommodation Upgrade
+B09452,U0183,I0022,2026-10-21T12:59:00Z,3,3,85.99,completed,Afternoon,Mature,Dining
+B09453,U0873,I0066,2026-10-21T12:59:00Z,5,2,69.58,completed,Afternoon,Senior,Beverage
+B09454,U0670,I0022,2026-10-21T13:59:00Z,3,1,29.55,completed,Afternoon,Adult,Dining
+B09455,U0600,I0171,2026-10-21T16:59:00Z,3,1,96.33,completed,Afternoon,Middle-aged,Fitness
+B09456,U0888,I0160,2026-10-21T19:59:00Z,3,1,21.69,completed,Evening,Adult,Fitness
+B09457,U0497,I0096,2026-10-21T22:59:00Z,5,1,184.05,completed,Night,Adult,Guided Tours
+B09458,U0276,I0098,2026-10-21T23:59:00Z,3,1,182.39,completed,Night,Adult,Guided Tours
+B09459,U0653,I0182,2026-10-21T23:59:00Z,4,3,184.58,completed,Night,Mature,Retail & Souvenirs
+B09460,U0468,I0173,2026-10-22T02:59:00Z,5,3,369.89,completed,Night,Established Adult,Retail & Souvenirs
+B09461,U0385,I0100,2026-10-22T03:59:00Z,5,1,122.83,completed,Night,Young Adult,Guided Tours
+B09462,U0928,I0004,2026-10-22T03:59:00Z,3,1,174.6,completed,Night,Established Adult,Accommodation Upgrade
+B09463,U0334,I0005,2026-10-22T04:59:00Z,5,4,310.4,completed,Night,Established Adult,Accommodation Upgrade
+B09464,U0352,I0088,2026-10-22T04:59:00Z,4,1,76.87,completed,Night,Adult,Transportation
+B09465,U0491,I0144,2026-10-22T05:59:00Z,4,4,86.12,completed,Morning,Established Adult,Concierge Services
+B09466,U0896,I0059,2026-10-22T10:59:00Z,5,1,174.95,completed,Morning,Established Adult,Spa & Wellness
+B09467,U0943,I0094,2026-10-22T10:59:00Z,3,1,93.42,completed,Morning,Established Adult,Guided Tours
+B09468,U0992,I0163,2026-10-22T16:59:00Z,4,1,88.26,completed,Afternoon,Established Adult,Fitness
+B09469,U0774,I0146,2026-10-22T19:59:00Z,4,1,154.74,completed,Evening,Mature,Meeting & Events
+B09470,U0968,I0177,2026-10-22T19:59:00Z,4,2,73.5,completed,Evening,Young Adult,Retail & Souvenirs
+B09471,U0505,I0088,2026-10-22T20:59:00Z,4,1,71.49,completed,Evening,Established Adult,Transportation
+B09472,U0547,I0181,2026-10-22T23:59:00Z,5,1,113.09,completed,Night,Adult,Retail & Souvenirs
+B09473,U0172,I0005,2026-10-23T01:59:00Z,4,1,80.0,completed,Night,Adult,Accommodation Upgrade
+B09474,U0252,I0091,2026-10-23T02:59:00Z,4,2,88.11,completed,Night,Adult,Guided Tours
+B09475,U0610,I0132,2026-10-23T02:59:00Z,5,1,101.84,completed,Night,Middle-aged,Concierge Services
+B09476,U0204,I0064,2026-10-23T06:59:00Z,4,1,101.31,completed,Morning,Mature,Beverage
+B09477,U0323,I0016,2026-10-23T06:59:00Z,3,1,59.19,completed,Morning,Established Adult,Dining
+B09478,U0356,I0152,2026-10-23T07:59:00Z,5,1,139.56,completed,Morning,Established Adult,Meeting & Events
+B09479,U0286,I0040,2026-10-23T09:59:00Z,4,1,85.71,completed,Morning,Adult,Room Service
+B09480,U0413,I0185,2026-10-23T11:59:00Z,5,1,101.76,completed,Morning,Adult,Retail & Souvenirs
+B09481,U0738,I0148,2026-10-23T12:59:00Z,4,2,350.38,completed,Afternoon,Established Adult,Meeting & Events
+B09482,U0252,I0145,2026-10-23T13:59:00Z,3,4,840.56,completed,Afternoon,Adult,Meeting & Events
+B09483,U0681,I0164,2026-10-23T14:59:00Z,4,1,26.62,completed,Afternoon,Established Adult,Fitness
+B09484,U0987,I0110,2026-10-23T14:59:00Z,4,1,85.43,completed,Afternoon,Middle-aged,Recreation
+B09485,U0029,I0123,2026-10-23T17:59:00Z,4,1,43.37,completed,Evening,Middle-aged,Laundry & Cleaning
+B09486,U0140,I0038,2026-10-23T17:59:00Z,4,1,28.93,completed,Evening,Middle-aged,Room Service
+B09487,U0149,I0045,2026-10-23T17:59:00Z,4,1,30.04,completed,Evening,Established Adult,Room Service
+B09488,U0935,I0114,2026-10-23T17:59:00Z,5,1,124.22,completed,Evening,Established Adult,Recreation
+B09489,U0170,I0022,2026-10-23T20:59:00Z,5,1,29.55,completed,Evening,Established Adult,Dining
+B09490,U0422,I0060,2026-10-23T20:59:00Z,5,3,654.03,completed,Evening,Senior,Spa & Wellness
+B09491,U0751,I0109,2026-10-23T21:59:00Z,3,2,91.54,completed,Night,Established Adult,Recreation
+B09492,U0159,I0053,2026-10-24T00:59:00Z,2,1,115.68,completed,Night,Young Adult,Spa & Wellness
+B09493,U0905,I0156,2026-10-24T01:59:00Z,5,1,123.7,completed,Night,Young Adult,Meeting & Events
+B09494,U0292,I0179,2026-10-24T02:59:00Z,5,3,85.23,completed,Night,Established Adult,Retail & Souvenirs
+B09495,U0646,I0139,2026-10-24T03:59:00Z,3,3,49.13,completed,Night,Established Adult,Concierge Services
+B09496,U0747,I0022,2026-10-24T07:59:00Z,5,1,27.48,completed,Morning,Young Adult,Dining
+B09497,U0555,I0015,2026-10-24T13:59:00Z,4,1,167.4,completed,Afternoon,Adult,Accommodation Upgrade
+B09498,U0996,I0104,2026-10-24T14:59:00Z,4,4,379.91,completed,Afternoon,Mature,Recreation
+B09499,U0063,I0135,2026-10-24T17:59:00Z,5,1,74.41,completed,Evening,Established Adult,Concierge Services
+B09500,U0591,I0058,2026-10-24T17:59:00Z,4,3,428.12,completed,Evening,Established Adult,Spa & Wellness
+B09501,U0182,I0069,2026-10-24T19:59:00Z,4,1,39.65,completed,Evening,Young Adult,Beverage
+B09502,U0278,I0117,2026-10-24T21:59:00Z,4,2,58.1,completed,Night,Young Adult,Laundry & Cleaning
+B09503,U0571,I0166,2026-10-24T22:59:00Z,3,1,21.78,completed,Night,Established Adult,Fitness
+B09504,U0094,I0131,2026-10-24T23:59:00Z,4,1,105.77,completed,Night,Mature,Concierge Services
+B09505,U0612,I0046,2026-10-24T23:59:00Z,4,2,173.8,completed,Night,Middle-aged,Spa & Wellness
+B09506,U0091,I0073,2026-10-25T03:59:00Z,4,1,15.13,completed,Night,Mature,Beverage
+B09507,U0112,I0047,2026-10-25T06:59:00Z,5,1,62.79,completed,Morning,Established Adult,Spa & Wellness
+B09508,U0750,I0016,2026-10-25T07:59:00Z,3,1,63.64,completed,Morning,Senior,Dining
+B09509,U0220,I0047,2026-10-25T09:59:00Z,4,2,116.79,completed,Morning,Middle-aged,Spa & Wellness
+B09510,U0140,I0038,2026-10-25T10:59:00Z,5,4,115.73,completed,Morning,Middle-aged,Room Service
+B09511,U0513,I0038,2026-10-25T11:59:00Z,5,2,60.35,completed,Morning,Established Adult,Room Service
+B09512,U0798,I0038,2026-10-25T11:59:00Z,4,1,30.18,completed,Morning,Young Adult,Room Service
+B09513,U0830,I0126,2026-10-25T11:59:00Z,4,1,94.69,completed,Morning,Adult,Laundry & Cleaning
+B09514,U0132,I0053,2026-10-25T12:59:00Z,4,1,127.51,completed,Afternoon,Middle-aged,Spa & Wellness
+B09515,U0988,I0049,2026-10-25T13:59:00Z,4,1,170.32,completed,Afternoon,Middle-aged,Spa & Wellness
+B09516,U0233,I0151,2026-10-25T15:59:00Z,4,1,50.09,completed,Afternoon,Established Adult,Meeting & Events
+B09517,U0882,I0170,2026-10-25T18:59:00Z,5,2,191.28,completed,Evening,Adult,Fitness
+B09518,U0245,I0118,2026-10-25T22:59:00Z,4,3,365.61,completed,Night,Senior,Laundry & Cleaning
+B09519,U0653,I0040,2026-10-25T23:59:00Z,4,2,166.28,completed,Night,Mature,Room Service
+B09520,U0449,I0091,2026-10-26T00:59:00Z,4,1,44.06,completed,Night,Mature,Guided Tours
+B09521,U0081,I0195,2026-10-26T03:59:00Z,4,1,40.92,completed,Night,Middle-aged,Entertainment
+B09522,U0406,I0028,2026-10-26T04:59:00Z,3,1,34.52,completed,Night,Senior,Dining
+B09523,U0594,I0028,2026-10-26T06:59:00Z,5,1,34.52,completed,Morning,Established Adult,Dining
+B09524,U0442,I0027,2026-10-26T07:59:00Z,5,2,230.8,completed,Morning,Middle-aged,Dining
+B09525,U0696,I0078,2026-10-26T07:59:00Z,4,2,54.46,completed,Morning,Established Adult,Transportation
+B09526,U0416,I0132,2026-10-26T08:59:00Z,4,1,89.62,completed,Morning,Middle-aged,Concierge Services
+B09527,U0706,I0182,2026-10-26T12:59:00Z,5,2,126.86,completed,Afternoon,Adult,Retail & Souvenirs
+B09528,U0241,I0050,2026-10-26T13:59:00Z,4,1,62.8,completed,Afternoon,Senior,Spa & Wellness
+B09529,U0949,I0091,2026-10-26T13:59:00Z,5,4,181.68,completed,Afternoon,Adult,Guided Tours
+B09530,U0176,I0060,2026-10-26T16:59:00Z,4,1,234.42,completed,Afternoon,Mature,Spa & Wellness
+B09531,U0304,I0050,2026-10-26T18:59:00Z,3,1,62.8,completed,Evening,Established Adult,Spa & Wellness
+B09532,U0750,I0016,2026-10-26T21:59:00Z,3,4,254.56,completed,Night,Senior,Dining
+B09533,U0520,I0022,2026-10-26T23:59:00Z,4,1,29.55,completed,Night,Middle-aged,Dining
+B09534,U0471,I0044,2026-10-27T02:59:00Z,4,3,126.79,completed,Night,Adult,Room Service
+B09535,U0821,I0020,2026-10-27T04:59:00Z,4,3,278.49,completed,Night,Established Adult,Dining
+B09536,U0334,I0026,2026-10-27T12:59:00Z,3,1,89.81,completed,Afternoon,Established Adult,Dining
+B09537,U0726,I0058,2026-10-27T13:59:00Z,3,2,285.41,completed,Afternoon,Adult,Spa & Wellness
+B09538,U0789,I0184,2026-10-27T14:59:00Z,4,3,91.18,completed,Afternoon,Mature,Retail & Souvenirs
+B09539,U0778,I0026,2026-10-27T15:59:00Z,5,1,92.59,completed,Afternoon,Mature,Dining
+B09540,U0346,I0185,2026-10-27T16:59:00Z,4,3,336.51,completed,Afternoon,Mature,Retail & Souvenirs
+B09541,U0078,I0116,2026-10-27T17:59:00Z,4,1,96.68,completed,Evening,Adult,Recreation
+B09542,U0975,I0088,2026-10-27T20:59:00Z,4,1,76.87,completed,Evening,Adult,Transportation
+B09543,U0209,I0165,2026-10-27T21:59:00Z,3,1,112.99,completed,Night,Mature,Fitness
+B09544,U0214,I0122,2026-10-27T21:59:00Z,5,2,53.1,completed,Night,Mature,Laundry & Cleaning
+B09545,U0715,I0092,2026-10-28T01:59:00Z,3,1,163.89,completed,Night,Adult,Guided Tours
+B09546,U0336,I0006,2026-10-28T02:59:00Z,4,3,211.2,completed,Night,Adult,Accommodation Upgrade
+B09547,U0766,I0069,2026-10-28T02:59:00Z,3,1,34.89,completed,Night,Established Adult,Beverage
+B09548,U0462,I0134,2026-10-28T13:59:00Z,4,1,30.7,completed,Afternoon,Middle-aged,Concierge Services
+B09549,U0652,I0088,2026-10-28T14:59:00Z,5,1,71.49,completed,Afternoon,Mature,Transportation
+B09550,U0836,I0145,2026-10-28T14:59:00Z,4,1,216.64,completed,Afternoon,Middle-aged,Meeting & Events
+B09551,U0172,I0189,2026-10-28T17:59:00Z,5,1,103.76,completed,Evening,Adult,Entertainment
+B09552,U0738,I0134,2026-10-28T17:59:00Z,3,1,27.85,completed,Evening,Established Adult,Concierge Services
+B09553,U0649,I0027,2026-10-28T20:59:00Z,4,1,115.4,completed,Evening,Mature,Dining
+B09554,U0930,I0020,2026-10-28T20:59:00Z,4,1,86.33,completed,Evening,Senior,Dining
+B09555,U0352,I0106,2026-10-28T22:59:00Z,4,1,103.06,completed,Night,Adult,Recreation
+B09556,U0406,I0050,2026-10-28T23:59:00Z,4,3,194.22,completed,Night,Senior,Spa & Wellness
+B09557,U0062,I0075,2026-10-29T00:59:00Z,4,1,109.59,completed,Night,Mature,Transportation
+B09558,U0992,I0004,2026-10-29T01:59:00Z,3,2,360.0,completed,Night,Established Adult,Accommodation Upgrade
+B09559,U0527,I0120,2026-10-29T05:59:00Z,5,2,99.49,completed,Morning,Senior,Laundry & Cleaning
+B09560,U0936,I0117,2026-10-29T06:59:00Z,5,1,29.05,completed,Morning,Established Adult,Laundry & Cleaning
+B09561,U0230,I0099,2026-10-29T07:59:00Z,4,1,183.85,completed,Morning,Adult,Guided Tours
+B09562,U0065,I0146,2026-10-29T08:59:00Z,4,2,296.73,completed,Morning,Established Adult,Meeting & Events
+B09563,U0822,I0123,2026-10-29T08:59:00Z,2,2,86.74,completed,Morning,Established Adult,Laundry & Cleaning
+B09564,U0409,I0171,2026-10-29T09:59:00Z,4,1,89.59,completed,Morning,Young Adult,Fitness
+B09565,U0033,I0066,2026-10-29T10:59:00Z,5,1,30.62,completed,Morning,Established Adult,Beverage
+B09566,U0068,I0194,2026-10-29T11:59:00Z,4,1,61.53,completed,Morning,Adult,Entertainment
+B09567,U0506,I0177,2026-10-29T15:59:00Z,3,1,36.75,completed,Afternoon,Middle-aged,Retail & Souvenirs
+B09568,U0138,I0058,2026-10-29T17:59:00Z,3,4,570.83,completed,Evening,Middle-aged,Spa & Wellness
+B09569,U0704,I0099,2026-10-29T17:59:00Z,4,1,183.85,completed,Evening,Senior,Guided Tours
+B09570,U0033,I0073,2026-10-29T18:59:00Z,3,1,14.32,completed,Evening,Established Adult,Beverage
+B09571,U0401,I0026,2026-10-29T21:59:00Z,4,1,92.59,completed,Night,Young Adult,Dining
+B09572,U0106,I0125,2026-10-29T22:59:00Z,5,2,200.08,completed,Night,Established Adult,Laundry & Cleaning
+B09573,U0449,I0065,2026-10-30T01:59:00Z,2,1,96.62,completed,Night,Mature,Beverage
+B09574,U0853,I0012,2026-10-30T05:59:00Z,4,1,167.4,completed,Morning,Mature,Accommodation Upgrade
+B09575,U0557,I0075,2026-10-30T11:59:00Z,3,1,117.84,completed,Morning,Established Adult,Transportation
+B09576,U0263,I0165,2026-10-30T12:59:00Z,4,3,353.54,completed,Afternoon,Established Adult,Fitness
+B09577,U0284,I0173,2026-10-30T14:59:00Z,5,1,123.3,completed,Afternoon,Young Adult,Retail & Souvenirs
+B09578,U0504,I0138,2026-10-30T14:59:00Z,4,1,115.68,completed,Afternoon,Middle-aged,Concierge Services
+B09579,U0687,I0105,2026-10-30T17:59:00Z,4,1,125.54,completed,Evening,Established Adult,Recreation
+B09580,U0984,I0098,2026-10-30T17:59:00Z,4,2,339.25,completed,Evening,Middle-aged,Guided Tours
+B09581,U0585,I0037,2026-10-30T19:59:00Z,2,1,93.69,completed,Evening,Senior,Room Service
+B09582,U0922,I0111,2026-10-30T20:59:00Z,3,1,53.22,completed,Evening,Young Adult,Recreation
+B09583,U0949,I0109,2026-10-30T20:59:00Z,4,1,45.77,completed,Evening,Adult,Recreation
+B09584,U0171,I0094,2026-10-31T01:59:00Z,4,1,90.62,completed,Night,Established Adult,Guided Tours
+B09585,U0333,I0120,2026-10-31T02:59:00Z,2,1,53.49,completed,Night,Middle-aged,Laundry & Cleaning
+B09586,U0468,I0026,2026-10-31T02:59:00Z,5,1,89.81,completed,Night,Established Adult,Dining
+B09587,U0673,I0068,2026-10-31T03:59:00Z,5,2,246.15,completed,Night,Adult,Beverage
+B09588,U0063,I0077,2026-10-31T04:59:00Z,5,1,25.99,completed,Night,Established Adult,Transportation
+B09589,U0503,I0169,2026-10-31T06:59:00Z,4,3,143.84,completed,Morning,Middle-aged,Fitness
+B09590,U0971,I0092,2026-10-31T08:59:00Z,3,3,476.92,completed,Morning,Middle-aged,Guided Tours
+B09591,U0695,I0094,2026-10-31T09:59:00Z,4,3,271.85,completed,Morning,Adult,Guided Tours
+B09592,U0083,I0152,2026-10-31T10:59:00Z,4,3,418.69,completed,Morning,Middle-aged,Meeting & Events
+B09593,U0426,I0078,2026-10-31T10:59:00Z,2,1,27.23,completed,Morning,Middle-aged,Transportation
+B09594,U0974,I0059,2026-10-31T10:59:00Z,4,1,174.95,completed,Morning,Adult,Spa & Wellness
+B09595,U0985,I0187,2026-10-31T10:59:00Z,2,2,42.3,completed,Morning,Adult,Entertainment
+B09596,U0275,I0176,2026-10-31T12:59:00Z,4,1,90.68,completed,Afternoon,Established Adult,Retail & Souvenirs
+B09597,U0390,I0118,2026-10-31T12:59:00Z,4,1,125.64,completed,Afternoon,Established Adult,Laundry & Cleaning
+B09598,U0996,I0068,2026-10-31T12:59:00Z,4,2,223.31,completed,Afternoon,Mature,Beverage
+B09599,U0712,I0089,2026-10-31T13:59:00Z,4,1,186.74,completed,Afternoon,Established Adult,Guided Tours
+B09600,U0078,I0016,2026-10-31T16:59:00Z,3,2,127.28,completed,Afternoon,Adult,Dining
+B09601,U0215,I0091,2026-10-31T16:59:00Z,4,1,45.42,completed,Afternoon,Middle-aged,Guided Tours
+B09602,U0645,I0091,2026-10-31T17:59:00Z,5,1,45.42,completed,Evening,Young Adult,Guided Tours
+B09603,U0752,I0169,2026-10-31T19:59:00Z,5,1,45.97,completed,Evening,Mature,Fitness
+B09604,U0662,I0001,2026-10-31T21:59:00Z,5,1,180.0,completed,Night,Established Adult,Accommodation Upgrade
+B09605,U0304,I0008,2026-10-31T22:59:00Z,5,2,155.2,completed,Night,Established Adult,Accommodation Upgrade
+B09606,U0614,I0115,2026-10-31T22:59:00Z,4,1,42.79,completed,Night,Adult,Recreation
+B09607,U0493,I0138,2026-10-31T23:59:00Z,4,2,241.32,completed,Night,Mature,Concierge Services
+B09608,U0217,I0116,2026-11-01T01:59:00Z,4,1,96.68,completed,Night,Established Adult,Recreation
+B09609,U0312,I0003,2026-11-01T01:59:00Z,4,1,260.0,completed,Night,Adult,Accommodation Upgrade
+B09610,U0798,I0184,2026-11-01T03:59:00Z,4,1,31.7,completed,Night,Young Adult,Retail & Souvenirs
+B09611,U0087,I0121,2026-11-01T05:59:00Z,4,2,88.85,completed,Morning,Middle-aged,Laundry & Cleaning
+B09612,U0568,I0059,2026-11-01T05:59:00Z,4,1,169.7,completed,Morning,Mature,Spa & Wellness
+B09613,U0872,I0191,2026-11-01T05:59:00Z,4,1,93.61,completed,Morning,Young Adult,Entertainment
+B09614,U0439,I0114,2026-11-01T06:59:00Z,4,1,124.22,completed,Morning,Senior,Recreation
+B09615,U0967,I0027,2026-11-01T11:59:00Z,3,2,230.8,completed,Morning,Middle-aged,Dining
+B09616,U0677,I0083,2026-11-01T12:59:00Z,4,3,230.76,completed,Afternoon,Middle-aged,Transportation
+B09617,U0777,I0005,2026-11-01T12:59:00Z,5,1,80.0,completed,Afternoon,Adult,Accommodation Upgrade
+B09618,U0162,I0050,2026-11-01T20:59:00Z,4,1,60.21,completed,Evening,Mature,Spa & Wellness
+B09619,U0907,I0126,2026-11-01T20:59:00Z,3,1,88.06,completed,Evening,Senior,Laundry & Cleaning
+B09620,U0639,I0117,2026-11-01T21:59:00Z,4,1,28.18,completed,Night,Middle-aged,Laundry & Cleaning
+B09621,U0981,I0199,2026-11-01T22:59:00Z,4,1,104.84,completed,Night,Mature,Entertainment
+B09622,U0293,I0105,2026-11-01T23:59:00Z,4,1,125.54,completed,Night,Mature,Recreation
+B09623,U0551,I0049,2026-11-02T00:59:00Z,3,2,330.42,completed,Night,Senior,Spa & Wellness
+B09624,U0095,I0195,2026-11-02T03:59:00Z,3,2,84.38,completed,Night,Young Adult,Entertainment
+B09625,U0428,I0088,2026-11-02T04:59:00Z,5,1,76.87,completed,Night,Established Adult,Transportation
+B09626,U0629,I0119,2026-11-02T04:59:00Z,3,1,100.2,completed,Night,Young Adult,Laundry & Cleaning
+B09627,U0505,I0006,2026-11-02T05:59:00Z,3,1,74.4,completed,Morning,Established Adult,Accommodation Upgrade
+B09628,U0645,I0134,2026-11-02T05:59:00Z,3,2,63.3,completed,Morning,Young Adult,Concierge Services
+B09629,U0974,I0110,2026-11-02T05:59:00Z,4,2,170.86,completed,Morning,Adult,Recreation
+B09630,U0790,I0027,2026-11-02T14:59:00Z,4,3,356.91,completed,Afternoon,Adult,Dining
+B09631,U0199,I0056,2026-11-02T16:59:00Z,3,1,165.88,completed,Afternoon,Mature,Spa & Wellness
+B09632,U0311,I0130,2026-11-02T16:59:00Z,2,1,106.27,completed,Afternoon,Senior,Laundry & Cleaning
+B09633,U0878,I0098,2026-11-02T17:59:00Z,3,2,364.78,completed,Evening,Adult,Guided Tours
+B09634,U0337,I0130,2026-11-02T18:59:00Z,5,1,98.83,completed,Evening,Mature,Laundry & Cleaning
+B09635,U0274,I0091,2026-11-02T22:59:00Z,2,2,90.84,completed,Night,Adult,Guided Tours
+B09636,U0283,I0029,2026-11-02T23:59:00Z,4,1,103.85,completed,Night,Middle-aged,Dining
+B09637,U0341,I0187,2026-11-03T01:59:00Z,4,1,20.52,completed,Night,Adult,Entertainment
+B09638,U0897,I0134,2026-11-03T01:59:00Z,2,2,61.4,completed,Night,Established Adult,Concierge Services
+B09639,U0685,I0012,2026-11-03T03:59:00Z,4,1,167.4,completed,Night,Mature,Accommodation Upgrade
+B09640,U0321,I0053,2026-11-03T05:59:00Z,4,2,244.5,completed,Morning,Middle-aged,Spa & Wellness
+B09641,U0814,I0022,2026-11-03T05:59:00Z,4,2,57.33,completed,Morning,Adult,Dining
+B09642,U0720,I0074,2026-11-03T14:59:00Z,4,2,179.31,completed,Afternoon,Established Adult,Beverage
+B09643,U0029,I0046,2026-11-03T15:59:00Z,4,4,358.36,completed,Afternoon,Middle-aged,Spa & Wellness
+B09644,U0517,I0037,2026-11-03T15:59:00Z,4,1,82.45,completed,Afternoon,Mature,Room Service
+B09645,U0513,I0134,2026-11-03T16:59:00Z,4,1,30.7,completed,Afternoon,Established Adult,Concierge Services
+B09646,U0984,I0109,2026-11-03T16:59:00Z,4,2,85.13,completed,Afternoon,Middle-aged,Recreation
+B09647,U0445,I0027,2026-11-03T18:59:00Z,3,1,115.4,completed,Evening,Senior,Dining
+B09648,U0029,I0116,2026-11-03T20:59:00Z,4,2,193.36,completed,Evening,Middle-aged,Recreation
+B09649,U0143,I0138,2026-11-03T23:59:00Z,3,1,115.68,completed,Night,Mature,Concierge Services
+B09650,U0095,I0053,2026-11-04T00:59:00Z,3,2,262.9,completed,Night,Young Adult,Spa & Wellness
+B09651,U0641,I0072,2026-11-04T00:59:00Z,2,1,16.46,completed,Night,Middle-aged,Beverage
+B09652,U0546,I0005,2026-11-04T03:59:00Z,5,1,77.6,completed,Night,Middle-aged,Accommodation Upgrade
+B09653,U0618,I0059,2026-11-04T04:59:00Z,5,2,325.41,completed,Night,Mature,Spa & Wellness
+B09654,U0329,I0056,2026-11-04T09:59:00Z,4,1,178.37,completed,Morning,Middle-aged,Spa & Wellness
+B09655,U0709,I0126,2026-11-04T11:59:00Z,4,1,83.33,completed,Morning,Mature,Laundry & Cleaning
+B09656,U0521,I0078,2026-11-04T12:59:00Z,4,1,27.23,completed,Afternoon,Established Adult,Transportation
+B09657,U0565,I0175,2026-11-04T12:59:00Z,5,1,80.49,completed,Afternoon,Adult,Retail & Souvenirs
+B09658,U0068,I0025,2026-11-04T14:59:00Z,4,1,48.32,completed,Afternoon,Adult,Dining
+B09659,U0975,I0152,2026-11-04T14:59:00Z,5,2,287.76,completed,Afternoon,Adult,Meeting & Events
+B09660,U0440,I0188,2026-11-04T16:59:00Z,4,1,79.37,completed,Afternoon,Established Adult,Entertainment
+B09661,U0602,I0076,2026-11-04T22:59:00Z,5,1,111.42,completed,Night,Middle-aged,Transportation
+B09662,U0117,I0022,2026-11-05T00:59:00Z,5,1,29.55,completed,Night,Mature,Dining
+B09663,U0033,I0044,2026-11-05T03:59:00Z,4,2,76.68,completed,Night,Established Adult,Room Service
+B09664,U0599,I0120,2026-11-05T05:59:00Z,1,1,53.49,completed,Morning,Mature,Laundry & Cleaning
+B09665,U0618,I0020,2026-11-05T06:59:00Z,3,3,259.0,completed,Morning,Mature,Dining
+B09666,U0433,I0148,2026-11-05T09:59:00Z,3,1,185.14,completed,Morning,Mature,Meeting & Events
+B09667,U0381,I0167,2026-11-05T11:59:00Z,5,1,8.7,completed,Morning,Mature,Fitness
+B09668,U0675,I0088,2026-11-05T13:59:00Z,5,1,74.56,completed,Afternoon,Established Adult,Transportation
+B09669,U0882,I0166,2026-11-05T14:59:00Z,4,1,22.72,completed,Afternoon,Adult,Fitness
+B09670,U0943,I0185,2026-11-05T16:59:00Z,4,2,231.28,completed,Afternoon,Established Adult,Retail & Souvenirs
+B09671,U0310,I0118,2026-11-05T18:59:00Z,2,1,121.87,completed,Evening,Young Adult,Laundry & Cleaning
+B09672,U0821,I0083,2026-11-05T18:59:00Z,4,1,82.71,completed,Evening,Established Adult,Transportation
+B09673,U0285,I0134,2026-11-05T19:59:00Z,5,1,31.65,completed,Evening,Mature,Concierge Services
+B09674,U0301,I0026,2026-11-05T19:59:00Z,5,2,185.18,completed,Evening,Mature,Dining
+B09675,U0822,I0042,2026-11-05T20:59:00Z,3,2,69.54,completed,Evening,Established Adult,Room Service
+B09676,U0770,I0122,2026-11-05T23:59:00Z,4,3,79.65,completed,Night,Young Adult,Laundry & Cleaning
+B09677,U0509,I0147,2026-11-06T00:59:00Z,4,1,184.43,completed,Night,Mature,Meeting & Events
+B09678,U0906,I0083,2026-11-06T02:59:00Z,3,1,72.78,completed,Night,Middle-aged,Transportation
+B09679,U0928,I0004,2026-11-06T05:59:00Z,4,1,174.6,completed,Morning,Established Adult,Accommodation Upgrade
+B09680,U0451,I0104,2026-11-06T07:59:00Z,3,3,284.94,completed,Morning,Established Adult,Recreation
+B09681,U0790,I0038,2026-11-06T10:59:00Z,4,4,124.44,completed,Morning,Adult,Room Service
+B09682,U0246,I0151,2026-11-06T12:59:00Z,3,1,50.09,completed,Afternoon,Middle-aged,Meeting & Events
+B09683,U0265,I0055,2026-11-06T16:59:00Z,4,1,100.77,completed,Afternoon,Middle-aged,Spa & Wellness
+B09684,U0912,I0038,2026-11-06T19:59:00Z,4,1,31.11,completed,Evening,Mature,Room Service
+B09685,U0781,I0137,2026-11-07T00:59:00Z,2,2,124.54,completed,Night,Middle-aged,Concierge Services
+B09686,U0853,I0034,2026-11-07T00:59:00Z,4,1,96.7,completed,Night,Mature,Room Service
+B09687,U0681,I0194,2026-11-07T03:59:00Z,4,1,63.43,completed,Night,Established Adult,Entertainment
+B09688,U0787,I0082,2026-11-07T03:59:00Z,4,1,61.48,completed,Night,Young Adult,Transportation
+B09689,U0980,I0055,2026-11-07T03:59:00Z,5,2,182.85,completed,Night,Established Adult,Spa & Wellness
+B09690,U0719,I0030,2026-11-07T04:59:00Z,2,1,63.23,completed,Night,Young Adult,Dining
+B09691,U0724,I0047,2026-11-07T05:59:00Z,4,1,60.91,completed,Morning,Middle-aged,Spa & Wellness
+B09692,U0852,I0197,2026-11-07T06:59:00Z,5,1,41.58,completed,Morning,Established Adult,Entertainment
+B09693,U0007,I0143,2026-11-07T11:59:00Z,4,2,129.1,completed,Morning,Established Adult,Concierge Services
+B09694,U0277,I0152,2026-11-07T13:59:00Z,4,4,575.52,completed,Afternoon,Established Adult,Meeting & Events
+B09695,U0477,I0026,2026-11-07T14:59:00Z,3,1,92.59,completed,Afternoon,Adult,Dining
+B09696,U0148,I0195,2026-11-07T18:59:00Z,4,1,42.19,completed,Evening,Senior,Entertainment
+B09697,U0180,I0029,2026-11-07T18:59:00Z,4,1,103.85,completed,Evening,Adult,Dining
+B09698,U0762,I0004,2026-11-07T19:59:00Z,5,2,316.8,completed,Evening,Middle-aged,Accommodation Upgrade
+B09699,U0255,I0078,2026-11-07T20:59:00Z,5,1,26.41,completed,Evening,Young Adult,Transportation
+B09700,U0602,I0138,2026-11-07T20:59:00Z,3,2,231.37,completed,Evening,Middle-aged,Concierge Services
+B09701,U0271,I0050,2026-11-07T22:59:00Z,3,1,60.21,completed,Night,Middle-aged,Spa & Wellness
+B09702,U0812,I0173,2026-11-07T23:59:00Z,4,1,111.86,completed,Night,Senior,Retail & Souvenirs
+B09703,U0881,I0026,2026-11-08T00:59:00Z,5,2,172.22,completed,Night,Established Adult,Dining
+B09704,U0263,I0196,2026-11-08T02:59:00Z,4,2,46.66,completed,Night,Established Adult,Entertainment
+B09705,U0409,I0145,2026-11-08T02:59:00Z,4,2,402.95,completed,Night,Young Adult,Meeting & Events
+B09706,U0091,I0192,2026-11-08T03:59:00Z,3,2,121.33,completed,Night,Mature,Entertainment
+B09707,U0107,I0022,2026-11-08T03:59:00Z,2,1,26.0,completed,Night,Adult,Dining
+B09708,U0696,I0027,2026-11-08T04:59:00Z,5,1,118.97,completed,Night,Established Adult,Dining
+B09709,U0330,I0027,2026-11-08T06:59:00Z,4,1,110.64,completed,Morning,Middle-aged,Dining
+B09710,U0926,I0146,2026-11-08T06:59:00Z,4,1,159.53,completed,Morning,Adult,Meeting & Events
+B09711,U0085,I0190,2026-11-08T08:59:00Z,4,2,163.12,completed,Morning,Established Adult,Entertainment
+B09712,U0765,I0060,2026-11-08T14:59:00Z,4,1,206.29,completed,Afternoon,Adult,Spa & Wellness
+B09713,U0126,I0023,2026-11-08T15:59:00Z,3,1,122.81,completed,Afternoon,Young Adult,Dining
+B09714,U0181,I0040,2026-11-08T16:59:00Z,4,1,83.14,completed,Afternoon,Established Adult,Room Service
+B09715,U0109,I0105,2026-11-08T20:59:00Z,4,3,350.26,completed,Evening,Adult,Recreation
+B09716,U0536,I0091,2026-11-08T21:59:00Z,4,2,90.84,completed,Night,Established Adult,Guided Tours
+B09717,U0882,I0086,2026-11-08T22:59:00Z,3,1,65.12,completed,Night,Adult,Transportation
+B09718,U0734,I0078,2026-11-09T00:59:00Z,5,3,81.69,completed,Night,Established Adult,Transportation
+B09719,U0206,I0107,2026-11-09T05:59:00Z,4,1,10.14,completed,Morning,Mature,Recreation
+B09720,U0310,I0118,2026-11-09T05:59:00Z,4,2,243.74,completed,Morning,Young Adult,Laundry & Cleaning
+B09721,U0231,I0098,2026-11-09T06:59:00Z,4,3,508.87,completed,Morning,Established Adult,Guided Tours
+B09722,U0732,I0055,2026-11-09T06:59:00Z,4,3,289.85,completed,Morning,Adult,Spa & Wellness
+B09723,U0807,I0098,2026-11-09T06:59:00Z,5,1,182.39,completed,Morning,Established Adult,Guided Tours
+B09724,U0982,I0044,2026-11-09T07:59:00Z,4,1,40.52,completed,Morning,Mature,Room Service
+B09725,U0582,I0066,2026-11-09T09:59:00Z,4,2,69.58,completed,Morning,Mature,Beverage
+B09726,U0850,I0099,2026-11-09T12:59:00Z,4,1,183.85,completed,Afternoon,Established Adult,Guided Tours
+B09727,U0789,I0022,2026-11-09T14:59:00Z,5,1,27.48,completed,Afternoon,Mature,Dining
+B09728,U0131,I0007,2026-11-09T15:59:00Z,4,1,180.0,completed,Afternoon,Established Adult,Accommodation Upgrade
+B09729,U0603,I0186,2026-11-09T19:59:00Z,2,1,27.98,completed,Evening,Adult,Retail & Souvenirs
+B09730,U0250,I0152,2026-11-09T20:59:00Z,4,1,133.81,completed,Evening,Young Adult,Meeting & Events
+B09731,U0776,I0182,2026-11-09T21:59:00Z,5,2,126.86,completed,Night,Young Adult,Retail & Souvenirs
+B09732,U0791,I0146,2026-11-09T22:59:00Z,3,1,159.53,completed,Night,Middle-aged,Meeting & Events
+B09733,U0127,I0042,2026-11-10T02:59:00Z,4,3,104.31,completed,Night,Young Adult,Room Service
+B09734,U0786,I0136,2026-11-10T08:59:00Z,4,1,110.57,completed,Morning,Adult,Concierge Services
+B09735,U0271,I0026,2026-11-10T09:59:00Z,5,1,86.11,completed,Morning,Middle-aged,Dining
+B09736,U0976,I0122,2026-11-10T10:59:00Z,4,1,23.36,completed,Morning,Mature,Laundry & Cleaning
+B09737,U0596,I0044,2026-11-10T12:59:00Z,4,3,130.71,completed,Afternoon,Middle-aged,Room Service
+B09738,U0644,I0199,2026-11-10T15:59:00Z,5,1,119.14,completed,Afternoon,Middle-aged,Entertainment
+B09739,U0712,I0042,2026-11-10T17:59:00Z,5,2,69.54,completed,Evening,Established Adult,Room Service
+B09740,U0611,I0058,2026-11-10T18:59:00Z,4,1,136.82,completed,Evening,Middle-aged,Spa & Wellness
+B09741,U0178,I0105,2026-11-10T21:59:00Z,4,2,233.5,completed,Night,Young Adult,Recreation
+B09742,U0827,I0184,2026-11-10T21:59:00Z,4,1,32.68,completed,Night,Adult,Retail & Souvenirs
+B09743,U0892,I0023,2026-11-10T21:59:00Z,4,1,122.81,completed,Night,Mature,Dining
+B09744,U0301,I0021,2026-11-10T22:59:00Z,4,1,45.64,completed,Night,Mature,Dining
+B09745,U0409,I0195,2026-11-10T22:59:00Z,3,1,39.24,completed,Night,Young Adult,Entertainment
+B09746,U0856,I0049,2026-11-10T22:59:00Z,4,3,495.63,completed,Night,Senior,Spa & Wellness
+B09747,U0145,I0088,2026-11-11T01:59:00Z,5,2,149.13,completed,Night,Established Adult,Transportation
+B09748,U0363,I0093,2026-11-11T01:59:00Z,5,1,107.88,completed,Night,Middle-aged,Guided Tours
+B09749,U0178,I0077,2026-11-11T02:59:00Z,5,3,77.98,completed,Night,Young Adult,Transportation
+B09750,U0504,I0047,2026-11-11T02:59:00Z,4,1,58.39,completed,Night,Middle-aged,Spa & Wellness
+B09751,U0652,I0053,2026-11-11T02:59:00Z,4,4,488.99,completed,Night,Mature,Spa & Wellness
+B09752,U0220,I0087,2026-11-11T03:59:00Z,4,2,104.1,completed,Night,Middle-aged,Transportation
+B09753,U0850,I0109,2026-11-11T04:59:00Z,4,2,91.54,completed,Night,Established Adult,Recreation
+B09754,U0059,I0098,2026-11-11T05:59:00Z,2,1,160.5,completed,Morning,Adult,Guided Tours
+B09755,U0855,I0159,2026-11-11T06:59:00Z,4,1,42.31,completed,Morning,Young Adult,Fitness
+B09756,U0095,I0195,2026-11-11T07:59:00Z,4,1,42.19,completed,Morning,Young Adult,Entertainment
+B09757,U0671,I0188,2026-11-11T07:59:00Z,4,1,79.37,completed,Morning,Adult,Entertainment
+B09758,U0764,I0006,2026-11-11T07:59:00Z,5,1,77.6,completed,Morning,Middle-aged,Accommodation Upgrade
+B09759,U0730,I0094,2026-11-11T08:59:00Z,5,1,90.62,completed,Morning,Established Adult,Guided Tours
+B09760,U0743,I0168,2026-11-11T08:59:00Z,4,1,10.56,completed,Morning,Middle-aged,Fitness
+B09761,U0149,I0116,2026-11-11T11:59:00Z,4,1,89.91,completed,Morning,Established Adult,Recreation
+B09762,U0116,I0067,2026-11-11T13:59:00Z,5,1,20.9,completed,Afternoon,Middle-aged,Beverage
+B09763,U0405,I0094,2026-11-11T13:59:00Z,5,1,93.42,completed,Afternoon,Established Adult,Guided Tours
+B09764,U0524,I0043,2026-11-11T17:59:00Z,4,1,31.86,completed,Evening,Mature,Room Service
+B09765,U0058,I0193,2026-11-11T18:59:00Z,1,1,91.73,completed,Evening,Mature,Entertainment
+B09766,U0843,I0125,2026-11-11T22:59:00Z,3,1,100.04,completed,Night,Mature,Laundry & Cleaning
+B09767,U0062,I0092,2026-11-12T00:59:00Z,5,1,152.42,completed,Night,Mature,Guided Tours
+B09768,U0268,I0151,2026-11-12T04:59:00Z,4,1,50.09,completed,Night,Adult,Meeting & Events
+B09769,U0725,I0120,2026-11-12T04:59:00Z,3,3,149.24,completed,Night,Established Adult,Laundry & Cleaning
+B09770,U0707,I0171,2026-11-12T05:59:00Z,4,2,192.66,completed,Morning,Middle-aged,Fitness
+B09771,U0964,I0146,2026-11-12T05:59:00Z,4,2,319.06,completed,Morning,Established Adult,Meeting & Events
+B09772,U0003,I0101,2026-11-12T07:59:00Z,5,2,110.3,completed,Morning,Adult,Guided Tours
+B09773,U0888,I0166,2026-11-12T07:59:00Z,4,1,23.42,completed,Morning,Adult,Fitness
+B09774,U0259,I0138,2026-11-12T11:59:00Z,5,1,124.39,completed,Morning,Established Adult,Concierge Services
+B09775,U0990,I0143,2026-11-13T00:59:00Z,5,1,56.8,completed,Night,Middle-aged,Concierge Services
+B09776,U0234,I0195,2026-11-13T03:59:00Z,4,1,40.92,completed,Night,Adult,Entertainment
+B09777,U0456,I0051,2026-11-13T03:59:00Z,3,1,205.12,completed,Night,Established Adult,Spa & Wellness
+B09778,U0584,I0066,2026-11-13T05:59:00Z,4,2,69.58,completed,Morning,Established Adult,Beverage
+B09779,U0362,I0069,2026-11-13T07:59:00Z,4,1,38.46,completed,Morning,Adult,Beverage
+B09780,U0203,I0196,2026-11-13T10:59:00Z,4,1,24.05,completed,Morning,Mature,Entertainment
+B09781,U0256,I0195,2026-11-13T10:59:00Z,5,1,42.19,completed,Morning,Adult,Entertainment
+B09782,U0606,I0096,2026-11-13T13:59:00Z,5,2,357.06,completed,Afternoon,Established Adult,Guided Tours
+B09783,U0040,I0006,2026-11-13T14:59:00Z,5,1,80.0,completed,Afternoon,Middle-aged,Accommodation Upgrade
+B09784,U0881,I0071,2026-11-13T18:59:00Z,5,1,51.67,completed,Evening,Established Adult,Beverage
+B09785,U0885,I0105,2026-11-13T22:59:00Z,5,2,243.55,completed,Night,Senior,Recreation
+B09786,U0253,I0125,2026-11-13T23:59:00Z,4,4,400.16,completed,Night,Middle-aged,Laundry & Cleaning
+B09787,U0467,I0104,2026-11-14T01:59:00Z,4,1,107.93,completed,Night,Middle-aged,Recreation
+B09788,U0941,I0105,2026-11-14T02:59:00Z,4,1,110.48,completed,Night,Middle-aged,Recreation
+B09789,U0460,I0134,2026-11-14T03:59:00Z,5,2,63.3,completed,Night,Established Adult,Concierge Services
+B09790,U0668,I0088,2026-11-14T05:59:00Z,4,1,76.87,completed,Morning,Mature,Transportation
+B09791,U0257,I0027,2026-11-14T08:59:00Z,5,1,118.97,completed,Morning,Middle-aged,Dining
+B09792,U0879,I0056,2026-11-14T13:59:00Z,5,2,346.04,completed,Afternoon,Middle-aged,Spa & Wellness
+B09793,U0960,I0108,2026-11-14T17:59:00Z,4,1,43.09,completed,Evening,Adult,Recreation
+B09794,U0633,I0014,2026-11-14T20:59:00Z,5,1,80.0,completed,Evening,Established Adult,Accommodation Upgrade
+B09795,U0430,I0012,2026-11-14T21:59:00Z,4,2,360.0,completed,Night,Established Adult,Accommodation Upgrade
+B09796,U0518,I0170,2026-11-14T22:59:00Z,4,1,86.77,completed,Night,Senior,Fitness
+B09797,U0133,I0137,2026-11-15T05:59:00Z,4,3,186.81,completed,Morning,Young Adult,Concierge Services
+B09798,U0992,I0056,2026-11-15T05:59:00Z,5,2,356.74,completed,Morning,Established Adult,Spa & Wellness
+B09799,U0069,I0138,2026-11-15T11:59:00Z,2,2,241.32,completed,Morning,Established Adult,Concierge Services
+B09800,U0651,I0005,2026-11-15T12:59:00Z,4,1,77.6,completed,Afternoon,Middle-aged,Accommodation Upgrade
+B09801,U0800,I0028,2026-11-15T15:59:00Z,5,2,69.04,completed,Afternoon,Established Adult,Dining
+B09802,U0712,I0098,2026-11-15T16:59:00Z,4,2,364.78,completed,Afternoon,Established Adult,Guided Tours
+B09803,U0166,I0069,2026-11-15T17:59:00Z,4,1,36.87,completed,Evening,Adult,Beverage
+B09804,U0259,I0092,2026-11-15T21:59:00Z,5,2,327.78,completed,Night,Established Adult,Guided Tours
+B09805,U0732,I0170,2026-11-15T21:59:00Z,4,2,183.4,completed,Night,Adult,Fitness
+B09806,U0787,I0198,2026-11-15T21:59:00Z,1,1,57.36,completed,Night,Young Adult,Entertainment
+B09807,U0440,I0091,2026-11-15T23:59:00Z,4,1,44.06,completed,Night,Established Adult,Guided Tours
+B09808,U0724,I0119,2026-11-16T01:59:00Z,4,1,100.2,completed,Night,Middle-aged,Laundry & Cleaning
+B09809,U0390,I0111,2026-11-16T03:59:00Z,4,1,57.23,completed,Night,Established Adult,Recreation
+B09810,U0406,I0050,2026-11-16T04:59:00Z,5,3,194.22,completed,Night,Senior,Spa & Wellness
+B09811,U0321,I0053,2026-11-16T06:59:00Z,4,1,122.25,completed,Morning,Middle-aged,Spa & Wellness
+B09812,U0435,I0115,2026-11-16T10:59:00Z,5,1,42.79,completed,Morning,Senior,Recreation
+B09813,U0687,I0084,2026-11-16T10:59:00Z,4,2,75.74,completed,Morning,Established Adult,Transportation
+B09814,U0459,I0002,2026-11-16T12:59:00Z,5,2,240.0,completed,Afternoon,Adult,Accommodation Upgrade
+B09815,U0741,I0139,2026-11-16T14:59:00Z,5,1,18.05,completed,Afternoon,Mature,Concierge Services
+B09816,U0765,I0163,2026-11-16T18:59:00Z,4,1,77.67,completed,Evening,Adult,Fitness
+B09817,U0551,I0012,2026-11-16T19:59:00Z,4,1,174.6,completed,Evening,Senior,Accommodation Upgrade
+B09818,U0993,I0060,2026-11-16T20:59:00Z,3,1,206.29,completed,Evening,Established Adult,Spa & Wellness
+B09819,U0108,I0077,2026-11-16T22:59:00Z,5,1,27.11,completed,Night,Established Adult,Transportation
+B09820,U0113,I0040,2026-11-16T22:59:00Z,4,1,85.71,completed,Night,Middle-aged,Room Service
+B09821,U0299,I0090,2026-11-17T01:59:00Z,4,2,253.18,completed,Night,Senior,Guided Tours
+B09822,U0953,I0078,2026-11-17T04:59:00Z,5,1,27.23,completed,Night,Established Adult,Transportation
+B09823,U0366,I0086,2026-11-17T06:59:00Z,4,2,130.23,completed,Morning,Adult,Transportation
+B09824,U0263,I0195,2026-11-17T07:59:00Z,4,1,40.92,completed,Morning,Established Adult,Entertainment
+B09825,U0048,I0049,2026-11-17T12:59:00Z,5,1,170.32,completed,Afternoon,Established Adult,Spa & Wellness
+B09826,U0646,I0165,2026-11-17T14:59:00Z,4,1,106.91,completed,Afternoon,Established Adult,Fitness
+B09827,U0742,I0054,2026-11-17T16:59:00Z,4,3,692.55,completed,Afternoon,Senior,Spa & Wellness
+B09828,U0855,I0063,2026-11-17T17:59:00Z,5,3,116.76,completed,Evening,Young Adult,Beverage
+B09829,U0546,I0150,2026-11-17T18:59:00Z,5,2,437.14,completed,Evening,Middle-aged,Meeting & Events
+B09830,U0820,I0050,2026-11-17T18:59:00Z,4,2,129.48,completed,Evening,Mature,Spa & Wellness
+B09831,U0678,I0012,2026-11-17T20:59:00Z,5,1,167.4,completed,Evening,Adult,Accommodation Upgrade
+B09832,U0883,I0098,2026-11-17T20:59:00Z,4,3,547.17,completed,Evening,Established Adult,Guided Tours
+B09833,U0132,I0177,2026-11-17T22:59:00Z,4,1,35.65,completed,Night,Middle-aged,Retail & Souvenirs
+B09834,U0963,I0132,2026-11-17T22:59:00Z,5,3,284.13,completed,Night,Established Adult,Concierge Services
+B09835,U0272,I0079,2026-11-18T01:59:00Z,4,2,43.8,completed,Night,Middle-aged,Transportation
+B09836,U0153,I0020,2026-11-18T02:59:00Z,5,1,92.83,completed,Night,Senior,Dining
+B09837,U0621,I0028,2026-11-18T05:59:00Z,4,1,34.52,completed,Morning,Adult,Dining
+B09838,U0506,I0026,2026-11-18T10:59:00Z,4,4,370.36,completed,Morning,Middle-aged,Dining
+B09839,U0584,I0017,2026-11-18T10:59:00Z,3,1,12.31,completed,Morning,Established Adult,Dining
+B09840,U0122,I0192,2026-11-18T11:59:00Z,4,2,121.33,completed,Morning,Senior,Entertainment
+B09841,U0633,I0030,2026-11-18T11:59:00Z,5,1,63.23,completed,Morning,Established Adult,Dining
+B09842,U0250,I0066,2026-11-18T12:59:00Z,5,1,32.35,completed,Afternoon,Young Adult,Beverage
+B09843,U0245,I0096,2026-11-18T13:59:00Z,3,1,178.53,completed,Afternoon,Senior,Guided Tours
+B09844,U0182,I0107,2026-11-18T14:59:00Z,4,3,31.35,completed,Afternoon,Young Adult,Recreation
+B09845,U0195,I0098,2026-11-18T16:59:00Z,4,1,169.62,completed,Afternoon,Middle-aged,Guided Tours
+B09846,U0327,I0020,2026-11-18T17:59:00Z,3,1,92.83,completed,Evening,Mature,Dining
+B09847,U0077,I0175,2026-11-18T21:59:00Z,3,3,259.65,completed,Night,Middle-aged,Retail & Souvenirs
+B09848,U0374,I0073,2026-11-18T22:59:00Z,3,1,16.27,completed,Night,Middle-aged,Beverage
+B09849,U0041,I0026,2026-11-19T04:59:00Z,5,3,269.44,completed,Night,Middle-aged,Dining
+B09850,U0064,I0059,2026-11-19T07:59:00Z,5,1,174.95,completed,Morning,Mature,Spa & Wellness
+B09851,U0587,I0089,2026-11-19T08:59:00Z,4,1,186.74,completed,Morning,Middle-aged,Guided Tours
+B09852,U0499,I0138,2026-11-19T09:59:00Z,5,2,241.32,completed,Morning,Middle-aged,Concierge Services
+B09853,U0062,I0134,2026-11-19T10:59:00Z,4,4,117.74,completed,Morning,Mature,Concierge Services
+B09854,U0769,I0088,2026-11-19T10:59:00Z,5,1,74.56,completed,Morning,Middle-aged,Transportation
+B09855,U0484,I0040,2026-11-19T15:59:00Z,4,1,83.14,completed,Afternoon,Middle-aged,Room Service
+B09856,U0119,I0185,2026-11-19T20:59:00Z,5,2,215.09,completed,Evening,Adult,Retail & Souvenirs
+B09857,U0528,I0166,2026-11-19T21:59:00Z,3,1,23.42,completed,Night,Adult,Fitness
+B09858,U0063,I0071,2026-11-20T01:59:00Z,5,3,155.01,completed,Night,Established Adult,Beverage
+B09859,U0599,I0030,2026-11-20T01:59:00Z,4,1,63.23,completed,Night,Mature,Dining
+B09860,U0984,I0021,2026-11-20T02:59:00Z,4,1,42.45,completed,Night,Middle-aged,Dining
+B09861,U0974,I0194,2026-11-20T11:59:00Z,5,2,126.86,completed,Morning,Adult,Entertainment
+B09862,U0711,I0160,2026-11-20T15:59:00Z,4,1,21.04,completed,Afternoon,Adult,Fitness
+B09863,U0860,I0094,2026-11-20T15:59:00Z,4,1,93.42,completed,Afternoon,Middle-aged,Guided Tours
+B09864,U0505,I0080,2026-11-20T16:59:00Z,4,1,7.55,completed,Afternoon,Established Adult,Transportation
+B09865,U0124,I0027,2026-11-20T20:59:00Z,3,1,115.4,completed,Evening,Established Adult,Dining
+B09866,U0608,I0022,2026-11-20T23:59:00Z,2,1,27.48,completed,Night,Mature,Dining
+B09867,U0034,I0197,2026-11-21T01:59:00Z,5,1,41.58,completed,Night,Established Adult,Entertainment
+B09868,U0046,I0064,2026-11-21T01:59:00Z,3,3,335.0,completed,Night,Middle-aged,Beverage
+B09869,U0012,I0119,2026-11-21T02:59:00Z,5,1,103.3,completed,Night,Established Adult,Laundry & Cleaning
+B09870,U0999,I0078,2026-11-21T02:59:00Z,4,1,27.23,completed,Night,Established Adult,Transportation
+B09871,U0177,I0085,2026-11-21T06:59:00Z,5,3,344.78,completed,Morning,Middle-aged,Transportation
+B09872,U0778,I0053,2026-11-21T06:59:00Z,4,1,131.45,completed,Morning,Mature,Spa & Wellness
+B09873,U0774,I0058,2026-11-21T07:59:00Z,4,1,142.71,completed,Morning,Mature,Spa & Wellness
+B09874,U0045,I0110,2026-11-21T08:59:00Z,4,2,158.9,completed,Morning,Young Adult,Recreation
+B09875,U0269,I0120,2026-11-21T08:59:00Z,4,2,94.14,completed,Morning,Middle-aged,Laundry & Cleaning
+B09876,U0529,I0050,2026-11-21T08:59:00Z,3,1,64.74,completed,Morning,Senior,Spa & Wellness
+B09877,U0304,I0123,2026-11-21T11:59:00Z,5,1,42.07,completed,Morning,Established Adult,Laundry & Cleaning
+B09878,U0774,I0085,2026-11-21T13:59:00Z,5,2,229.85,completed,Afternoon,Mature,Transportation
+B09879,U0492,I0181,2026-11-21T21:59:00Z,4,1,99.52,completed,Night,Established Adult,Retail & Souvenirs
+B09880,U0926,I0027,2026-11-21T21:59:00Z,4,1,118.97,completed,Night,Adult,Dining
+B09881,U0936,I0188,2026-11-21T21:59:00Z,5,1,81.82,completed,Night,Established Adult,Entertainment
+B09882,U0240,I0092,2026-11-21T22:59:00Z,3,1,163.89,completed,Night,Mature,Guided Tours
+B09883,U0525,I0055,2026-11-22T00:59:00Z,4,3,311.67,completed,Night,Mature,Spa & Wellness
+B09884,U0044,I0020,2026-11-22T01:59:00Z,5,1,90.05,completed,Night,Mature,Dining
+B09885,U0304,I0101,2026-11-22T02:59:00Z,3,1,53.5,completed,Night,Established Adult,Guided Tours
+B09886,U0512,I0190,2026-11-22T04:59:00Z,4,2,158.23,completed,Night,Adult,Entertainment
+B09887,U0817,I0007,2026-11-22T04:59:00Z,4,1,180.0,completed,Night,Middle-aged,Accommodation Upgrade
+B09888,U0394,I0135,2026-11-22T10:59:00Z,4,2,160.02,completed,Morning,Young Adult,Concierge Services
+B09889,U0643,I0098,2026-11-22T14:59:00Z,4,1,169.62,completed,Afternoon,Middle-aged,Guided Tours
+B09890,U0467,I0044,2026-11-22T20:59:00Z,2,1,43.57,completed,Evening,Middle-aged,Room Service
+B09891,U0318,I0160,2026-11-23T00:59:00Z,3,3,57.26,completed,Night,Adult,Fitness
+B09892,U0252,I0088,2026-11-23T02:59:00Z,4,2,149.13,completed,Night,Adult,Transportation
+B09893,U0750,I0078,2026-11-23T03:59:00Z,4,1,27.23,completed,Night,Senior,Transportation
+B09894,U0706,I0182,2026-11-23T05:59:00Z,5,1,63.43,completed,Morning,Adult,Retail & Souvenirs
+B09895,U0853,I0186,2026-11-23T05:59:00Z,3,1,27.98,completed,Morning,Mature,Retail & Souvenirs
+B09896,U0887,I0108,2026-11-23T06:59:00Z,5,2,80.15,completed,Morning,Established Adult,Recreation
+B09897,U0918,I0035,2026-11-23T06:59:00Z,3,1,13.8,completed,Morning,Middle-aged,Room Service
+B09898,U0923,I0080,2026-11-23T12:59:00Z,4,2,16.24,completed,Afternoon,Established Adult,Transportation
+B09899,U0859,I0065,2026-11-23T14:59:00Z,5,3,298.83,completed,Afternoon,Mature,Beverage
+B09900,U0914,I0124,2026-11-23T14:59:00Z,4,2,91.38,completed,Afternoon,Adult,Laundry & Cleaning
+B09901,U0603,I0134,2026-11-23T16:59:00Z,5,2,58.87,completed,Afternoon,Adult,Concierge Services
+B09902,U0080,I0022,2026-11-23T17:59:00Z,4,1,28.66,completed,Evening,Middle-aged,Dining
+B09903,U0181,I0030,2026-11-23T22:59:00Z,5,2,122.67,completed,Night,Established Adult,Dining
+B09904,U0353,I0137,2026-11-24T02:59:00Z,3,2,124.54,completed,Night,Mature,Concierge Services
+B09905,U0629,I0119,2026-11-24T09:59:00Z,4,1,100.2,completed,Morning,Young Adult,Laundry & Cleaning
+B09906,U0404,I0039,2026-11-24T10:59:00Z,3,1,87.43,completed,Morning,Mature,Room Service
+B09907,U0745,I0020,2026-11-24T11:59:00Z,5,4,326.76,completed,Morning,Middle-aged,Dining
+B09908,U0532,I0049,2026-11-24T13:59:00Z,4,1,165.21,completed,Afternoon,Adult,Spa & Wellness
+B09909,U0751,I0028,2026-11-24T13:59:00Z,5,1,34.52,completed,Afternoon,Established Adult,Dining
+B09910,U0948,I0104,2026-11-24T14:59:00Z,4,1,100.37,completed,Afternoon,Established Adult,Recreation
+B09911,U0064,I0188,2026-11-24T15:59:00Z,4,1,81.82,completed,Afternoon,Mature,Entertainment
+B09912,U0156,I0134,2026-11-24T15:59:00Z,4,1,31.65,completed,Afternoon,Established Adult,Concierge Services
+B09913,U0245,I0118,2026-11-24T17:59:00Z,5,1,121.87,completed,Evening,Senior,Laundry & Cleaning
+B09914,U0853,I0109,2026-11-24T18:59:00Z,3,1,42.57,completed,Evening,Mature,Recreation
+B09915,U0070,I0200,2026-11-24T19:59:00Z,4,2,24.11,completed,Evening,Established Adult,Entertainment
+B09916,U0053,I0044,2026-11-24T22:59:00Z,5,1,40.52,completed,Night,Established Adult,Room Service
+B09917,U0137,I0021,2026-11-24T22:59:00Z,4,2,84.89,completed,Night,Middle-aged,Dining
+B09918,U0926,I0027,2026-11-24T23:59:00Z,4,1,118.97,completed,Night,Adult,Dining
+B09919,U0596,I0182,2026-11-25T03:59:00Z,5,1,63.43,completed,Night,Middle-aged,Retail & Souvenirs
+B09920,U0677,I0175,2026-11-25T13:59:00Z,5,3,241.47,completed,Afternoon,Middle-aged,Retail & Souvenirs
+B09921,U0809,I0077,2026-11-25T13:59:00Z,4,1,27.95,completed,Afternoon,Middle-aged,Transportation
+B09922,U0525,I0016,2026-11-25T14:59:00Z,4,1,63.64,completed,Afternoon,Mature,Dining
+B09923,U0104,I0044,2026-11-25T16:59:00Z,4,2,87.14,completed,Afternoon,Adult,Room Service
+B09924,U0953,I0043,2026-11-25T19:59:00Z,4,1,36.2,completed,Evening,Established Adult,Room Service
+B09925,U0493,I0134,2026-11-25T22:59:00Z,1,1,30.7,completed,Night,Mature,Concierge Services
+B09926,U0685,I0028,2026-11-25T23:59:00Z,5,1,32.1,completed,Night,Mature,Dining
+B09927,U0569,I0068,2026-11-26T03:59:00Z,3,4,507.52,completed,Night,Adult,Beverage
+B09928,U0423,I0199,2026-11-26T04:59:00Z,4,2,221.6,completed,Night,Middle-aged,Entertainment
+B09929,U0579,I0096,2026-11-26T07:59:00Z,3,1,184.05,completed,Morning,Middle-aged,Guided Tours
+B09930,U0918,I0069,2026-11-26T08:59:00Z,4,1,36.87,completed,Morning,Middle-aged,Beverage
+B09931,U0220,I0084,2026-11-26T09:59:00Z,5,1,35.22,completed,Morning,Middle-aged,Transportation
+B09932,U0066,I0197,2026-11-26T16:59:00Z,4,1,43.94,completed,Afternoon,Established Adult,Entertainment
+B09933,U0321,I0053,2026-11-26T17:59:00Z,4,1,122.25,completed,Evening,Middle-aged,Spa & Wellness
+B09934,U0131,I0077,2026-11-26T19:59:00Z,5,1,27.95,completed,Evening,Established Adult,Transportation
+B09935,U0525,I0147,2026-11-26T23:59:00Z,3,1,190.13,completed,Night,Mature,Meeting & Events
+B09936,U0015,I0029,2026-11-27T00:59:00Z,4,4,386.32,completed,Night,Established Adult,Dining
+B09937,U0145,I0109,2026-11-27T00:59:00Z,4,1,44.4,completed,Night,Established Adult,Recreation
+B09938,U0798,I0005,2026-11-27T01:59:00Z,3,1,77.6,completed,Night,Young Adult,Accommodation Upgrade
+B09939,U0155,I0170,2026-11-27T02:59:00Z,4,1,98.6,completed,Night,Mature,Fitness
+B09940,U0471,I0049,2026-11-27T02:59:00Z,3,1,165.21,completed,Night,Adult,Spa & Wellness
+B09941,U0249,I0175,2026-11-27T03:59:00Z,5,1,86.55,completed,Night,Middle-aged,Retail & Souvenirs
+B09942,U0449,I0137,2026-11-27T04:59:00Z,5,1,60.4,completed,Night,Mature,Concierge Services
+B09943,U0252,I0029,2026-11-27T06:59:00Z,4,1,100.73,completed,Morning,Adult,Dining
+B09944,U0478,I0159,2026-11-27T06:59:00Z,4,3,123.12,completed,Morning,Established Adult,Fitness
+B09945,U0728,I0068,2026-11-27T06:59:00Z,5,1,126.88,completed,Morning,Young Adult,Beverage
+B09946,U0303,I0034,2026-11-27T07:59:00Z,4,1,103.98,completed,Morning,Middle-aged,Room Service
+B09947,U0300,I0079,2026-11-27T09:59:00Z,4,1,20.37,completed,Morning,Senior,Transportation
+B09948,U0218,I0123,2026-11-27T10:59:00Z,3,3,130.11,completed,Morning,Adult,Laundry & Cleaning
+B09949,U0452,I0066,2026-11-27T12:59:00Z,5,1,34.79,completed,Afternoon,Adult,Beverage
+B09950,U0286,I0066,2026-11-27T13:59:00Z,4,1,34.79,completed,Afternoon,Adult,Beverage
+B09951,U0066,I0070,2026-11-27T21:59:00Z,5,3,128.95,completed,Night,Established Adult,Beverage
+B09952,U0980,I0133,2026-11-27T21:59:00Z,4,1,7.27,completed,Night,Established Adult,Concierge Services
+B09953,U0090,I0040,2026-11-27T23:59:00Z,4,1,85.71,completed,Night,Adult,Room Service
+B09954,U0013,I0030,2026-11-28T00:59:00Z,4,1,63.23,completed,Night,Senior,Dining
+B09955,U0836,I0038,2026-11-28T04:59:00Z,4,2,62.22,completed,Night,Middle-aged,Room Service
+B09956,U0284,I0199,2026-11-28T05:59:00Z,4,1,115.57,completed,Morning,Young Adult,Entertainment
+B09957,U0805,I0082,2026-11-28T05:59:00Z,5,3,176.83,completed,Morning,Middle-aged,Transportation
+B09958,U0442,I0026,2026-11-28T06:59:00Z,4,2,179.62,completed,Morning,Middle-aged,Dining
+B09959,U0587,I0098,2026-11-28T07:59:00Z,4,1,182.39,completed,Morning,Middle-aged,Guided Tours
+B09960,U0832,I0021,2026-11-28T07:59:00Z,5,2,88.54,completed,Morning,Established Adult,Dining
+B09961,U0834,I0169,2026-11-28T07:59:00Z,4,3,148.29,completed,Morning,Mature,Fitness
+B09962,U0449,I0065,2026-11-28T08:59:00Z,2,4,386.49,completed,Morning,Mature,Beverage
+B09963,U0484,I0038,2026-11-28T10:59:00Z,4,1,30.18,completed,Morning,Middle-aged,Room Service
+B09964,U0421,I0094,2026-11-28T13:59:00Z,5,1,90.62,completed,Afternoon,Adult,Guided Tours
+B09965,U0478,I0023,2026-11-28T14:59:00Z,4,1,119.13,completed,Afternoon,Established Adult,Dining
+B09966,U0594,I0147,2026-11-28T20:59:00Z,4,2,380.26,completed,Evening,Established Adult,Meeting & Events
+B09967,U0738,I0091,2026-11-28T20:59:00Z,3,1,39.97,completed,Evening,Established Adult,Guided Tours
+B09968,U0006,I0067,2026-11-28T23:59:00Z,2,1,21.55,completed,Night,Adult,Beverage
+B09969,U0896,I0029,2026-11-29T00:59:00Z,5,3,311.55,completed,Night,Established Adult,Dining
+B09970,U0492,I0099,2026-11-29T01:59:00Z,3,1,161.79,completed,Night,Established Adult,Guided Tours
+B09971,U0650,I0185,2026-11-29T01:59:00Z,4,1,112.17,completed,Night,Established Adult,Retail & Souvenirs
+B09972,U0833,I0121,2026-11-29T03:59:00Z,5,1,45.8,completed,Night,Mature,Laundry & Cleaning
+B09973,U0366,I0005,2026-11-29T05:59:00Z,4,1,77.6,completed,Morning,Adult,Accommodation Upgrade
+B09974,U0171,I0118,2026-11-29T07:59:00Z,4,2,243.74,completed,Morning,Established Adult,Laundry & Cleaning
+B09975,U0604,I0111,2026-11-29T09:59:00Z,4,1,57.23,completed,Morning,Established Adult,Recreation
+B09976,U0968,I0091,2026-11-29T12:59:00Z,5,3,136.26,completed,Afternoon,Young Adult,Guided Tours
+B09977,U0590,I0091,2026-11-29T18:59:00Z,3,2,84.48,completed,Evening,Adult,Guided Tours
+B09978,U0655,I0065,2026-11-30T02:59:00Z,4,2,193.24,completed,Night,Adult,Beverage
+B09979,U0157,I0134,2026-11-30T03:59:00Z,4,2,58.87,completed,Night,Middle-aged,Concierge Services
+B09980,U0686,I0005,2026-11-30T05:59:00Z,4,1,80.0,completed,Morning,Mature,Accommodation Upgrade
+B09981,U0613,I0113,2026-11-30T07:59:00Z,5,4,296.24,completed,Morning,Mature,Recreation
+B09982,U0748,I0099,2026-11-30T14:59:00Z,4,2,367.7,completed,Afternoon,Established Adult,Guided Tours
+B09983,U0705,I0071,2026-11-30T15:59:00Z,4,1,48.89,completed,Afternoon,Senior,Beverage
+B09984,U0532,I0136,2026-11-30T17:59:00Z,5,1,115.32,completed,Evening,Adult,Concierge Services
+B09985,U0481,I0122,2026-11-30T20:59:00Z,4,1,26.55,completed,Evening,Established Adult,Laundry & Cleaning
+B09986,U0379,I0042,2026-11-30T21:59:00Z,3,1,32.34,completed,Night,Middle-aged,Room Service
+B09987,U0990,I0134,2026-11-30T23:59:00Z,5,2,55.7,completed,Night,Middle-aged,Concierge Services
+B09988,U0949,I0104,2026-12-01T00:59:00Z,4,1,107.93,completed,Night,Adult,Recreation
+B09989,U0875,I0097,2026-12-01T01:59:00Z,4,1,226.66,completed,Night,Middle-aged,Guided Tours
+B09990,U0369,I0114,2026-12-01T02:59:00Z,4,2,248.44,completed,Night,Mature,Recreation
+B09991,U0064,I0167,2026-12-01T03:59:00Z,3,1,8.7,completed,Night,Mature,Fitness
+B09992,U0718,I0182,2026-12-01T03:59:00Z,3,2,111.64,completed,Night,Mature,Retail & Souvenirs
+B09993,U0731,I0047,2026-12-01T07:59:00Z,5,1,62.79,completed,Morning,Middle-aged,Spa & Wellness
+B09994,U0020,I0137,2026-12-01T08:59:00Z,4,1,60.4,completed,Morning,Established Adult,Concierge Services
+B09995,U0088,I0026,2026-12-01T11:59:00Z,5,4,370.36,completed,Morning,Adult,Dining
+B09996,U0173,I0018,2026-12-01T11:59:00Z,5,1,78.5,completed,Morning,Adult,Dining
+B09997,U0619,I0177,2026-12-01T13:59:00Z,5,1,35.65,completed,Afternoon,Mature,Retail & Souvenirs
+B09998,U0240,I0058,2026-12-01T16:59:00Z,4,2,294.24,completed,Afternoon,Mature,Spa & Wellness
+B09999,U0406,I0185,2026-12-01T21:59:00Z,4,2,231.28,completed,Night,Senior,Retail & Souvenirs
+B10000,U0271,I0038,2026-12-01T22:59:00Z,4,1,28.93,completed,Night,Middle-aged,Room Service
