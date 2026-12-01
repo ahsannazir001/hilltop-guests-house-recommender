@@ -26,7 +26,8 @@ A reproducible synthetic data engineering project for building a hotel product r
 - [Running the Pipeline](#running-the-pipeline)
 - [Running Tests](#running-tests)
 - [Known Limitations](#known-limitations)
-- [Future Roadmap](#future-roadmap)
+- [Project Status](#project-status)
+- [Project Roadmap](#project-roadmap)
 - [Reports and Documentation](#reports-and-documentation)
 - [License](#license)
 
@@ -422,6 +423,24 @@ The suite covers dimensions, unique identifiers, valid ratings and timestamps, f
 - [Quality Audit JSON](reports/task1_quality_audit.json)
 - [Generated Visualizations](reports/figures/)
 
+## Project Status
+
+| Component | Status |
+|---|---|
+| Task 1: Synthetic Dataset Generation and Preparation | Completed |
+| Dataset generation | Completed |
+| Data cleaning | Completed |
+| Feature engineering | Completed |
+| Temporal train/test split | Completed |
+| Quality audit | Passed |
+| Automated tests | 9 passed |
+
+## Project Roadmap
+
+- [x] **Task 1: Synthetic Dataset Generation and Preparation** — Completed
+- [ ] **Task 2: Popularity-Based Recommendation Engine** — Pending
+- [ ] **Task 3 onward** — Pending until actual requirements are implemented
+
 ## Known Limitations
 
 - The dataset is synthetic and does not establish real customer behavior.
@@ -432,18 +451,6 @@ The suite covers dimensions, unique identifiers, valid ratings and timestamps, f
 - The data has a positive-rating skew, with ratings 4–5 forming most observations.
 - Raw timestamps are timezone-naive, while processed and split timestamps are UTC.
 - No inventory, seasonality, weather, or operational constraints are modeled in production data.
-
-## Future Roadmap
-
-- Add popularity-based recommendation baselines.
-- Implement and tune ALS collaborative filtering.
-- Add ranking and rating evaluation metrics.
-- Develop cold-start fallbacks for unseen users and items.
-- Compare chronological and interaction-aware evaluation protocols.
-- Add candidate generation and model monitoring.
-- Integrate controlled real-world data when appropriate.
-
-Task 2 is not implemented in the current repository.
 
 ## License
 
