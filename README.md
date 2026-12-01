@@ -1,60 +1,116 @@
-# Hilltop Guest House Product Recommender System
+# Hilltop Guest House Product Recommender
 
-## Project Overview
+[![Python](https://img.shields.io/badge/Python-3.10-3776AB?logo=python&logoColor=white)](https://www.python.org/downloads/release/python-3100/) [![Tests](https://img.shields.io/badge/tests-pytest-0A9EDC?logo=pytest&logoColor=white)](https://docs.pytest.org/) [![License](https://img.shields.io/badge/license-not--specified-lightgrey)](#license)
 
-This project develops a synthetic, reproducible dataset for a hotel product recommender system. The initial scope, Task 1, covers synthetic entity generation, cleaning, feature engineering, chronological train/test splitting, data-quality auditing, and documentation.
+A reproducible synthetic data engineering project for building a hotel product recommendation dataset. Task 1 provides raw entities, cleaned and engineered datasets, chronological train/test splits, automated quality checks, statistical analysis, visualizations, and documentation.
 
-No real customer information is used. The data is designed for developing popularity baselines and collaborative-filtering approaches such as ALS in later tasks.
+> **Project status:** Task 1 complete. Task 2 — popularity baselines and ALS collaborative filtering — has not been implemented.
+
+## Table of Contents
+
+- [Business Problem](#business-problem)
+- [Task 1 Objectives](#task-1-objectives)
+- [Key Features](#key-features)
+- [Technology Stack](#technology-stack)
+- [Project Architecture](#project-architecture)
+- [Repository Structure](#repository-structure)
+- [Dataset Specifications](#dataset-specifications)
+- [Data Pipeline](#data-pipeline)
+- [Feature Engineering](#feature-engineering)
+- [Temporal Evaluation Split](#temporal-evaluation-split)
+- [Dataset Statistics](#dataset-statistics)
+- [Quality Validation](#quality-validation)
+- [Visualizations](#visualizations)
+- [Installation](#installation)
+- [Windows Setup](#windows-setup)
+- [Running the Pipeline](#running-the-pipeline)
+- [Running Tests](#running-tests)
+- [Known Limitations](#known-limitations)
+- [Future Roadmap](#future-roadmap)
+- [Reports and Documentation](#reports-and-documentation)
+- [License](#license)
 
 ## Business Problem
 
-Hilltop Guest House needs a system that recommends relevant guest-house products and services, including room upgrades, dining, spa treatments, transportation, tours, recreation, and entertainment.
+Hilltop Guest House offers room upgrades and a broad range of hotel products and services. The project is intended to establish a reliable experimental foundation for recommending relevant products to guests, while avoiding dependence on sensitive real customer data.
 
-Task 1 establishes a reliable experimental foundation:
+The synthetic dataset supports future work in:
 
-- 1,000 synthetic users
-- 200 synthetic hotel products or services
-- 10,000 completed bookings
-- Reproducible preparation and temporal evaluation
-- Explicit cold-start handling in the held-out test period
+- Popularity-based recommendation
+- Explicit-rating collaborative filtering
+- ALS matrix factorization
+- Cold-start handling
+- Temporal recommendation evaluation
 
 ## Task 1 Objectives
 
-- Generate realistic synthetic hotel interactions.
-- Validate identifiers, ratings, timestamps, categories, and relationships.
-- Engineer explainable user, item, and time features.
+- Generate 1,000 reproducible synthetic users.
+- Generate 200 realistic hotel products and services.
+- Generate exactly 10,000 booking interactions.
+- Maintain valid identifiers and foreign-key relationships.
+- Generate ratings from 1 through 5.
+- Cover approximately two years ending on the configured generation date.
+- Clean and validate the data without silently deleting legitimate interactions.
+- Engineer explainable age, category, and time features.
 - Create an 80/20 chronological train/test split.
-- Produce tests, visualizations, statistics, and audit reports.
-- Keep the implementation modular and extensible.
+- Produce automated tests, reports, statistics, and visualizations.
 
-## Technical Stack
+## Key Features
 
-- Python 3.10
-- Pandas
-- NumPy
-- Faker
-- Matplotlib
-- Seaborn
-- Pytest
+- Fixed master seed: `20261201`
+- Independent NumPy seed streams
+- Long-tail user activity and item popularity
+- Preference-based item selection
+- Legitimate repeat user-item bookings
+- Preference-, quality-, and noise-based ratings
+- UTC-standardized processed timestamps
+- Explicit primary-key, foreign-key, rating, timestamp, and missing-value validation
+- Deterministic chronological splitting
+- Independent feature recalculation in automated tests
+- Cold-start user and item reporting
 
-Pinned packages are recorded in `requirements.txt`.
+## Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| Python 3.10 | Core implementation runtime |
+| Pandas | Tabular loading, transformation, joins, validation, and reporting |
+| NumPy | Seeded distributions and random generation |
+| Faker | Non-personal synthetic reference values |
+| Matplotlib | Statistical plot generation |
+| Seaborn | Styled analytical visualizations |
+| Pytest | Automated data and pipeline verification |
+
+All project dependencies are pinned in [`requirements.txt`](requirements.txt).
 
 ## Project Architecture
 
 ```text
-src/data_generation/     Synthetic users, items, bookings and pipeline
-src/preprocessing/       Cleaning and feature engineering
-src/splitting/           Chronological temporal splitting
-scripts/                 Executable pipeline entry points
-tests/                   Pytest data and pipeline tests
-reports/                 Audit and final documentation
-reports/figures/         Statistical plots
- data/raw/               Generated source datasets
- data/processed/         Cleaned and engineered datasets
- data/splits/            Chronological train/test datasets
+Synthetic generation
+        │
+        ▼
+Raw CSV datasets
+        │
+        ▼
+Cleaning and validation
+        │
+        ▼
+Feature engineering
+        │
+        ▼
+Processed CSV datasets
+        │
+        ▼
+Chronological 80/20 split
+        │
+        ├── Training data
+        └── Testing data
+        │
+        ▼
+Quality audit, reports, and visualizations
 ```
 
-## Directory Structure
+## Repository Structure
 
 ```text
 .
@@ -90,130 +146,203 @@ reports/figures/         Statistical plots
 │   ├── task1_quality_audit.json
 │   ├── TASK_1_FINAL_REPORT.md
 │   └── DATASET_DOCUMENTATION.md
-├── requirements.txt
-└── .gitignore
+├── .security/
+├── .gitignore
+├── README.md
+└── requirements.txt
 ```
 
-## Synthetic Data Generation
+## Dataset Specifications
 
-The fixed master seed is `20261201`. Independent NumPy seed streams support reproducible user, item, timestamp, interaction, and rating generation. Separate streams reduce accidental coupling between generation stages.
+### User Dataset
 
-Users receive ages, regions, guest types, loyalty tiers, party sizes, and synthetic profile references. Items receive names, categories, prices, quality and popularity scores, availability, and reservation status. Bookings combine user affinity, item popularity, repeat behavior, and random satisfaction noise.
+`data/raw/users.csv` contains 1,000 unique records.
 
-The timestamps span approximately December 2, 2024 through December 1, 2026. The implementation uses UTC formatting for processed data.
+| Field | Description |
+|---|---|
+| `user_id` | Unique identifier from `U0001` to `U1000` |
+| `age` | Synthetic age between 18 and 85 |
+| `region` | Synthetic region code |
+| `guest_type` | Solo, couple, family, business, or group |
+| `loyalty_tier` | Standard, Silver, Gold, or Platinum |
+| `typical_party_size` | Typical party size |
+| `profile_reference` | Synthetic non-personal reference |
 
-## Dataset Descriptions
+### Item Dataset
 
-### Users
+`data/raw/items.csv` contains 200 unique records across 14 hotel product categories.
 
-`data/raw/users.csv` contains 1,000 unique users and these fields:
+The categories include accommodation upgrades, dining, room service, spa and wellness, beverages, transportation, guided tours, recreation, laundry, concierge services, meetings and events, fitness, retail and souvenirs, and entertainment.
 
-- `user_id`: unique identifier
-- `age`: synthetic guest age
-- `region`: region code
-- `guest_type`: solo, couple, family, business, or group
-- `loyalty_tier`: Standard, Silver, Gold, or Platinum
-- `typical_party_size`: party size
-- `profile_reference`: non-personal synthetic reference
+### Booking Dataset
 
-### Items
+`data/raw/bookings.csv` contains 10,000 unique booking interactions.
 
-`data/raw/items.csv` contains 200 unique items across 14 hotel product categories. Fields include item name, category, base price, quality score, popularity score, availability, and reservation status.
+| Field | Description |
+|---|---|
+| `booking_id` | Unique booking identifier |
+| `user_id` | Valid reference to a user |
+| `item_id` | Valid reference to an item |
+| `timestamp` | Booking timestamp |
+| `rating` | Integer rating from 1 through 5 |
+| `quantity` | Ordered quantity |
+| `total_amount` | Quantity-adjusted synthetic amount |
+| `booking_status` | Completed booking status |
 
-### Bookings
+The processed booking file adds `user_age_group`, `item_category`, and `time_of_day`.
 
-`data/raw/bookings.csv` contains 10,000 unique interactions. Fields include booking ID, user ID, item ID, UTC-compatible timestamp, integer rating, quantity, amount, and booking status.
+## Data Pipeline
 
-`data/processed/bookings_clean.csv` preserves useful booking fields and adds:
+### Synthetic Data Generation
 
-- `user_age_group`
-- `item_category`
-- `time_of_day`
+The generator uses the fixed master seed `20261201` and independent NumPy seed streams for reproducible user, item, interaction, timestamp, and rating generation.
 
-## Cleaning Methodology
+The booking generation combines:
 
-The cleaning stage:
+- User category affinity
+- Guest type and age preference
+- Item popularity
+- Loyalty tier and party size
+- Repeat-booking behavior
+- Item quality and price fit
+- Moderate stochastic rating variation
 
-- checks exact duplicate rows
-- checks duplicate primary keys
-- validates foreign keys
-- validates integer ratings in the range 1–5
-- parses timestamps with UTC
-- rejects timestamps outside the intended period
-- preserves legitimate repeat user-item bookings
-- fails instead of silently deleting invalid required records
+### Data Cleaning
 
-No exact duplicate rows or duplicate primary keys were found in the raw data.
+The cleaning pipeline:
+
+- Detects exact duplicate records.
+- Validates primary keys.
+- Validates user and item foreign keys.
+- Rejects invalid required fields rather than silently deleting them.
+- Validates integer ratings between 1 and 5.
+- Parses timestamps as UTC.
+- Preserves legitimate repeated user-item interactions.
+
+No exact duplicate records or duplicate primary keys were found in the inspected raw data.
 
 ## Feature Engineering
 
 ### `user_age_group`
 
-- Young Adult: 18–24
-- Adult: 25–34
-- Established Adult: 35–44
-- Middle-aged: 45–54
-- Mature: 55–64
-- Senior: 65–85
+| Age Range | Label |
+|---:|---|
+| 18–24 | Young Adult |
+| 25–34 | Adult |
+| 35–44 | Established Adult |
+| 45–54 | Middle-aged |
+| 55–64 | Mature |
+| 65–85 | Senior |
 
 ### `item_category`
 
-The category is sourced from the item master and joined to bookings through `item_id`.
+Each booking receives the corresponding category from the item master through a validated `item_id` join.
 
 ### `time_of_day`
 
-- Morning: 05:00–11:59
-- Afternoon: 12:00–16:59
-- Evening: 17:00–20:59
-- Night: 21:00–04:59
+| UTC Time | Label |
+|---|---|
+| 05:00–11:59 | Morning |
+| 12:00–16:59 | Afternoon |
+| 17:00–20:59 | Evening |
+| 21:00–04:59 | Night |
 
-## Temporal Split
+Processed timestamps use ISO-8601 UTC format, such as `2026-07-10T19:59:00Z`.
 
-The processed bookings were sorted by timestamp and booking ID. The oldest 80% form `train.csv`; the newest 20% form `test.csv`.
+## Temporal Evaluation Split
 
-The exact test cutoff is `2026-07-10T19:59:00Z`. There is no random shuffle, and no booking appears in both splits.
+The processed bookings are sorted deterministically by timestamp and booking ID. The oldest 80% are written to `data/splits/train.csv`; the newest 20% are written to `data/splits/test.csv`.
 
-## Verified Dataset Statistics
+- Training records: 8,000
+- Testing records: 2,000
+- Exact cutoff: `2026-07-10T19:59:00Z`
+- Training maximum: `2026-07-10T17:59:00Z`
+- Testing minimum: `2026-07-10T19:59:00Z`
+- Booking-ID overlap: 0
+- Lost records: 0
+- Random shuffle: Not performed
+
+A chronological split prevents later interactions from leaking into training and evaluates future recommendations more realistically than a random split.
+
+## Dataset Statistics
+
+### Verified Counts
 
 - Users: 1,000
 - Items: 200
-- Raw and processed bookings: 10,000
+- Raw bookings: 10,000
+- Processed bookings: 10,000
+- Unique booking IDs: 10,000
 - Training bookings: 8,000
 - Testing bookings: 2,000
-- Booking IDs: 10,000 unique
-- Missing required values: 0
-- Foreign-key violations: 0
-- Exact duplicates: 0
-- Rating distribution: 1=51, 2=306, 3=1,870, 4=5,141, 5=2,632
+
+### Rating Distribution
+
+| Rating | Count |
+|---:|---:|
+| 1 | 51 |
+| 2 | 306 |
+| 3 | 1,870 |
+| 4 | 5,141 |
+| 5 | 2,632 |
+
+### Interaction Statistics
+
 - Mean bookings per user: approximately 10.07
 - Median bookings per user: 9
+- Maximum bookings for one user: 48
 - Mean bookings per item: approximately 50.76
-- Top 20 items: approximately 24.42% of bookings
-- Test-only users: 6
-- Test-only items: 2
+- Median bookings per item: 45
+- Maximum bookings for one item: 175
+- Top-20 item concentration: approximately 24.42%
+- Repeated user-item rows: 4,164
+- Matrix sparsity: approximately 95%
 
-## Data Quality Validation
+### Timestamp Coverage
 
-The quality audit verified 29 checks and found no failed checks. It identified two cold-start warnings: 6 test-only users and 2 test-only items. Independent recalculation matched every processed age group, item category, and time-of-day value.
+```text
+Minimum: 2024-12-02T11:59:00Z
+Maximum: 2026-12-01T22:59:00Z
+Invalid timestamps: 0
+```
 
-Full details are available in:
+## Quality Validation
 
-- `reports/task1_quality_audit.md`
-- `reports/task1_quality_audit.json`
-- `reports/TASK_1_FINAL_REPORT.md`
-- `reports/DATASET_DOCUMENTATION.md`
+The independent audit verified:
+
+- 29 checks passed
+- 0 checks failed
+- 2 cold-start warnings
+- 6 test-only users
+- 2 test-only items
+- 0 missing required values
+- 0 foreign-key violations
+- 0 duplicate primary keys
+- 0 invalid ratings
+- 0 invalid timestamps
+- Independent recalculation matched every processed feature
+
+The cold-start users and items are documented rather than removed or artificially moved into training.
 
 ## Visualizations
 
-Plots are stored in `reports/figures/`:
-
-- `bookings_per_user.png`
-- `bookings_per_item.png`
-- `rating_distribution.png`
-- `category_distribution.png`
-- `monthly_trends.png`
-- `time_age_distribution.png`
-- `popularity_concentration.png`
+<table>
+  <tr>
+    <td><img src="reports/figures/bookings_per_user.png" alt="Bookings per user"></td>
+    <td><img src="reports/figures/bookings_per_item.png" alt="Bookings per item"></td>
+  </tr>
+  <tr>
+    <td><img src="reports/figures/rating_distribution.png" alt="Rating distribution"></td>
+    <td><img src="reports/figures/category_distribution.png" alt="Category distribution"></td>
+  </tr>
+  <tr>
+    <td><img src="reports/figures/monthly_trends.png" alt="Monthly booking trends"></td>
+    <td><img src="reports/figures/time_age_distribution.png" alt="Time and age distributions"></td>
+  </tr>
+  <tr>
+    <td colspan="2"><img src="reports/figures/popularity_concentration.png" alt="Popularity concentration"></td>
+  </tr>
+</table>
 
 ## Installation
 
@@ -226,56 +355,96 @@ python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
 ```
 
-If PowerShell blocks activation, use:
+Verify the project interpreter:
+
+```powershell
+python -c "import sys; print(sys.executable)"
+```
+
+The returned executable should be inside `.venv\Scripts`.
+
+## Windows Setup
+
+If PowerShell blocks virtual-environment activation:
 
 ```powershell
 Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 .\.venv\Scripts\Activate.ps1
 ```
 
-Verify the interpreter:
+This changes the policy only for the current terminal process and does not change global Python configuration.
 
-```powershell
-python -c "import sys; print(sys.executable)"
-```
+## Running the Pipeline
 
-The executable should be inside `.venv\Scripts`.
-
-## Generate and Process the Dataset
+Generate the raw dataset:
 
 ```powershell
 python scripts\generate_dataset.py
+```
+
+Clean and engineer features:
+
+```powershell
 python scripts\process_dataset.py
+```
+
+Create chronological splits:
+
+```powershell
 python scripts\split_dataset.py
+```
+
+Run the quality audit and generate plots:
+
+```powershell
 python scripts\run_audit.py
 ```
 
-## Run Validation Tests
+## Running Tests
 
 ```powershell
 python -m pytest -q
 ```
 
-Verified result: `9 passed`.
+Verified result:
 
-No pytest warnings remain after converting the Faker seed to a native integer.
+```text
+9 passed in 12.75 seconds
+```
 
-## Limitations and Assumptions
+The suite covers dimensions, unique identifiers, valid ratings and timestamps, feature correctness, foreign keys, and train/test consistency.
 
-- Synthetic records do not represent real guests or verified hotel operations.
-- Repeated bookings are generated for realism, not observed customer behavior.
-- Ratings are modeled synthetic outcomes rather than measured satisfaction scores.
-- The temporal split leaves cold-start users and items in the test set.
-- The current task does not split repeated interactions into an additional within-user evaluation scheme.
-- Hidden generation attributes are not treated as recommendation features in processed CSV files.
+## Reports and Documentation
 
-## Future Development Roadmap
+- [Task 1 Final Report](reports/TASK_1_FINAL_REPORT.md)
+- [Dataset Documentation](reports/DATASET_DOCUMENTATION.md)
+- [Quality Audit Report](reports/task1_quality_audit.md)
+- [Quality Audit JSON](reports/task1_quality_audit.json)
+- [Generated Visualizations](reports/figures/)
 
-- Implement popularity-based baseline recommendations.
+## Known Limitations
+
+- The dataset is synthetic and does not establish real customer behavior.
+- Ratings are modeled outcomes rather than measured guest satisfaction.
+- Seven users and three items have no recorded booking globally.
+- Six test-only users and two test-only items require cold-start strategies.
+- The interaction matrix is approximately 95% sparse.
+- The data has a positive-rating skew, with ratings 4–5 forming most observations.
+- Raw timestamps are timezone-naive, while processed and split timestamps are UTC.
+- No inventory, seasonality, weather, or operational constraints are modeled in production data.
+
+## Future Roadmap
+
+- Add popularity-based recommendation baselines.
 - Implement and tune ALS collaborative filtering.
-- Evaluate precision, recall, hit rate, and RMAP-style ranking metrics where appropriate.
-- Develop cold-start strategies.
+- Add ranking and rating evaluation metrics.
+- Develop cold-start fallbacks for unseen users and items.
+- Compare chronological and interaction-aware evaluation protocols.
 - Add candidate generation and model monitoring.
-- Compare synthetic results against controlled real-world data when available.
+- Integrate controlled real-world data when appropriate.
 
-Task 2 is not implemented by this repository state.
+Task 2 is not implemented in the current repository.
+
+## License
+
+No license has been specified. All rights are reserved unless a license is explicitly added in a future repository update.

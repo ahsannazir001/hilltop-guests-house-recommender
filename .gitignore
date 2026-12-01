@@ -9,6 +9,7 @@ __pycache__/
 .coverage
 coverage.xml
 htmlcov/
+.ipynb_checkpoints/
 
 # Environment and secrets
 .env
@@ -27,12 +28,18 @@ dist/
 *.egg
 *.tmp
 *.temp
+*.bak
+*.orig
+*.swp
+*.swo
 *.log
+.cache/
 
-# IDE and editor files
+# IDE and workspace files
 .vscode/
 .idea/
 *.code-workspace
+.codeartsdoer/
 
 # OS-generated files
 .DS_Store
